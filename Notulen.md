@@ -14,11 +14,19 @@
 -  en afwezigheid moet minstes 1 dag van te voren gemeld worden.
 
 
-te laat turf lijst:
+# te laat datum lijst:
 
-Sienne:
-Clyde:
+Sienne:  
+-
+-
+Clyde: 
+-
 Noa:
+-
+Zhahir
+-
+Eli
+
 
 
 
