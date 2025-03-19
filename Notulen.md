@@ -42,6 +42,12 @@ Boi
 Sil
 
 
+# Afspraken afwezigheid:
+
+- Sienne is op maandag 24 maart afwezigheid inverband examens
+- Alissa is op dinsdag 25 maart afwezigheid inverband examens
+- zhahir is op maandag  24 maart 1 uurtje afwezig inverband een prive afspraak
+
 
 
 
