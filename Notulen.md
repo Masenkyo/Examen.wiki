@@ -16,7 +16,7 @@
 
 # te laat datum lijst:
 
-Artist te laat:
+# Artist te laat
 
 Sienne:  
 -
@@ -30,7 +30,7 @@ Zhahir
 Elissa
 -
 
-Devs te laat:
+# Devs te laat
 
 Theo
 - 18/03/2025
