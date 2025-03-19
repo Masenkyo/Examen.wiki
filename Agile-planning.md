@@ -1,16 +1,53 @@
 ## Stand up & standdown document van Groep 03 
 
-18/03/2025 
+# 18/03/2025 
 
-Bij gehouden door: Sienne Nijdam 
+# Bij gehouden door: Sienne Nijdam 
+backup, inverband met afwezigheid: Elisa
+
+ ### Standup  ma 18/03/2025 
+
+Sienne:  Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team. en documentatie bij houden.
+
+Clyde:  Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team. 
+
+Zhahir: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
+
+Noa: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
+
+Elissa: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
+
+Theo: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
+
+Sil: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
+
+Boi: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
+
+ 
+
+### Standdown  dag 18/03/2025 
+
+Sienne:  Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team. En de documentatie bij gehouden. en notitie genomen over de briefing
+
+Clyde: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team. en ook notitie genomen over de briefing
+
+Zhahir: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
+
+Noa: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
+
+Elissa: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
+
+Theo:  Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
+
+Sil: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
+
+Boi: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
 
  
 
  
 
- 
-
-### Standup  ma 18/03/2025 
+### Standup  dinsdag 18/03/2025 
 
 Sienne:  gaat vandaaag taken indelen en brainstormen en concepten bedenken. En documentatie bijhouden 
 
@@ -30,7 +67,7 @@ Boi: gaat vandaaag taken indelen en brainstormen en concepten bedenken.
 
  
 
-### Standdown  ma 18/03/2025 
+### Standdown  Dinsdag 18/03/2025 
 
 Sienne: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. En documentatie bijgehouden. 
 
@@ -49,7 +86,7 @@ Sil: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten 
 Boi: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. 
 
 
-### Standup  ma 19/03/2025 
+### Standup  woensdag 19/03/2025 
 
 Sienne:  documentatie bijhouden, feedback verwerken van de proef opdracht 
 
@@ -69,7 +106,7 @@ Boi: feedback verwerken van de proef opdracht functioneel design maken, trello m
 
  
 
-### Standdown  ma 19/03/2025 
+### Standdown  Woensdag 19/03/2025 
 
 Sienne:  
 
@@ -87,7 +124,7 @@ Sil:
 
 Boi: 
 
-### Standup  ma 18/03/2025 
+### Standup  dag 18/03/2025 
 
 Sienne:  
 
@@ -107,7 +144,7 @@ Boi:
 
  
 
-### Standdown  ma 18/03/2025 
+### Standdown  dag 18/03/2025 
 
 Sienne:  
 
