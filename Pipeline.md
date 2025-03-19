@@ -4,11 +4,10 @@
 
 ### Developers
 - **Lead Developer**: Boi  
-- **Developer**: Sil  
+- **Scrummaster**: Sil  
 
 ### Artists
 - **Notulist**: Sienne/Noa  
-- **Scrum Master**: Sienne  
 - **Scrum Master Back-Up**: Elissa
 - **Product Owner**: Clyde  
 - **3D Environment + Sound**: Zhahir  
