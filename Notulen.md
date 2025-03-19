@@ -1,5 +1,3 @@
-## Notulen
-
 ### afspraken:
 
 ### te laat:
