@@ -108,21 +108,21 @@ Boi: feedback verwerken van de proef opdracht functioneel design maken, trello m
 
 ### Standdown  Woensdag 19/03/2025 
 
-Sienne:  
+Sienne:  miro board structuur gemaakt. documentatie bijgehouden en gemaakt. en overleg gehad over de pipeline
 
-Clyde: 
+Clyde:  gewerkt aan miro board overleg gehad over de pipeline  overleg gehad over de CGI
 
-Zhahir: 
+Zhahir:  gewerkt aan miro board overleg gehad over de pipeline 
 
-Noa: 
+Noa: gewerkt aan miro board overleg gehad over de pipeline 
 
-Elissa: 
+Elissa: gewerkt aan miro board overleg gehad over de pipeline 
 
-Theo: 
+Theo: ook aan trello gewerkt met cylde en de andere devs, en de CORE userstories
 
-Sil: 
+Sil: gwerkt aan CGI presentatie + Trello
 
-Boi: 
+Boi: ideeen bedacht meegekeken met trello en naar clyde presentatie
 
 ### Standup  dag 18/03/2025 
 
