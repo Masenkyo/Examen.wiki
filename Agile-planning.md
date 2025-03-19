@@ -5,7 +5,7 @@
 # Bij gehouden door: Sienne Nijdam 
 backup, inverband met afwezigheid: Elisa
 
- ### Standup  ma 18/03/2025 
+ ### Standup  maandag 18/03/2025 
 
 Sienne:  Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team. en documentatie bij houden.
 
@@ -25,7 +25,7 @@ Boi: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met 
 
  
 
-### Standdown  dag 18/03/2025 
+### Standdown  Maandag 18/03/2025 
 
 Sienne:  Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team. En de documentatie bij gehouden. en notitie genomen over de briefing
 
@@ -47,7 +47,7 @@ Boi: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met
 
  
 
-### Standup  dinsdag 18/03/2025 
+### Standup  Dinsdag 18/03/2025 
 
 Sienne:  gaat vandaaag taken indelen en brainstormen en concepten bedenken. En documentatie bijhouden 
 
