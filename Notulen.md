@@ -16,6 +16,8 @@
 
 # te laat datum lijst:
 
+Artist te laat:
+
 Sienne:  
 -
 -
@@ -25,8 +27,16 @@ Noa:
 -
 Zhahir
 -
-Eli
+Elissa
+-
 
+Devs te laat:
+Theo
+- 18/03/2025
+- 19/03/2025
+
+Boi
+- 19/03/2025
 
 
 
