@@ -1,4 +1,4 @@
-Vaste afspraken lijst:
+# Vaste afspraken lijst:
 
 - we hebbe afgesproken voornamelijk te werken aan een goeie basis. niet alleen het idee voor de game maar ook een goeie en strakke manier van werken. dus een goeie pipeline en concept voor de game staat centraal voor deze week.
 
@@ -14,11 +14,17 @@ Vaste afspraken lijst:
 -  en afwezigheid moet minstes 1 dag van te voren gemeld worden.
 
 
+te laat turf lijst:
+
+Sienne:
+Clyde:
+Noa:
 
 
 
 
-Datum: Maandag  18/03/2025
+
+# Datum: Maandag  18/03/2025
 
 Info over de dag: vandaag hebben we een briefing gehad over de keuzes voor het examen. Uiteindelijk hebben we het bedrijf Linx als klant gekregen. Iedereen was vandaag aanwezig. Na de presentatie hebben we nog een korte bespreking gehad, taken verdeeld en een kleine voorbereiding gedaan voor wat komen gaat.
 
@@ -28,7 +34,7 @@ Afspraken vandaag gemaakt:
 te laat of afwezigheid: niemand was of te laat of afwezig vandaag
 
 
-Datum: Dinsdag 18/03/2025
+# Datum: Dinsdag 18/03/2025
 
 
  Vandaag hebben we als team samengewerkt om taken te verdelen en de early concept van de game te bepalen. Uiteindelijk hebben we besloten een game te maken over een granny die je helpt te verplaatsen in een bejaardentehuis. Ook hebben we als team besloten om woensdag te focussen op Trello, MoSCoW en functioneel design, en echt de core mechanics van de game uit te werken. Wat niet afkomt, maken we donderdag af. Deze onderwerpen hebben we nu als deadline voor aankomende donderdag 20 maart. Verder was iedereen hard aan het werk en bracht kwam iedereen met ideeen. uiteindelijk ehbbe we besloten een game te maken wat lijkt op een flipepr kast maar dan gefocust op teamwork.
@@ -47,7 +53,7 @@ Te laat of afwezigheid:
 
 
 
-Datum:  woensdag/19/03/2025
+# Datum:  woensdag/19/03/2025
 
 
 
@@ -73,7 +79,7 @@ Te laat of afwezigheid:
 
 
 
-Datum:  woensdag/19/03/2025
+# Datum:  woensdag/19/03/2025
 
 
 
