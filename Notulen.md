@@ -1,7 +1,5 @@
-## Notulen etc.
+## Notulen
 
+### afspraken:
 
-
-
-te laat:
-
+### te laat:
