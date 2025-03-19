@@ -1,3 +1,9 @@
+Logboek Documentatie Groep 03
+
+bijgehouden door: Sienne Nijdam
+Backup: Elisa
+
+
 # Vaste afspraken lijst:
 
 - we hebbe afgesproken voornamelijk te werken aan een goeie basis. niet alleen het idee voor de game maar ook een goeie en strakke manier van werken. dus een goeie pipeline en concept voor de game staat centraal voor deze week.
