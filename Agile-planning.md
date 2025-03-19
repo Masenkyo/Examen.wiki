@@ -3,7 +3,7 @@
 # 18/03/2025 
 
 # Bij gehouden door: Sienne Nijdam 
-backup, inverband met afwezigheid: Elisa
+Backup: Elisa
 
  ### Standup  maandag 18/03/2025 
 
