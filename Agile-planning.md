@@ -142,7 +142,7 @@ Elissa: Werken aan volgoorde van UI (navigation design)
 
 Teo: Werken aan de game loop en functional design
 
-Sil: --
+Sil: Werken aan de game loop en functional design
 
 Boi: Werken aan de game loop en functional design
 
