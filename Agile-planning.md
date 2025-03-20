@@ -5,6 +5,7 @@
 # Bij gehouden door: Sienne Nijdam 
 Backup: Elisa
 
+---
  ### Standup  maandag 18/03/2025 
 
 Sienne:  Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team. en documentatie bij houden.
@@ -24,7 +25,7 @@ Sil: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met 
 Boi: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
 
  
-
+---
 ### Standdown  Maandag 18/03/2025 
 
 Sienne:  Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team. En de documentatie bij gehouden. en notitie genomen over de briefing
@@ -46,7 +47,7 @@ Boi: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met
  
 
  
-
+---
 ### Standup  Dinsdag 18/03/2025 
 
 Sienne:  gaat vandaaag taken indelen en brainstormen en concepten bedenken. En documentatie bijhouden 
@@ -66,7 +67,7 @@ Sil: gaat vandaaag taken indelen en brainstormen en concepten bedenken.
 Boi: gaat vandaaag taken indelen en brainstormen en concepten bedenken. 
 
  
-
+---
 ### Standdown  Dinsdag 18/03/2025 
 
 Sienne: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. En documentatie bijgehouden. 
@@ -85,7 +86,7 @@ Sil: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten 
 
 Boi: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. 
 
-
+---
 ### Standup  woensdag 19/03/2025 
 
 Sienne:  documentatie bijhouden, feedback verwerken van de proef opdracht 
@@ -105,7 +106,7 @@ Sil: feedback verwerken van de proef opdracht functioneel design maken, trello m
 Boi: feedback verwerken van de proef opdracht functioneel design maken, trello maken. Mecanics bespreken. 
 
  
-
+---
 ### Standdown  Woensdag 19/03/2025 
 
 Sienne:  miro board structuur gemaakt. documentatie bijgehouden en gemaakt. en overleg gehad over de pipeline
@@ -124,26 +125,28 @@ Sil: gwerkt aan CGI presentatie + Trello
 
 Boi: ideeen bedacht meegekeken met trello en naar clyde presentatie
 
-### Standup  dag 18/03/2025 
+---
+### Standup  dag 20/03/2025 
+Geschreven door Teo
 
-Sienne:  
+Sienne: --
 
-Clyde: 
+Clyde: --
 
-Zhahir: 
+Zhahir: --
 
 Noa: 
 
-Elissa: 
+Elissa: Werken aan volgoorde van UI (navigation design)
 
-Theo: 
+Teo: Werken aan de game loop en functional design
 
-Sil: 
+Sil: --
 
-Boi: 
+Boi: Werken aan de game loop en functional design
 
  
-
+---
 ### Standdown  dag 18/03/2025 
 
 Sienne:  
