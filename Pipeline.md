@@ -10,7 +10,7 @@
 ### Artists
 - **Notulist**: Sienne/Noa  
 - **Scrum Master Back-Up**: Elissa
-- **Product Owner**: Clyde  
+- **Product Owner**: Sienne  
 - **Sound**: Zhahir  
 - **Art lead**: Clyde  
 - **Concept art**: All artists 
