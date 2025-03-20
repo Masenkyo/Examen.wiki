@@ -135,7 +135,7 @@ Clyde: miro meeting met artists de styles bedenken; win/lose screens en particle
 
 Zhahir: bij playgrounds.
 
-Noa: 
+Noa: ik ga werken aan het miro bord concepten bedenken en met het team bespreken over de game loop en dieper het spel op in gaan.
 
 Elissa: Werken aan volgoorde van UI (navigation design).
 
@@ -156,7 +156,7 @@ Clyde: Gewerkt aan de core gameplay, concept, miro en trello.
 
 Zhahir: bij playgrounds.
 
-Noa: 
+Noa: Gewerkt aan miro bord concepten bedenken. Met team game loops besproken. Met team vormen ontworpen voor de flippers.
 
 Elissa: concept, miro.
 
@@ -165,8 +165,3 @@ Teo: Gewerkt aan de core gameplay, concept, miro en trello.
 Sil: Gewerkt aan de core gameplay, concept, miro en trello.
 
 Boi: Gewerkt aan de core gameplay, concept, miro en trello. Unity en git opgezet.
-
-
- 
-
- 
