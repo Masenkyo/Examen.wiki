@@ -18,7 +18,7 @@ Noa: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met 
 
 Elissa: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
 
-Theo: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
+Teo: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
 
 Sil: Gaat vandaag naar de presentatie luisteren. en later in overleg gegaan met het team.
 
@@ -38,7 +38,7 @@ Noa: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met
 
 Elissa: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
 
-Theo:  Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
+Teo:  Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
 
 Sil: Deelgenomen aan de presentatie en eind van de presentatie overleg gehad met het team.
 
@@ -60,7 +60,7 @@ Noa: gaat vandaaag taken indelen en brainstormen en concepten bedenken.
 
 Elissa: gaat vandaaag taken indelen en brainstormen en concepten bedenken. 
 
-Theo: gaat vandaaag taken indelen en brainstormen en concepten bedenken. 
+Teo: gaat vandaaag taken indelen en brainstormen en concepten bedenken. 
 
 Sil: gaat vandaaag taken indelen en brainstormen en concepten bedenken. 
 
@@ -80,7 +80,7 @@ Noa: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten 
 
 Elissa: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. 
 
-Theo: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. 
+Teo: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. 
 
 Sil: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. 
 
@@ -99,7 +99,7 @@ Noa: feedback verwerken van de proef opdracht functioneel  design maken, trello 
 
 Elissa: feedback verwerken van de proef opdracht functioneel design maken, trello maken. Mecanics bespreken. 
 
-Theo: feedback verwerken van de proef opdracht functioneel design maken, trello maken. Mecanics bespreken. 
+Teo: feedback verwerken van de proef opdracht functioneel design maken, trello maken. Mecanics bespreken. 
 
 Sil: feedback verwerken van de proef opdracht functioneel design maken, trello maken. Mecanics bespreken. 
 
@@ -119,7 +119,7 @@ Noa: gewerkt aan miro board overleg gehad over de pipeline
 
 Elissa: gewerkt aan miro board overleg gehad over de pipeline 
 
-Theo: ook aan trello gewerkt met cylde en de andere devs, en de CORE userstories
+Teo: ook aan trello gewerkt met cylde en de andere devs, en de CORE userstories
 
 Sil: gwerkt aan CGI presentatie + Trello
 
@@ -160,7 +160,7 @@ Noa:
 
 Elissa: 
 
-Theo: 
+Teo: 
 
 Sil: 
 
