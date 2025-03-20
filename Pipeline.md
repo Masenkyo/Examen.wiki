@@ -5,15 +5,15 @@
 ### Developers
 - **Lead Developer**: Boi  
 - **Scrummaster**: Sil  
-- **Dev + pixel-art**: Teo
+- **pixel-art**: Teo
 
 ### Artists
 - **Notulist**: Sienne/Noa  
 - **Scrum Master Back-Up**: Elissa
 - **Product Owner**: Clyde  
-- **3D Environment + Sound**: Zhahir  
+- **Sound**: Zhahir  
 - **Art lead**: Clyde  
-- **Concept art**: Noa  
+- **Concept art**: All artists 
 
 ---
 
