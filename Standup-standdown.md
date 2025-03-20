@@ -126,45 +126,45 @@ Sil: gwerkt aan CGI presentatie + Trello
 Boi: ideeen bedacht meegekeken met trello en naar clyde presentatie
 
 ---
-### Standup  dag 20/03/2025 
+### Standup dag 20/03/2025 
 Geschreven door Teo
 
-Sienne: bij playgrounds
+Sienne: bij playgrounds.
 
-Clyde: miro meeting met artists de styles bedenken; win/lose screens en particles en muziek bijvoorbeeld, en blockout maken in unity
- 
+Clyde: miro meeting met artists de styles bedenken; win/lose screens en particles en muziek bijvoorbeeld, en blockout maken in unity.
 
-Zhahir: bij playgrounds
+Zhahir: bij playgrounds.
 
 Noa: 
 
-Elissa: Werken aan volgoorde van UI (navigation design)
+Elissa: Werken aan volgoorde van UI (navigation design).
 
-Teo: Werken aan de game loop en functional design
+Teo: Werken aan de game loop en functional design.
 
-Sil: Werken aan de game loop en functional design
+Sil: Werken aan de game loop en functional design.
 
-Boi: Werken aan de game loop en functional design
+Boi: Werken aan de game loop en functional design.
 
  
 ---
-### Standdown  dag 18/03/2025 
+### Standdown  dag 20/03/2025 
+Geschreven door Boi
 
-Sienne:  
+Sienne:  bij playgrounds.
 
-Clyde: 
+Clyde: Gewerkt aan de core gameplay, concept, miro en trello.
 
-Zhahir: 
+Zhahir: bij playgrounds.
 
 Noa: 
 
-Elissa: 
+Elissa: concept, miro.
 
-Teo: 
+Teo: Gewerkt aan de core gameplay, concept, miro en trello.
 
-Sil: 
+Sil: Gewerkt aan de core gameplay, concept, miro en trello.
 
-Boi: 
+Boi: Gewerkt aan de core gameplay, concept, miro en trello. Unity en git opgezet.
 
 
  
