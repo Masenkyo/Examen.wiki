@@ -5,6 +5,7 @@
 ### Developers
 - **Lead Developer**: Boi  
 - **Scrummaster**: Sil  
+- **Dev + pixel-art**: Teo
 
 ### Artists
 - **Notulist**: Sienne/Noa  
