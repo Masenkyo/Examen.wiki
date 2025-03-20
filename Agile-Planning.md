@@ -17,3 +17,4 @@ Trello must contain the following sections:
 - Link tasks to user stories.  
 - Only the Scrum Master can move items in Trello. Others can only add tasks to the **EXTRA** tab and notify the Scrum Master during stand-down.  
 - Push all progress at the end of each day. Only completed tasks should be reviewed via pull requests.  
+- For userstories we name them with US-001 and so on.
