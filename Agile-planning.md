@@ -129,11 +129,11 @@ Boi: ideeen bedacht meegekeken met trello en naar clyde presentatie
 ### Standup  dag 20/03/2025 
 Geschreven door Teo
 
-Sienne: --
+Sienne: bij playgrounds
 
-Clyde: --
+Clyde: 
 
-Zhahir: --
+Zhahir: bij playgrounds
 
 Noa: 
 
