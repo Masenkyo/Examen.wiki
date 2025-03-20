@@ -123,7 +123,7 @@ Trello must contain the following sections:
 - **Substance Painter**: For texturing.  
 
 ### Engine & Implementation
-- **Unity**: Game development engine. Specify version (e.g., URP). Follow code conventions.  
+- **Unity**: Game development engine. `6000.0.37f1` 2D game
 
 ### Project Management & Communication
 - **Trello**: For task management and planning.  
