@@ -131,7 +131,8 @@ Geschreven door Teo
 
 Sienne: bij playgrounds
 
-Clyde: 
+Clyde: miro meeting met artists de styles bedenken; win/lose screens en particles en muziek bijvoorbeeld, en blockout maken in unity
+ 
 
 Zhahir: bij playgrounds
 
