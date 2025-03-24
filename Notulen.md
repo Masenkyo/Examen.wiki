@@ -57,7 +57,7 @@ Sil
 
 
 
-# Datum: Maandag  18/03/2025
+# Datum: Maandag  17/03/2025
 
 Info over de dag: vandaag hebben we een briefing gehad over de keuzes voor het examen. Uiteindelijk hebben we het bedrijf Linx als klant gekregen. Iedereen was vandaag aanwezig. Na de presentatie hebben we nog een korte bespreking gehad, taken verdeeld en een kleine voorbereiding gedaan voor wat komen gaat.
 
@@ -106,27 +106,14 @@ Afspraken vandaag gemaakt:
 
 
 
+# Datum:  Maandag 24/03/2025
 
-Te laat of afwezigheid:
-
-
-
-
-# Datum:  woensdag/19/03/2025
-
-
-
-Info over de dag:
-
-
-Afspraken:
-
-
-
-Te laat of afwezigheid:
-
-
-
-
-
-
+standup
+Sil: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies.
+Boi: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies.
+Teo: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies.
+Elissa: beginnen Level design maken.
+Clyde: Werken aan styleboard
+Sienne: niet aanwezig (school examens denk)
+Noa: ziek
+Zhahir: niet aanwezig (school examens denk)
