@@ -49,7 +49,7 @@ Assets
 10. Communicate with the developer for implementation  
 
 ### Developers
-1. Create a feature  
+1. Create feature  
 2. Test feature
 3. Lead reviews it in a pull request  
 4. Merge to the `develop` branch  
