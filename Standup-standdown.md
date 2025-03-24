@@ -1,7 +1,5 @@
 ## Stand up & standdown document van Groep 03 
 
-# 18/03/2025 
-
 # Bij gehouden door: blijkbaar iedereen + sienne
 Backup: Elisa
 
