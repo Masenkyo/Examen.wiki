@@ -83,7 +83,7 @@ Sil: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten 
 Boi: heeft vandaag taken ingedeelt samen met team en gebrainstormt en concepten bedachten. 
 
 ---
-### Standup  woensdag 19/03/2025 
+### Standup woensdag 19/03/2025 
 
 Sienne:  documentatie bijhouden, feedback verwerken van de proef opdracht 
 
@@ -121,7 +121,7 @@ Sil: gwerkt aan CGI presentatie + Trello
 Boi: ideeen bedacht meegekeken met trello en naar clyde presentatie
 
 ---
-### Standup dag 20/03/2025  
+### Standup Donderdag 20/03/2025  
 
 Sienne: bij playgrounds.
 
@@ -159,9 +159,7 @@ Sil: Gewerkt aan de core gameplay, concept, miro en trello.
 Boi: Gewerkt aan de core gameplay, concept, miro en trello. Unity en git opgezet.
 
 ---
-### Datum:  Maandag 24/03/2025  
-
-standup  
+### Standup Maandag 24/03/2025   
 
 Sil: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies. 
  
@@ -178,3 +176,21 @@ Sienne: niet aanwezig (school examens denk)
 Noa: ziek  
 
 Zhahir: niet aanwezig (school examens denk)  
+
+### Standdown
+
+Boi: code + git conventies bewerken, begonnen aan bal script.
+
+Teo: Lobby gemaakt en dan spelers kunnen joinen. Koning kan alles besturen.
+
+Sil: Flippers laten roteren, ook meerdere tegerlijkertijd. Laten colliden met colliders terwijl je ronddraait en dat niks er doorheen valt.
+
+Clyde: ?
+
+Sienne: ?
+
+Noa: ziek
+
+Zhahir: ?
+
+Elissa: ?
