@@ -1,6 +1,6 @@
 ## Stand up & standdown document van Groep 03 
 
-# Bij gehouden door: blijkbaar iedereen + sienne
+### Bij gehouden door: blijkbaar iedereen + sienne
 Backup: Elisa
 
 ---
