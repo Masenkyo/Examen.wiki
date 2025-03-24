@@ -170,11 +170,19 @@ Boi: Gewerkt aan de core gameplay, concept, miro en trello. Unity en git opgezet
 ### Datum:  Maandag 24/03/2025  
 
 standup  
-Sil: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies.  
+
+Sil: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies. 
+ 
 Boi: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies.  
+
 Teo: Beginnen aan het project en een onderwerp kiezen op Trello. Werken aan de code conventies.  
+
 Elissa: beginnen Level design maken.  
+
 Clyde: Werken aan styleboard  
+
 Sienne: niet aanwezig (school examens denk)  
+
 Noa: ziek  
+
 Zhahir: niet aanwezig (school examens denk)  
