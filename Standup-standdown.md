@@ -211,7 +211,7 @@ Elissa:   ook kijken wachten op update van de andere artist.
 
 Zhahir:  niet aanwezig afspraak met docent in ochtend
 
-Clyde:  
+Clyde:   verder met artstyle (art bible)
 
 ### Standdown
 
