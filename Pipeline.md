@@ -14,7 +14,7 @@
 - **Scrum Master Back-Up**: Clyde  
 - **Sound**: Zhahir  
 - **Art lead**: Allisa
-- **Art lead Back-Up**: Sienne  
+- **Art lead Back-Up**: ( 25/03/2025. word nog overlegt)
 - **Concept art**: Noa/Sienne  
 - **Concept art Back-Up**: Alle artists  
 
