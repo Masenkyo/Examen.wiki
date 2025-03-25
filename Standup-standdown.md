@@ -234,7 +234,7 @@ Clyde:
   
   
   
-  
+  ##standup Datum 25/03/2025
   
   
 
@@ -253,3 +253,29 @@ Elissa:
 Zhahir:
 
 Clyde:
+
+### Standdown
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+
+  
+  
+  
+  
+  
+  
+
