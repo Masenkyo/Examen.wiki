@@ -219,7 +219,7 @@ Boi:
 
 Teo:  
 
-Sil:  
+Sil:  Flippers laten controllen door controllers, speed up flipper, flipper speed scaled met hoeveel je de joystick beweegt. Ook heb ik level generation gemaakt en dat de level volgorde altijd random is voor variatie + customizable.
 
 Sienne:  
 
@@ -232,11 +232,7 @@ Zhahir:
 Clyde:  
 
   
-  
-  
-  ##standup Datum 25/03/2025
-  
-  
+### Standup Woensdag 26/03/2025  
 
 Boi:
 
