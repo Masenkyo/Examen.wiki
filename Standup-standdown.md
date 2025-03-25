@@ -171,7 +171,7 @@ Elissa: beginnen Level design maken.
 
 Clyde: Werken aan styleboard  
 
-Sienne: niet aanwezig (school examens denk)  
+Sienne: niet aanwezig (2 mondeling examens)  
 
 Noa: ziek  
 
@@ -187,7 +187,7 @@ Sil: Flippers laten roteren, ook meerdere tegerlijkertijd. Laten colliden met co
 
 Clyde: ?
 
-Sienne: ?
+Sienne: niet aanwezig (2 mondeling examens)  
 
 Noa: ziek
 
@@ -197,19 +197,19 @@ Elissa: ?
 
 ### Standup Dinsdag 25/03/2025
 
-Boi:  
+Boi:  verder met camera bewerken.
 
-Teo:  
+Teo:  lobby code afmaken en controllers coderen.
 
-Sil:  
+Sil:   flippers kijken of af te maken. en als af is. helpen teo met controllers code
 
-Sienne:  
+Sienne:  notuleren. iets kiezen voor sprint 1 backlog om te doen, en bij gepraat worden wat te stand van zaken is met de artist
 
-Noa:  
+Noa:  ook kijken wachten op update van de andere artist (in verband met ziek zijn gisteren)
 
-Elissa:  
+Elissa:   ook kijken wachten op update van de andere artist.
 
-Zhahir:  
+Zhahir:  niet aanwezig afspraak met docent in ochtend
 
 Clyde:  
 
