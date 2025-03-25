@@ -13,7 +13,7 @@
 - **Notulist**: Sienne/Noa  
 - **Scrum Master Back-Up**: Clyde  
 - **Sound**: Zhahir  
-- **Art lead**: Clyde  
+- **Art lead**: Allisa
 - **Art lead Back-Up**: Sienne  
 - **Concept art**: Noa/Sienne  
 - **Concept art Back-Up**: Alle artists  
