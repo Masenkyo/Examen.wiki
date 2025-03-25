@@ -31,16 +31,10 @@ Backup: Elisa
 # Artist te laat
 
 Sienne:  
--
--
 Clyde: 
--
 Noa:
--
-Zhahir
--
-Elissa
--
+Zhahir:
+Elissa:
 
 # Devs te laat
 
