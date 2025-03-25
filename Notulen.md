@@ -18,6 +18,12 @@ Backup: Elisa
 - tussen 9:00 en 9:15 aanwezig zijn anders word het opgeschreven.
 - te laat komen moet gemeld worden op whatsapp
 -  en afwezigheid moet minstes 1 dag van te voren gemeld worden.
+- (25/03/2025) we hebben de taken veranderd van het team, Noa is nu de nieuwe backup nutalist  voor Sienne (kijk pipeline voor meer info)
+
+
+
+
+
 
 
 # te laat datum lijst:
@@ -112,7 +118,17 @@ sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband e
 sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband een onduidelijkheid en communicatie met de devs en ellise,die toen de backup was voor sienne. is op deze dag geen documenten bij gehouden. :(
 
 
+# Datum:  Dinsdag/25/03/2025
 
+
+Info over de dag:
+we hebbe in de ochtend afspraken gemaakt voor wie nu de de main rollen opzich neemt voor het project
+
+
+
+Afspraken vandaag gemaakt:
+
+- vandaag hebbe we de taken veranderd van het team, Noa is nu de nieuwe backup nutalist  voor Sienne (kijk pipeline voor meer info)
 
 
 
