@@ -60,6 +60,7 @@ Sil
 - Alissa is op dinsdag 25 maart afwezigheid inverband examens
 - zhahir is op maandag  24 maart 1 uurtje afwezig inverband een prive afspraak
 - Sil is op donderdag 20 maart online aan het werk inverband met 2 afspraken
+- Sienne heeft aangegeven. donderdag ochtend en begin middag 27 maart afwezig te zijn inverband met een tandarts afspraak.
 
 
 
