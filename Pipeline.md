@@ -2,18 +2,20 @@
 
 ## Roles
 
-### Developers
+### Developers  
 - **Lead Developer**: Boi  
 - **Scrummaster**: Sil  
-- **pixel-art**: Teo  (eventueel)
-
-### Artists
+- **Product Owner**: Sil  
+- **Product Owner Back-Up**: Teo  
+  
+### Artists  
 - **Notulist**: Sienne/Noa  
-- **Scrum Master Back-Up**: Elissa
-- **Product Owner**: Sienne  
+- **Scrum Master Back-Up**: Clyde  
 - **Sound**: Zhahir  
 - **Art lead**: Clyde  
-- **Concept art**: All artists 
+- **Art lead Back-Up**: Sienne  
+- **Concept art**: Noa/Sienne  
+- **Concept art Back-Up**: Alle artists  
 
 ---
 
