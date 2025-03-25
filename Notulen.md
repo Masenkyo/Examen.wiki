@@ -1,7 +1,7 @@
 Logboek Documentatie Groep 03
 
 bijgehouden door: Sienne Nijdam
-Backup: Elisa
+Backup: Noa
 
 
 # Vaste afspraken lijst:
@@ -19,6 +19,8 @@ Backup: Elisa
 - te laat komen moet gemeld worden op whatsapp
 -  en afwezigheid moet minstes 1 dag van te voren gemeld worden.
 - (25/03/2025) we hebben de taken veranderd van het team, Noa is nu de nieuwe backup nutalist  voor Sienne (kijk pipeline voor meer info)
+- (25/03/2025) vandaag hebbe we ongeveer een artstyle richting waar we heen gaan. maar die style daar is allisa beter mee bekend dus hebbe we als team besloten dat zei art lead word.
+
 
 
 
@@ -124,6 +126,7 @@ we hebbe in de ochtend afspraken gemaakt voor wie nu de de main rollen opzich ne
 Afspraken vandaag gemaakt:
 
 - vandaag hebbe we de taken veranderd van het team, Noa is nu de nieuwe backup nutalist  voor Sienne (kijk pipeline voor meer info)
+- vandaag hebbe we ongeveer een artstyle richting waar we heen gaan. maar die style daar is allisa beter mee bekend dus hebbe we als team besloten dat zei art lead word.
 
 
 
