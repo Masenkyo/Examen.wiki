@@ -215,21 +215,21 @@ Clyde:   verder met artstyle (art bible)
 
 ### Standdown
 
-Boi:  
+Boi:   aan bal code gewerkt. en aan de camera code gwerkt.
 
-Teo:  
+Teo:  Aan de lobby  code gewerkt
 
 Sil:  Flippers laten controllen door controllers, speed up flipper, flipper speed scaled met hoeveel je de joystick beweegt. Ook heb ik level generation gemaakt en dat de level volgorde altijd random is voor variatie + customizable.
 
-Sienne:  
+Sienne:  Alles genotuleert voor vandaag. en gewerkt aan de artbible.
 
-Noa:  
+Noa:  Schetsen gemaakt voor de themas, en de icons uitgewerkt
 
-Elissa:  
+Elissa:  gewerkt samen met nao aan thema's en de balletjes gemaakt.
 
-Zhahir:  
+Zhahir:  Gewerkt aan de gameplay soundtrack
 
-Clyde:  
+Clyde:  gewerkt aan art.
 
   
 ### Standup Woensdag 26/03/2025  
