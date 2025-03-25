@@ -6,6 +6,7 @@
 - **Lead Developer**: Boi  
 - **Scrummaster**: Sil  
 - **Product Owner**: Sil  
+- **Notulist Back-Up**: Sil  
 - **Product Owner Back-Up**: Teo  
   
 ### Artists  
