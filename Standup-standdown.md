@@ -194,3 +194,62 @@ Noa: ziek
 Zhahir: ?
 
 Elissa: ?
+
+### Standup Dinsdag 25/03/2025
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+
+### Standdown
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+
+
+
+
+
+
+
+
+Boi:
+
+Teo:
+
+Sil:
+
+Sienne:
+
+Noa:
+
+Elissa:
+
+Zhahir:
+
+Clyde:
