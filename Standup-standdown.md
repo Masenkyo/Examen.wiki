@@ -1,7 +1,7 @@
 ## Stand up & standdown document van Groep 03 
 
-### Bij gehouden door: blijkbaar iedereen + sienne
-Backup: Elisa
+### Bij gehouden door:Sienne
+Backup: Elisa, daarna extra back up Sill
 
 ---
  ### Standup  maandag 17/03/2025 
