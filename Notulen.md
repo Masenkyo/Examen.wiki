@@ -20,6 +20,7 @@ Backup: Noa
 -  en afwezigheid moet minstes 1 dag van te voren gemeld worden.
 - (25/03/2025) we hebben de taken veranderd van het team, Noa is nu de nieuwe backup nutalist  voor Sienne (kijk pipeline voor meer info)
 - (25/03/2025) vandaag hebbe we ongeveer een artstyle richting waar we heen gaan. maar die style daar is allisa beter mee bekend dus hebbe we als team besloten dat zei art lead word.
+- (25/03/2025) eind van de dag hebbe we overlegt en besloten Noa Als backupartist te maken.
 
 
 
@@ -119,14 +120,20 @@ sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband e
 
 
 Info over de dag:
-we hebbe in de ochtend afspraken gemaakt voor wie nu de de main rollen opzich neemt voor het project
+we hebbe in de ochtend afspraken gemaakt voor wie nu de de main rollen opzich neemt voor het project.
+allisa heeft de rol tot zich genomen en als backup lead artist Noa. verder is er meer aan de code gewerkt. en is er een begin gemaakt aan de the art bible. en is er gewerkt aan final assets.
 
 
 
 Afspraken vandaag gemaakt:
 
 - vandaag hebbe we de taken veranderd van het team, Noa is nu de nieuwe backup nutalist  voor Sienne (kijk pipeline voor meer info)
-- vandaag hebbe we ongeveer een artstyle richting waar we heen gaan. maar die style daar is allisa beter mee bekend dus hebbe we als team besloten dat zei art lead word.
+- vandaag hebbe we ongeveer een artstyle richting waar we heen gaan. en die style daar is allisa beter mee bekend dus hebbe we als team besloten dat zei art lead word.
+-  eind van de dag hebbe we overlegt en besloten Noa Als backupartist te maken.
+
+
+
+# Datum:  Woensdag/26/03/2025
 
 
 
