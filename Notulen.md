@@ -104,3 +104,16 @@ Afspraken vandaag gemaakt:
 -  en afwezigheid moet minstes 1 dag van te voren gemeld worden.
 
 
+
+# Datum:  donderdag/20/03/2025
+sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband een onduidelijkheid en communicatie met de devs en ellise,die toen de backup was voor sienne. is op deze dag geen documenten bij gehouden. :(
+
+# Datum:  maandag/24/03/2025
+sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband een onduidelijkheid en communicatie met de devs en ellise,die toen de backup was voor sienne. is op deze dag geen documenten bij gehouden. :(
+
+
+
+
+
+
+
