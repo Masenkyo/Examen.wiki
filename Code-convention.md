@@ -18,21 +18,8 @@ string Name; // correct
 
 ***
 
-## 3: Attributes have to be above the declaration
+## 3: If modifying code, make sure it keeps its original functionality!
 
-Example:
-```cpp
-// correct:
-[SerializeField]
-int health;
-
-// correct:
-[Flags]
-enum AttackTypes { none, normal, heavy, special } 
-
-// incorrect:
-[SerializeField] string name;
-```
 
 ***
 
@@ -129,7 +116,3 @@ foreach(var e in new(Action, int)[]
   
 Things have to be open to extension, closed to modification.  
 If you've made some system, make it possible to add-on functionality without modifying the original code!
-
-***
-
-## 10: If modifying code, make sure it keeps its original functionality!
