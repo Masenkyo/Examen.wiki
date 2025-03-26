@@ -115,7 +115,7 @@ Afspraken vandaag gemaakt:
 sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband een onduidelijkheid en communicatie met de devs en ellise,die toen de backup was voor sienne. is op deze dag geen documenten bij gehouden. :(
 
 # Datum:  maandag/24/03/2025
-sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband een onduidelijkheid en communicatie met de devs en ellise,die toen de backup was voor sienne. is op deze dag geen documenten bij gehouden. :(
+sienne was deze dag niet aanwezig omdat die naar playground ging. en inverband een onduidelijkheid en communicatie met de devs en ellise,die toen de backup was voor sienne. is op deze dag geen documenten bij gehouden.  :(
 
 
 # Datum:  Dinsdag/25/03/2025
@@ -137,6 +137,14 @@ Afspraken vandaag gemaakt:
 
 # Datum:  Woensdag/26/03/2025
 
+Info over de dag:
 
+vandaag hebbe de artist veel final assets gemaakt. sienne gaf advies om ook veel schetsen en thumbnails te maken en te spelen in unity om een duidelijker en samenhangend beeld te krijgen voor de art. zharir had nieuwe nummers gemaakt voor de game, en noa en allisa waren gaan werken aan assets. het team heeft ook een overleg gehad over de manier hoe we muren willen implementeren.
+
+Afspraken vandaag gemaakt:
+
+- we hebbe afgesproken dat zharir een concept maakt voor de environment
+-  en clyde een concept maakt voor de flippers.
+- sienne heeft  aangeven  uiterlijk dinsdags klaar te zijn met de art bible. vanwege afspraken op donderdag. 27 maart.
 
 
