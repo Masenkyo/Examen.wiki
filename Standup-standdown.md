@@ -242,13 +242,13 @@ Sil: werken aan een nieuw kaartje in trello, moet die nog kiezen
 
 Sienne: verder met de artbible en notuleren.
 
-Noa: te laat
+Noa: (niet aanwezig bij standup) gaat werken aan de icoontjes voor de balletjes en aan de flippers als er nog tijd is
 
 Elissa: assets in unity zetten. en testen of het werkt. en daarna verder met de ballen.
 
 Zhahir: gaat vandaag meerdere soundtracks maken.
 
-Clyde: te laat. (vanwege buikpijn)
+Clyde: (niet aanwezig bij standup, vanwege buikpijn)
 
 ### Standdown
 
