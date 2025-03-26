@@ -252,21 +252,21 @@ Clyde: (niet aanwezig bij standup, vanwege buikpijn) de perzik asset maken. En d
 
 ### Standdown
 
-Boi:  
+Boi:  Voornamelijk kleine fixes gedaan, en verder gewerkt aan de bal
 
-Teo:  
+Teo:  bijna gedestributeerd controllers
 
 Sil: cave lvl added + modified prefabs for easier playthrough + sorted develop branch and made game scene + working on pinball flipper.  
 
-Sienne:  
+Sienne:  gewerkt aan de art bibel overleg met docenten en met art team
 
-Noa:  
+Noa:  concepten gewerkt voor de iconen en uitgewerkt
 
-Elissa:  
+Elissa:  gwerkt aan ballejtes research voor doelgroep
 
-Zhahir:  
+Zhahir:  soundtracks gemaakt
 
-Clyde:  
+Clyde:   art gemaakt
 
 ### Standup donderdag 27/03/2025  
 
