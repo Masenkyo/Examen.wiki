@@ -256,7 +256,7 @@ Boi:
 
 Teo:  
 
-Sil:  
+Sil: cave lvl added + modified prefabs for easier playthrough + sorted develop branch and made game scene + working on pinball flipper.  
 
 Sienne:  
 
