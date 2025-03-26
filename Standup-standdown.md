@@ -234,6 +234,42 @@ Clyde:  gewerkt aan art.
   
 ### Standup Woensdag 26/03/2025  
 
+Boi: kleine dingetje aanpassen met waar die gister mee bezig was. en daarna een nieuw kaartje uitzoeken om te gaan op trello
+
+Teo: werken aan controleren voor spelers code
+
+Sil: werken aan een nieuw kaartje in trello, moet die nog kiezen
+
+Sienne: verder met de artbible en notuleren.
+
+Noa: te laat
+
+Elissa: assets in unity zetten. en testen of het werkt. en daarna verder met de ballen.
+
+Zhahir: gaat vandaag meerdere soundtracks maken.
+
+Clyde: te laat.
+
+### Standdown
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+
+### Standup donderdag 27/03/2025  
+
 Boi:
 
 Teo:
@@ -267,6 +303,9 @@ Elissa:
 Zhahir:  
 
 Clyde:  
+
+  
+  
 
   
   
