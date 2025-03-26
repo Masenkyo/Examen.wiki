@@ -248,7 +248,7 @@ Elissa: assets in unity zetten. en testen of het werkt. en daarna verder met de 
 
 Zhahir: gaat vandaag meerdere soundtracks maken.
 
-Clyde: te laat.
+Clyde: te laat. (vanwege buikpijn)
 
 ### Standdown
 
