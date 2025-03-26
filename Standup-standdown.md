@@ -248,7 +248,7 @@ Elissa: assets in unity zetten. en testen of het werkt. en daarna verder met de 
 
 Zhahir: gaat vandaag meerdere soundtracks maken.
 
-Clyde: (niet aanwezig bij standup, vanwege buikpijn)
+Clyde: (niet aanwezig bij standup, vanwege buikpijn) de perzik asset maken. En de flipper asset maken.
 
 ### Standdown
 
