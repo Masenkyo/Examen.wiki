@@ -18,7 +18,7 @@ string Name; // correct
 
 ***
 
-## 3: If modifying code, make sure it keeps its original functionality!
+## 3: If modifying code that isn't yours, make sure it keeps its original functionality!
 
 
 ***
