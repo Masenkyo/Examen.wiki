@@ -160,5 +160,6 @@ Afspraken vandaag gemaakt:
 
 Info over de dag:
 
-vandaag hebbe we in de ochtend een grote meeeting gehad met zowel de devs als de artists. en is besproken hoe we nu te werk gaan. plus is de trello aan gepast door sil en clyde (teamwork) ook gingen we later op de middag met ze alle playtesten. ook wil ik er nog bij schrijven dat de devs ontzettend snel en goed te werk gaan met code schrijven.
+vandaag hebbe we in de ochtend een grote meeeting gehad met zowel de devs als de artists. en is besproken hoe we nu te werk gaan. plus is de trello aan gepast door sil en clyde (teamwork) ook gingen we later op de middag met ze alle playtesten, behalve zharir want die was helaas ziek. ook wil ik er nog bij schrijven dat de devs ontzettend snel en goed te werk gaan met code schrijven.
 
+Afspraken vandaag gemaakt:
