@@ -64,7 +64,10 @@ Sil
 - Sil is op donderdag 20 maart online aan het werk inverband met 2 afspraken
 - Sienne heeft aangegeven. donderdag ochtend en begin middag 27 maart afwezig te zijn inverband met een tandarts afspraak.
 
-
+# Niet nagekomen regels
+Er is een regel waar je alles in de folder moet zetten van hetgene waarvan je aan werkt en dat werd niet gedaan door Teo.
+Er is een regel dat je niet userstories moet zetten in to do en ook niet mag bewegen naar andere plekken als je geen scrum master bent en dit werd door Teo overtreden
+Er is een regel dat je als lead dev alleen dingen in to-do, doing, review en done mag verplaatsen alleen overtrede boi die regel
 
 # Datum: Maandag  17/03/2025
 
