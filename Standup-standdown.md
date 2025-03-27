@@ -1,7 +1,7 @@
 ## Stand up & standdown document van Groep 03 
 
 ### Bij gehouden door:Sienne
-Backup: Elisa, daarna extra back up Sill
+Backup: Noa, daarna extra back up Sill
 
 ---
  ### Standup  maandag 17/03/2025 
@@ -270,21 +270,21 @@ Clyde:   art gemaakt
 
 ### Standup donderdag 27/03/2025  
 
-Boi:
+Boi: werk van gister afmaken en nieuw kaartje op trello uitkiezen
 
-Teo:
+Teo: zelfde als boi
 
-Sil:
+Sil: keuzen maken voor game en op basis daarvan verder aan features 
 
-Sienne:
+Sienne: (later wegens afspraak)
 
-Noa:
+Noa: keuze maken voor de game en veder werken aan concept art en art sheets maken
 
-Elissa:
+Elissa: keuzen maken voor de game, concept art voor de flippers
 
-Zhahir:
+Zhahir: Ziek
 
-Clyde:
+Clyde: keuze maken voor de game, veder aan de perzik, concept voor de flippers 
 
 ### Standdown
 
