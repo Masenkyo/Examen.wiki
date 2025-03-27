@@ -288,21 +288,21 @@ Clyde: keuze maken voor de game, veder aan de perzik, concept voor de flippers
 
 ### Standdown
 
-Boi:  
+Boi:  play test samen met team gedaan, kleine fixes gedaan voor de bal en camera. en dinge nagekeken. en nu de 3 faces code aan tepassen dat het rond word.
 
-Teo:  
+Teo:  play test samen met team gedaan. flipper distributie.
 
-Sil:  
+Sil:  play test samen met team gedaan. kleine bugs gefixed. en main dinge aangepast in the branch.
 
-Sienne:  
+Sienne:  play test samen met team gedaan. kleine stukje gedaan aan art bible. had een tandarts afspraak en afspraak met docent. en genotuleerd
 
-Noa:  
+Noa:  play test samen met team gedaan. concept voor de bal uitgewerkt. en wat schetsen voor de flippers gemaakt
 
-Elissa:  
+Elissa:  play test samen met team gedaan. Ui schetsen en damages voor de bal  schetsen
 
-Zhahir:  
+Zhahir:  Ziek
 
-Clyde:  
+Clyde:  play test samen met team gedaan, trello aangepast met sill. en het team gebrieft over de playtest etc.
 
   ### Standup datum: 26/03/2025  
 
