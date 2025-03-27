@@ -232,7 +232,7 @@ Zhahir:  Gewerkt aan de gameplay soundtrack
 Clyde:  gewerkt aan art.
 
   
-### Standup Woensdag 26/03/2025  
+### Standup Woensdag 27/03/2025  
 
 Boi: kleine dingetje aanpassen met waar die gister mee bezig was. en daarna een nieuw kaartje uitzoeken om te gaan op trello
 
@@ -276,7 +276,7 @@ Teo: zelfde als boi
 
 Sil: keuzen maken voor game en op basis daarvan verder aan features 
 
-Sienne: (later wegens afspraak)
+Sienne: (later wegens afspraak) gaat verder met notuleren en de artbible en later op de dag playtesten.
 
 Noa: keuze maken voor de game en veder werken aan concept art en art sheets maken
 
@@ -304,6 +304,42 @@ Zhahir:
 
 Clyde:  
 
+  ### Standup datum: 26/03/2025  
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+
+### Standup datum: 26/03/2025  
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+  
   
   
 
