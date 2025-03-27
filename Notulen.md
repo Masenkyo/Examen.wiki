@@ -63,6 +63,9 @@ Sil
 - zhahir is op maandag  24 maart 1 uurtje afwezig inverband een prive afspraak
 - Sil is op donderdag 20 maart online aan het werk inverband met 2 afspraken
 - Sienne heeft aangegeven. donderdag ochtend en begin middag 27 maart afwezig te zijn inverband met een tandarts afspraak.
+- sienne heeft aan gegeven 1 april er in de ochtend niet te zijn inverband mondeling examens.
+- 31 maart heeft allisa om 11:15 een mondeling examens.
+
 
 # Niet nagekomen regels
 Er is een regel waar je alles in de folder moet zetten van hetgene waarvan je aan werkt en dat werd niet gedaan door Teo.
@@ -153,4 +156,9 @@ Afspraken vandaag gemaakt:
 -  en clyde een concept maakt voor de flippers.
 - sienne heeft  aangeven  uiterlijk dinsdags klaar te zijn met de art bible. vanwege afspraken op donderdag. 27 maart.
 
+# Datum:  Donderdag/27/03/2025
+
+Info over de dag:
+
+vandaag hebbe we in de ochtend een grote meeeting gehad met zowel de devs als de artists. en is besproken hoe we nu te werk gaan. plus is de trello aan gepast door sil en clyde (teamwork) ook gingen we later op de middag met ze alle playtesten. ook wil ik er nog bij schrijven dat de devs ontzettend snel en goed te werk gaan met code schrijven.
 
