@@ -324,9 +324,9 @@ Clyde:
 
 ### Standup maandag: 26/03/2025  
 
-Boi:  (afwezig inverband een les)
+Boi:  (afwezig inverband een les) gaat kijken wat die gaat doen vandaag
 
-Teo:  (afwezig inverband een les)
+Teo:  (afwezig inverband een les) verder met code voor de icons
 
 Sil:  Ziek
 
