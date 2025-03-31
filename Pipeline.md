@@ -7,14 +7,17 @@
 - **Scrummaster**: Sil  
 - **Product Owner**: Sil  
 - **Notulist Back-Up**: Sil  
-- **Product Owner Back-Up**: Teo  
+- **Product Owner Back-Up voor the Back-up**: Teo  
   
 ### Artists  
-- **Notulist**: Sienne/Noa  
+- **Notulist**: Sienne/ back up:Noa  
+- **notulist Back-up voor the back up voor the Back-up: Allisa
+- **notulist Back-up voor the back up voor the Back-up voor the Back-up : Clyde
+- **notulist Back-up voor the back up voor the Back-up voor the Back-up voor the Back-up : Zharir
 - **Scrum Master Back-Up**: Clyde  
 - **Sound**: Zhahir  
 - **Art lead**: Allisa
-- **Art lead Back-Up**: ( 25/03/2025. word nog overlegt)
+- **Art lead Back-Up**: Noa
 - **Concept art**: Noa/Sienne  
 - **Concept art Back-Up**: Alle artists  
 
