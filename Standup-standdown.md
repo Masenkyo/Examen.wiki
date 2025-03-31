@@ -303,26 +303,7 @@ Elissa:  play test samen met team gedaan. Ui schetsen en damages voor de bal  sc
 Zhahir:  Ziek
 
 Clyde:  play test samen met team gedaan, trello aangepast met sill. en het team gebrieft over de playtest etc.
-
-  ### Standup Maandag: 31/03/2025  
-
-Boi:  
-
-Teo:  
-
-Sil:  
-
-Sienne:  
-
-Noa:  
-
-Elissa:  
-
-Zhahir:  
-
-Clyde:  
-
-### Standup maandag: 26/03/2025  
+### Standup Maandag: 31/03/2025  
 
 Boi:  (afwezig inverband een les) gaat kijken wat die gaat doen vandaag
 
