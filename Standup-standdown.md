@@ -315,7 +315,7 @@ Teo:  (afwezig inverband een les) verder met code voor de icons
 
 Sil:  Ziek
 
-Sienne:  Ik ga art bible hopelijk afkrijgen, en daarna concept thumbnails maken voor de envorinment/beeld van de map.
+Sienne:  Ik ga de Persona maken en ga art bible hopelijk afkrijgen, en daarna concept thumbnails maken voor de envorinment/beeld van de map.
 
 Noa: (te laaat vanwege migraine aanval) verder aan schetsen maken voor de flippers. En misschien een begin maken voor de presentatie voor sprint 1
 
@@ -323,7 +323,7 @@ Elissa:  werken aan der nl examen. UI schetsen maken.
 
 Zhahir:  verder met de soundtrack van de lobby
 
-Clyde:  perzik assets schetsen maken en fases daarna afmaken.
+Clyde:  de dedriebrifinh maken en perzik assets schetsen maken en fases daarna afmaken.
   
 ### Standdown  
 
