@@ -195,6 +195,7 @@ Zhahir: ?
 
 Elissa: ?
 
+---
 ### Standup Dinsdag 25/03/2025
 
 Boi:  verder met camera bewerken.
@@ -231,7 +232,7 @@ Zhahir:  Gewerkt aan de gameplay soundtrack
 
 Clyde:  gewerkt aan art.
 
-  
+---
 ### Standup Woensdag 27/03/2025  
 
 Boi: kleine dingetje aanpassen met waar die gister mee bezig was. en daarna een nieuw kaartje uitzoeken om te gaan op trello
@@ -268,6 +269,7 @@ Zhahir:  soundtracks gemaakt
 
 Clyde:   art gemaakt
 
+---
 ### Standup donderdag 27/03/2025  
 
 Boi: werk van gister afmaken en nieuw kaartje op trello uitkiezen
@@ -304,6 +306,7 @@ Zhahir:  Ziek
 
 Clyde:  play test samen met team gedaan, trello aangepast met sill. en het team gebrieft over de playtest etc.
 
+---
 ### Standup Maandag: 31/03/2025  
 
 Boi:  (afwezig inverband een les) gaat kijken wat die gaat doen vandaag
@@ -340,6 +343,7 @@ Zhahir:
 
 Clyde:  
 
+---
 ### Standup datum: 26/03/2025  
 
 Boi:  
@@ -358,9 +362,25 @@ Zhahir:
 
 Clyde:  
   
-  
-  
+### Standdown
 
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+  
+---
   
   
   
