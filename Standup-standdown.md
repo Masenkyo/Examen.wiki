@@ -327,21 +327,21 @@ Clyde:  de dedriebrifinh maken en perzik assets schetsen maken en fases daarna a
   
 ### Standdown  
 
-Boi:  
+Boi:  code voor het vallen en schade nemen van de material
 
-Teo:  
+Teo:  sil geholpen met een programeer probleem
 
-Sil:  
+Sil:  ziek maar had thuis gewerkt aan de cutscene, hij heeft ervoor gezorgt dat de camera begint bij het einde van alle levels.
 
-Sienne:  
+Sienne:   persona gemaakt en debrief samen met clyde. en art bible versie 1 nu afgemaakt. en genotuleerd
 
-Noa:  
+Noa:  gewerkt aan thumbnails voor de icons. concepten voor het start scherm. en aan de presentatie gewerkt
 
-Elissa:  
+Elissa:  nl examen gemaakt. en schetsen gemaakt voor de ui voor de spelers.
 
-Zhahir:  
+Zhahir:   main menu en gameplay muziek gemaakt
 
-Clyde:  
+Clyde:  persona gemaakt en debrief samen met sienne, play testers gevraagt voor morgen. en playtest vragen voorbereid.
 
 ---
 ### Standup datum: 26/03/2025  
