@@ -65,6 +65,8 @@ Sil
 - Sienne heeft aangegeven. donderdag ochtend en begin middag 27 maart afwezig te zijn inverband met een tandarts afspraak.
 - sienne heeft aan gegeven 1 april er in de ochtend niet te zijn inverband mondeling examens.
 - 31 maart heeft allisa om 11:15 een mondeling examens.
+- zharir heeft aan gegeven om 2 april 15:00 te vertrekken vanwegen een afspraak met werk.
+
 
 
 # Niet nagekomen regels
