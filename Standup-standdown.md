@@ -346,7 +346,7 @@ Clyde:  persona gemaakt en debrief samen met sienne, play testers gevraagt voor 
 ---
 ### Standup datum: 01/04/2025  
 
-Boi:  Verder aan de shader werken die hij gister is begonnen
+Boi:  Verder aan de shader werken
 
 Teo:  Verder aan de pointers van waar de volgende flippers zijn
 
