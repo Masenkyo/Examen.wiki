@@ -364,21 +364,21 @@ Clyde:  huisarts, blijft thuis of komt later
   
 ### Standdown datum: 01/04/2025  
 
-Boi:  
+Boi:  Gewerekt aan de shader, het is bijna af
 
-Teo:  
+Teo:  markers en gereset van bal. win conditie.
 
 Sil:  vandaag heb ik dingen gemerged, gefixed, geadd, errors gefixed, dingen gesort, Trello bijwerken en mooi maken, mensen vertellen wat ze moeten doen voor de sprint review en vragen of bepaalde mensen nog dingen kunnen fixen voor donderdag. Planning gemaakt voor de sprint review 1. Muziek toegevoegt.
 
-Sienne:  
+Sienne:  thumbnails gemaakt environment, docuementatie genoturleerd. moodboard style boards environment, en overleg gehad met alleisa over trello.
 
-Noa:  
+Noa:  conceptart gewerkt voor de tas waar producuten in vallen, en gewerkt aan de presentatie. en concepten gemaakt voor de presentatie.
 
-Elissa:  
+Elissa:  gewerkt aan ui schetsen. met sienne overlegt. de artbible gelezen, en wilt graag het morgen bespreken
 
-Zhahir:  
+Zhahir:  mainroom en soundtrack gemaakt en gepushed in github
 
-Clyde:  
+Clyde:  playtest georganiseerd.
   
 ---
 
