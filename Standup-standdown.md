@@ -354,7 +354,7 @@ Sil:  Kijken door de git en eventuele git merges en dan zoek ik verder naar een 
 
 Sienne:  hij heeft mondeling om 9 uur
 
-Noa:  te laat, fiets slot zit niet mee
+Noa:  werken aan presentatie en concept schetsen voor de flippers en icoontjes
 
 Elissa:  Schetsen maken voor UI
 
@@ -362,7 +362,7 @@ Zhahir:  Werken aan de soundtrack en sound effects: loading screen, knoppen, gel
 
 Clyde:  huisarts, blijft thuis of komt later
   
-### Standdown
+### Standdown datum 
 
 Boi:  
 
@@ -381,6 +381,24 @@ Zhahir:
 Clyde:  
   
 ---
+
+### Standdown
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
   
   
   
