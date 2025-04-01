@@ -344,7 +344,7 @@ Zhahir:   main menu en gameplay muziek gemaakt
 Clyde:  persona gemaakt en debrief samen met sienne, play testers gevraagt voor morgen. en playtest vragen voorbereid.
 
 ---
-### Standup datum: 01/04/2025  
+### Standup Dinsdag: 01/04/2025  
 
 Boi:  Verder aan de shader werken
 
