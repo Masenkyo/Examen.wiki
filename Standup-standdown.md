@@ -352,7 +352,7 @@ Teo:  Verder aan de pointers van waar de volgende flippers zijn
 
 Sil:  Kijken door de git en eventuele git merges en dan zoek ik verder naar een nieuw stuk om te doen aangezien de cutscene klaar is
 
-Sienne:  hij heeft mondeling om 9 uur
+Sienne:  hij heeft mondeling om 9 uur (daarna gaat die werken aan concept thumbnails en schetsen voor de environment)
 
 Noa:  werken aan presentatie en concept schetsen voor de flippers en icoontjes
 
@@ -362,7 +362,7 @@ Zhahir:  Werken aan de soundtrack en sound effects: loading screen, knoppen, gel
 
 Clyde:  huisarts, blijft thuis of komt later
   
-### Standdown datum 
+### Standdown datum: 01/04/2025  
 
 Boi:  
 
@@ -382,7 +382,7 @@ Clyde:
   
 ---
 
-### Standdown
+### Standup datum: 00/04/2025 
 
 Boi:  
 
@@ -399,6 +399,25 @@ Elissa:
 Zhahir:  
 
 Clyde:  
+  
+### Standdown datum: 00/04/2025 
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+  
   
   
   
