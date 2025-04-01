@@ -16,11 +16,13 @@ Backup: Noa
 -  we gaan maandag de pipeline doornemen 
 - sienne heeft afgeven dat die maandag 2 examens heeft dus een gedeelte afwezig is.
 - tussen 9:00 en 9:15 aanwezig zijn anders word het opgeschreven.
-- te laat komen moet gemeld worden op whatsapp
+- te laat komen moet gemeld worden op whatsapp.
 -  en afwezigheid moet minstes 1 dag van te voren gemeld worden.
 - (25/03/2025) we hebben de taken veranderd van het team, Noa is nu de nieuwe backup nutalist  voor Sienne (kijk pipeline voor meer info)
 - (25/03/2025) vandaag hebbe we ongeveer een artstyle richting waar we heen gaan. maar die style daar is allisa beter mee bekend dus hebbe we als team besloten dat zei art lead word.
 - (25/03/2025) eind van de dag hebbe we overlegt en besloten Noa Als backupartist te maken.
+- (31/03/2025)  afgesproken een playtest te organiseren met minstes 3 deelnemers met verschillende leeftijden. 
+- (01/04/2025) donderdag dag 3 april, om 10:30 playtest met 3 deelnemers.
 
 
 
@@ -164,4 +166,41 @@ Info over de dag:
 
 vandaag hebbe we in de ochtend een grote meeeting gehad met zowel de devs als de artists. en is besproken hoe we nu te werk gaan. plus is de trello aan gepast door sil en clyde (teamwork) ook gingen we later op de middag met ze alle playtesten, behalve zharir want die was helaas ziek. ook wil ik er nog bij schrijven dat de devs ontzettend snel en goed te werk gaan met code schrijven.
 
-Afspraken vandaag gemaakt:
+Afspraken vandaag gemaakt:  geen
+
+
+# Datum:  Maandag/31/03/2025
+
+Info over de dag:
+
+vandaag heeft iedereen hard gewerkt aan art maken en nog bepaalde pipaleren neer te zetten in welke richting we gaan, en de manier van werken met sil en clyde als  prater voor het team. ook is de trello wat aangepast. en heeft sienne de artbible afgemaakt. en heeft zharir wat nummers kunnen afmaken. en zijn er door noa en allisa wat assets gemaakt. en heeft allisa een begin gemaakt van de presentatie. ook hebbe we afgesproken dat we mensen laten playtesten de aankomende week. een 1e jaar. een 2e jaar en een docent rekenen (gerrit)
+
+afspraken vandaag gemaakt:
+
+- Dat we van plan zijn om, nog vóór de presentatie van sprint 1, een playtest te doen met drie verschillende leeftijdscategorieën.
+- 
+
+
+# Datum:  dinsdag/1/04/2025
+
+
+Info over de dag:
+
+Vandaag hebbe we goed overlegt hoe en wanneer we de playtest hebbe.die planning staat nu voor donderdag dag 3 april, om 10:30 Zijn de artist verder gegaan met thumbnails en schetsen.
+en de devs met code.
+
+
+afspraken vandaag gemaakt: 
+
+- donderdag dag 3 april, om 10:30 playtest met 3 deelnemers.
+
+
+
+# Datum:  Maandag/31/03/2025
+
+
+Info over de dag:
+
+
+
+afspraken vandaag gemaakt:
