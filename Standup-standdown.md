@@ -368,7 +368,7 @@ Boi:
 
 Teo:  
 
-Sil:  
+Sil:  vandaag heb ik dingen gemerged, gefixed, geadd, errors gefixed, dingen gesort, Trello bijwerken en mooi maken, mensen vertellen wat ze moeten doen voor de sprint review en vragen of bepaalde mensen nog dingen kunnen fixen voor donderdag. Planning gemaakt voor de sprint review 1. Muziek toegevoegt.
 
 Sienne:  
 
