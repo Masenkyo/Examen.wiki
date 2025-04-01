@@ -72,9 +72,9 @@ Sil
 
 
 # Aandachtspunten
-Er is een regel waar je alles in de folder moet zetten van hetgene waarvan je aan werkt.
-Er is een regel dat je niet userstories in To Do moet zetten, en ook niet mag bewegen naar andere plekken als je geen scrum master bent.
-Er is een regel dat je als lead dev alleen dingen in to-do, doing, review en done mag verplaatsen.
+- Er is een regel waar je alles in de folder moet zetten van hetgene waarvan je aan werkt.
+- Er is een regel dat je niet userstories in To Do moet zetten, en ook niet mag bewegen naar andere plekken als je geen scrum master bent.
+- Er is een regel dat je als lead dev alleen dingen in to-do, doing, review en done mag verplaatsen.
 
 # Datum: Maandag  17/03/2025
 
