@@ -352,7 +352,7 @@ Teo:  Verder aan de pointers van waar de volgende flippers zijn
 
 Sil:  Kijken door de git en eventuele git merges en dan zoek ik verder naar een nieuw stuk om te doen aangezien de cutscene klaar is
 
-Sienne:  hij heeft mondeling om 9 uur (daarna gaat die werken aan concept thumbnails en schetsen voor de environment)
+Sienne:  hij heeft mondeling om 9 uur (daarna gaat die werken aan concept thumbnails,schetsen en key art voor de environment/game)
 
 Noa:  werken aan presentatie en concept schetsen voor de flippers en icoontjes
 
