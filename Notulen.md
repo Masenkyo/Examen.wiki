@@ -71,10 +71,10 @@ Sil
 
 
 
-# Niet nagekomen regels
-Er is een regel waar je alles in de folder moet zetten van hetgene waarvan je aan werkt en dat werd niet gedaan door Teo.
-Er is een regel dat je niet userstories moet zetten in to do en ook niet mag bewegen naar andere plekken als je geen scrum master bent en dit werd door Teo overtreden
-Er is een regel dat je als lead dev alleen dingen in to-do, doing, review en done mag verplaatsen alleen overtrede boi die regel
+# Aandachtspunten
+Er is een regel waar je alles in de folder moet zetten van hetgene waarvan je aan werkt.
+Er is een regel dat je niet userstories in To Do moet zetten, en ook niet mag bewegen naar andere plekken als je geen scrum master bent.
+Er is een regel dat je als lead dev alleen dingen in to-do, doing, review en done mag verplaatsen.
 
 # Datum: Maandag  17/03/2025
 
