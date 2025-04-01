@@ -233,7 +233,7 @@ Zhahir:  Gewerkt aan de gameplay soundtrack
 Clyde:  gewerkt aan art.
 
 ---
-### Standup Woensdag 27/03/2025  
+### Standup Woensdag 26/03/2025  
 
 Boi: kleine dingetje aanpassen met waar die gister mee bezig was. en daarna een nieuw kaartje uitzoeken om te gaan op trello
 
