@@ -344,23 +344,23 @@ Zhahir:   main menu en gameplay muziek gemaakt
 Clyde:  persona gemaakt en debrief samen met sienne, play testers gevraagt voor morgen. en playtest vragen voorbereid.
 
 ---
-### Standup datum: 26/03/2025  
+### Standup datum: 01/04/2025  
 
-Boi:  
+Boi:  Verder aan de shader werken die hij gister is begonnen
 
-Teo:  
+Teo:  Verder aan de pointers van waar de volgende flippers zijn
 
-Sil:  
+Sil:  Kijken door de git en eventuele git merges en dan zoek ik verder naar een nieuw stuk om te doen aangezien de cutscene klaar is
 
-Sienne:  
+Sienne:  hij heeft mondeling om 9 uur
 
-Noa:  
+Noa:  te laat, fiets slot zit niet mee
 
-Elissa:  
+Elissa:  Schetsen maken voor UI
 
-Zhahir:  
+Zhahir:  Werken aan de soundtrack en sound effects: loading screen, knoppen, geluiden en bal geluiden
 
-Clyde:  
+Clyde:  huisarts, blijft thuis of komt later
   
 ### Standdown
 
