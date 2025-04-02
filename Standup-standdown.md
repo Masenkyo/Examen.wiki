@@ -382,6 +382,42 @@ Clyde:  playtest georganiseerd.
   
 ---
 
+### Standup datum: 02/04/2025 
+
+Boi:  shader proberen aftemaken.
+
+Teo:  bugs fixen
+
+Sil:  alles vandaag dat in de build zit goed bij elkaar zit en goed speelt
+
+Sienne:  overleg/feedback krijgen met allisa over  de artbible ik ga overleg met de artist over het goed pushen naar github en ik ga verder met thumbnails voor de environment en als ik die af ga ik nog reeks thumbnails maken voor de achtergrond thumbnails
+
+Noa:  (ziek)
+
+Elissa:  overleg met artbible met sienne. bespreken over mappen constructuur. en verder met dagmage faces voor de balletjes.
+
+Zhahir: UI uitleg  maken en flipper design
+
+Clyde:  Ziek
+  
+### Standdown datum: 02/04/2025 
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+  
 ### Standup datum: 00/04/2025 
 
 Boi:  
