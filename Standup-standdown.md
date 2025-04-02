@@ -402,21 +402,21 @@ Clyde:  Ziek
   
 ### Standdown datum: 02/04/2025 
 
-Boi:  
+Boi:  shader afgemaakt. en begonnen aan de progress bar. en een kleine fix gedaan naar de camera snelheid
 
-Teo:  
+Teo:  kleine aanpassingen
 
 Sil:  Dingen klaar zetten en implementeren in de game zodat we morgen alles kunnen builden.
 
-Sienne:  
+Sienne:  feedback gehad van elissa over de artbible. het daarna aangepast en verbeterd. daarna overleg met art team over de mappen structuur in unity. en daarna 6 thumbnails afgemaakt voor de level design. En de hele dag genotuleerd.
 
-Noa:  
+Noa:  [Ziek]
 
-Elissa:  
+Elissa:   meeting met sienne. meeting over mappen structuur met team. en gewerkt aan de fases van de assets als ze damage krijgen.
 
-Zhahir:  
+Zhahir:  (ging eerder weg van wege afspraak) maar die heeft gewerkt aan de concepts voor de flippers.
 
-Clyde:  
+Clyde:  [Ziek]
   
 ### Standup datum: 00/04/2025 
 
