@@ -173,7 +173,7 @@ Clyde: Werken aan styleboard
 
 Sienne: niet aanwezig (2 mondeling examens)  
 
-Noa: ziek  
+Noa: [ziek]
 
 Zhahir: niet aanwezig (school examens denk)  
 
@@ -284,7 +284,7 @@ Noa: keuze maken voor de game en veder werken aan concept art en art sheets make
 
 Elissa: keuzen maken voor de game, concept art voor de flippers
 
-Zhahir: Ziek
+Zhahir: [Ziek]
 
 Clyde: keuze maken voor de game, veder aan de perzik, concept voor de flippers 
 
@@ -302,7 +302,7 @@ Noa:  play test samen met team gedaan. concept voor de bal uitgewerkt. en wat sc
 
 Elissa:  play test samen met team gedaan. Ui schetsen en damages voor de bal  schetsen
 
-Zhahir:  Ziek
+Zhahir:  [Ziek]
 
 Clyde:  play test samen met team gedaan, trello aangepast met sill. en het team gebrieft over de playtest etc.
 
@@ -313,7 +313,7 @@ Boi:  (afwezig inverband een les) gaat kijken wat die gaat doen vandaag
 
 Teo:  (afwezig inverband een les) verder met code voor de icons
 
-Sil:  Ziek
+Sil:  [Ziek]
 
 Sienne:  Ik ga de Persona maken en ga art bible hopelijk afkrijgen, en daarna concept thumbnails maken voor de envorinment/beeld van de map.
 
@@ -331,7 +331,7 @@ Boi:  code voor het vallen en schade nemen van de material
 
 Teo:  sil geholpen met een programeer probleem
 
-Sil:  ziek maar had thuis gewerkt aan de cutscene, hij heeft ervoor gezorgt dat de camera begint bij het einde van alle levels.
+Sil:  [ziek] maar had thuis gewerkt aan de cutscene, hij heeft ervoor gezorgt dat de camera begint bij het einde van alle levels.
 
 Sienne:   persona gemaakt en debrief samen met clyde. en art bible versie 1 nu afgemaakt. en genotuleerd
 
@@ -392,7 +392,7 @@ Sil:  alles vandaag dat in de build zit goed bij elkaar zit en goed speelt
 
 Sienne:  overleg/feedback krijgen met allisa over  de artbible ik ga overleg met de artist over het goed pushen naar github en ik ga verder met thumbnails voor de environment en als ik die af ga ik nog reeks thumbnails maken voor de achtergrond thumbnails
 
-Noa:  (ziek)
+Noa:  [ziek] Gaat verder thuis aan de presentatie voor sprint 1 aankomende vrijdag. en verder met de icoontjes en de states en alles wat af is pushen op github
 
 Elissa:  overleg met artbible met sienne. bespreken over mappen constructuur. en verder met dagmage faces voor de balletjes.
 
