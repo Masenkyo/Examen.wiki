@@ -68,6 +68,7 @@ Sil
 - sienne heeft aan gegeven 1 april er in de ochtend niet te zijn inverband mondeling examens.
 - 31 maart heeft allisa om 11:15 een mondeling examens.
 - zharir heeft aan gegeven om 2 april 15:00 te vertrekken vanwegen een afspraak met werk.
+- op maandag 7 April  14:30 is elke artist weg en zijn ze ongeveer terug om 14:45
 
 
 
