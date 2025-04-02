@@ -406,7 +406,7 @@ Boi:
 
 Teo:  
 
-Sil:  
+Sil:  Dingen klaar zetten en implementeren in de game zodat we morgen alles kunnen builden.
 
 Sienne:  
 
