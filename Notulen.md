@@ -202,7 +202,7 @@ afspraken vandaag gemaakt:
 
 Info over de dag:
 
-de artist hebbe vandaag overleg gehad over de artbible en de mappen structuur in unity. de devs hebbe vandaag bugs gefixed en zoveel mogelijk objecten georderd. ook was er een korte overleg over een nieuwe project owner, omdat hij vind dat die iets teveel taken tot zich neemt. Inplaats van sill word het eventueel CLyde. morgen gaan ze in overleg daarover
+de artist hebbe vandaag overleg gehad over de artbible en de mappen structuur in unity. de devs hebbe vandaag bugs gefixed en zoveel mogelijk objecten georderd. ook was er een korte overleg over een nieuwe project owner, omdat hij vind dat die iets teveel taken tot zich neemt. Inplaats van sill word het eventueel CLyde. morgen gaan ze in overleg daarover. ook kwam sienne met het idee om de standup en standdown gezamelijk te doen in een teams word. plus informaatie in het logboek zoals afspraken melden in een word docu, want die typt meer dan dat die art maakt. sienne gaat proberen morgen daaar een overzichtelijk tablet te maken waa riederen ze ups en down in kan zetten per dag.
 
 
 
