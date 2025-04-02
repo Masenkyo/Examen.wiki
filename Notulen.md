@@ -196,6 +196,20 @@ afspraken vandaag gemaakt:
 
 
 
+# Datum:  Woensdag/02/04/2025
+
+
+Info over de dag:
+
+de artist hebbe vandaag overleg gehad over de artbible en de mappen structuur in unity. de devs hebbe vandaag bugs gefixed en zoveel mogelijk objecten georderd. ook was er een korte overleg over een nieuwe project owner, omdat hij vind dat die iets teveel taken tot zich neemt. Inplaats van sill word het eventueel CLyde. morgen gaan ze in overleg daarover
+
+
+
+afspraken vandaag gemaakt:
+
+- Clyde en Sill Donderdag 3 april in overleg wie product owner word. 
+
+
 # Datum:  Maandag/31/03/2025
 
 
