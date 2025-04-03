@@ -420,6 +420,43 @@ Clyde:  [Ziek]
   
 ### Standup datum: 00/04/2025 
 
+Boi:  de build maken, waarschijnlijk aan presentatie zitte. en maybe progress bar maken.En feedback geven op noa's  presentatie voormorgen
+
+Teo:   bugs fixen. En feedback geven op noa's  presentatie voormorgen
+
+Sil:  helpen met build. test opnames maken van palytest. en daarna eventueel iets maken van sprint 2.En feedback geven op noa's  presentatie voormorgen
+
+Sienne:  vandaag notulairen,waaronder de playtest2 notities. gezamelijk word docu's maken en in teams zette.en hopelijk verder met thumbnails. En feedback geven op noa's  presentatie voormorgen
+
+Noa:  (te laat)
+
+Elissa:  verder met fases van de assets. En feedback geven op noa's  presentatie voormorgen
+
+Zhahir: feedback geven op noa's  presentatie voormorgen. En Soundtracks op presentatie  zette.
+
+Clyde:  Debrief af maken. Playtest doen; vragen stellen. En feedback geven op noa's  presentatie voor morgen.
+  
+### Standdown datum: 00/04/2025 
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+  
+
+### Standup datum: 00/04/2025 
+
 Boi:  
 
 Teo:  
@@ -453,6 +490,13 @@ Elissa:
 Zhahir:  
 
 Clyde:  
+  
+  
+  
+  
+  
+
+  
   
   
   
