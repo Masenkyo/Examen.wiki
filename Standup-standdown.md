@@ -428,7 +428,7 @@ Sil:  helpen met build. test opnames maken van palytest. en daarna eventueel iet
 
 Sienne:  vandaag notulairen,waaronder de playtest2 notities. gezamelijk word docu's maken en in teams zette.en hopelijk verder met thumbnails. En feedback geven op noa's  presentatie voormorgen
 
-Noa:  (te laat)
+Noa:  (te laat) werken aan presentatie 
 
 Elissa:  verder met fases van de assets. En feedback geven op noa's  presentatie voormorgen
 
