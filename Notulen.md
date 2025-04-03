@@ -23,6 +23,7 @@ Backup: Noa
 - (25/03/2025) eind van de dag hebbe we overlegt en besloten Noa Als backupartist te maken.
 - (31/03/2025)  afgesproken een playtest te organiseren met minstes 3 deelnemers met verschillende leeftijden. 
 - (01/04/2025) donderdag dag 3 april, om 10:30 playtest met 3 deelnemers.
+- (03/04/2025 hebbe we offiecieel besloten dat er 2 gezamelijk docu's komen op teams. Een gezamelijk standup en standdown. en een gezamelijk logboek. iedereen is nu verantwoordelijk voor hun eige standup en standdown en hun afspraken melden in het logboek (sienne gaat het team wel af en toe op de hoogte houden van het nakomen van hun eige standdowns en afspraken)
 
 
 
@@ -36,11 +37,13 @@ Backup: Noa
 # Artist te laat
 
 Sienne:  
+
 Clyde: 
 - 26/03/2025 (inverband buikpijn)  
 
 Noa:
 - 26/03/2025
+- 03/04/2025
 
 Zhahir:
 
@@ -69,6 +72,7 @@ Sil
 - 31 maart heeft allisa om 11:15 een mondeling examens.
 - zharir heeft aan gegeven om 2 april 15:00 te vertrekken vanwegen een afspraak met werk.
 - op maandag 7 April  14:30 is elke artist weg en zijn ze ongeveer terug om 14:45
+- 03/04/2025 Noa heeft waarschijnlijk aankomende week een dokters afspraak
 
 
 
@@ -218,4 +222,25 @@ Info over de dag:
 
 
 
+
 afspraken vandaag gemaakt:
+
+
+
+Te laat of afwezigheid: 
+
+
+# Datum:  Maandag/31/03/2025
+
+
+Info over de dag:
+ Vandaag 10:30  hebbe we een playtest met 4 deelnemers voor elke leeftijds catorgie. die gaat sienne notulairen en gaan we verwerken vandaag. ook gaan arists in de tussen tijd met art en devs met code. en gaat sienne als afgesproken een gezamelijk word docu maken voor de standup en standown. en het logboek ook over zette in word. en dan kunnen vanaf maybe vrijdag en anders sws maandag het hele team hun eige standup en standowns doen.
+
+
+
+afspraken vandaag gemaakt:
+
+
+
+Te laat of afwezigheid: 
+
