@@ -1,7 +1,7 @@
 ## Stand up & standdown document van Groep 03 
 
 ### Bij gehouden door:Sienne
-Backup: Noa, daarna extra back up Sill
+Backup: Noa, daarna extra back up Sil
 
 ---
  ### Standup  maandag 17/03/2025 
@@ -362,7 +362,7 @@ Zhahir:  Werken aan de soundtrack en sound effects: loading screen, knoppen, gel
 
 Clyde:  huisarts, blijft thuis of komt later
   
-### Standdown datum: 01/04/2025  
+### Standdown 
 
 Boi:  Gewerekt aan de shader, het is bijna af
 
@@ -400,7 +400,7 @@ Zhahir: UI uitleg  maken en flipper design
 
 Clyde:  Ziek
   
-### Standdown datum: 02/04/2025 
+### Standdown 
 
 Boi:  shader afgemaakt. en begonnen aan de progress bar. en een kleine fix gedaan naar de camera snelheid
 
@@ -436,7 +436,7 @@ Zhahir: feedback geven op noa's  presentatie voormorgen. En Soundtracks op prese
 
 Clyde:  Debrief af maken. Playtest doen; vragen stellen. En feedback geven op noa's  presentatie voor morgen.
   
-### Standdown datum: 00/04/2025 
+### Standdown  
 
 Boi:  
 
