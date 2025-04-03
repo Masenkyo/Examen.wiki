@@ -215,11 +215,16 @@ afspraken vandaag gemaakt:
 - Clyde en Sill Donderdag 3 april in overleg wie product owner word. 
 
 
-# Datum:  Maandag/31/03/2025
+
+Te laat of afwezigheid: 
+
+
+
+# Datum:  donderdag/3/04/2025
 
 
 Info over de dag:
-
+ Vandaag 10:30  hebbe we een playtest met 4 deelnemers voor elke leeftijds catorgie. die gaat sienne notulairen en gaan we verwerken vandaag. ook gaan arists in de tussen tijd met art en devs met code. en gaat sienne als afgesproken een gezamelijk word docu maken voor de standup en standown. en het logboek ook over zette in word. en dan kunnen vanaf maybe vrijdag en anders sws maandag het hele team hun eige standup en standowns doen. en we hebbe eind van de dag een geszamelijk word document voor de standup en standdown
 
 
 
@@ -229,18 +234,5 @@ afspraken vandaag gemaakt:
 
 Te laat of afwezigheid: 
 
-
-# Datum:  Maandag/31/03/2025
-
-
-Info over de dag:
- Vandaag 10:30  hebbe we een playtest met 4 deelnemers voor elke leeftijds catorgie. die gaat sienne notulairen en gaan we verwerken vandaag. ook gaan arists in de tussen tijd met art en devs met code. en gaat sienne als afgesproken een gezamelijk word docu maken voor de standup en standown. en het logboek ook over zette in word. en dan kunnen vanaf maybe vrijdag en anders sws maandag het hele team hun eige standup en standowns doen.
-
-
-
-afspraken vandaag gemaakt:
-
-
-
-Te laat of afwezigheid: 
+Noa
 
