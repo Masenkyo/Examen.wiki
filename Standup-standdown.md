@@ -418,7 +418,9 @@ Zhahir:  (ging eerder weg van wege afspraak) maar die heeft gewerkt aan de conce
 
 Clyde:  [Ziek]
   
-### Standup datum: 00/04/2025 
+---
+
+### Standup datum: 03/04/2025 
 
 Boi:  de build maken, waarschijnlijk aan presentatie zitte. en maybe progress bar maken.En feedback geven op noa's  presentatie voormorgen
 
@@ -438,22 +440,175 @@ Clyde:  Debrief af maken. Playtest doen; vragen stellen. En feedback geven op no
   
 ### Standdown  
 
-Boi:  
+Boi:  Ik heb playtests klaargezet/geholpen, playtest video in presentatie verwerkt. 
 
-Teo:  
+Teo:  Kleine verbetering in code. 
 
-Sil:  
+Sil:  Alles in standup gedaan. 
+
+Sienne:  Vandaag genotuleerd, een nieuwe gezamelijk word document gemaakt 
+
+Noa:  ziek
+
+Elissa:  Ei fase 1, 2, en 3. perzik bal fase 1. Presentatie door genomen. Notieties gemaakt voor playtest 1 en 2. 
+
+Zhahir:  Gewerkt aan presentatie & doorgenomen, Meegekeken met de playtests 
+
+Clyde:  Meerdere playtests gehad met mensen buiten het project. Feedback gevraagd aan de playtesters, feedback verwerkt. 
+  
+---
+
+### Standup datum: 04/04/2025 
+
+Boi:  We gaan de presentatie voorbereiden en de retrospective houden 
+
+Teo:  Voorbereiden voor de presentatie en retrospective 
+
+Sil:  Voorbereiden voor de presentatie en retrospective 
+
+Sienne:  De presenatie houden voor sprint 1, notulairen en de retrospective houden 
+
+Noa:  Presentatie oefenen en presenteren voor het bedrijf 
+
+Elissa:  Presentatie feedback notuleren 
+
+Zhahir:  Presentatie oefenen voor sprint 1 
+
+Clyde:  -Trello sprint 2 voorbereiden  -Sprint 1 
+  
+### Standdown  
+
+Boi:  Me voorbereden voor de presentatie en retrospective 
+
+Teo:  Me voorbereden voor de presentatie en retrospective 
+
+Sil:  Me voorbereden voor de presentatie en retrospective 
+
+Sienne:  Vandaag heb ik de documenten op orde gebracht van het logboek. Sprint review 1 gehouden met me team. En genotuleerd 
+
+Noa:  ?
+
+Elissa:  Feedback besproken 
+
+Zhahir:  Samen gezeten met mn team en retrospective gedaan 
+
+Clyde:  -Trello sprint 2 voorbereiden (niet af gekomen) -Sprint 1 -standups en downs in dit document gezet, ipv github. 
+
+---
+
+### Standup datum: 07/04/2025 
+
+Boi:  Ball bug fixen en de progress bar verder maken 
+
+Teo:  Bugs fixen 
+
+Sil:  ziek
+
+Sienne:  Documenten van de sprint review 1 en de derde playtest goed op orde brengen. Een portretfoto maken voor het examen om 14:30. Daarna overleg over mijn thumbnails. En als ik daaraantoe kom, op basis van de feedback nog drie environment thumbnails maken. 
+
+Noa:  ziek
+
+Elissa:  Feedback van playtests en sprint review verwerken in de scherm schetsen. 
+
+Zhahir:  Aan mijn documentatie en logboek werken   
+
+Clyde:  ziek
+  
+### Standdown  
+
+Boi:  progress
+
+Teo:  bug fixing
+
+Sil:  ziek
+
+Sienne:  Genotuleerd, docuementen goed gemaakt voor inleveren.Feedback gekregen op me thumbnails nog 3 thumbnails gemaakt. Een portrait foto gemaakt en begonnen aan gekleurde thumbnails. 
+
+Noa:  ziek
+
+Elissa:  Feedback gegeven aan Sienne en Zhahir. Screen en UI schetsen gemaakt met feedback van playtests en sprint review. 
+
+Zhahir:  Aan mijn docu gewerkt 
+
+Clyde:  ziek
+  
+---
+
+### Standup datum: 08/04/2025 
+
+Boi:  progressbar 
+
+Teo:  Besturen met toesenboord 
+
+Sil:  Bugfixing en github stuff 
+
+Sienne:  Document van sprint 1 nog verbeter, gister perongelijk verrgeten. Verder notulairen en verder met de gekleurde thumbnails van de enviornment 
+
+Noa:  Eigen document bijwerken (standup/standdown) Werken aan states van bon bon en de donut. 
+
+Elissa:  Adobe illustrator tutorial, github standup / standown data overbrengen 
+
+Zhahir:  Werken aan de sound effects, en mijn eigen docu 
+
+Clyde:  ziek
+  
+### Standdown  
+
+Boi:  Progressbar 
+
+Teo:  Besturen met toetsenboord en bug wanneer iemand verlaat midgame 
+
+Sil:  Standup dingen klaar + ball spawn gemaakt + beetje trello. 
+
+Sienne:  Gewerkt aan eige documentatie en documenten voor het team. En genotuleerd waar nodig was. En een anatal thumbnails gemaakt voor de environment. En overleg gehad met het team 
+
+Noa:  Gewerkt aan eigen documentatie en de states van de donut en de bonbon 
+
+Elissa:  Adobe illustrator tutorial, github standup / standown data overbrengen 
+
+Zhahir:  ?
+
+Clyde:  ziek
+  
+---
+
+### Standup datum: 09/04/2025 
+
+Boi:  Progressbar afmaken, sprint 1 inleveren 
+
+Teo:  ziek
+
+Sil:  Werken aan de trello. Sprint 1 inleveren. 
+
+Sienne:  Notuleren, en nog vijf ingekleurde thumbnails maken. Daarna overleggen met het team en/of de nieuwe Trello bekijken om te zien wat er nog gedaan moet worden. Eventueel ook de mascotte oppakken. 
+
+Noa:  ziek
+
+Elissa:  Werken aan persoonlijke documentatie 
+
+Zhahir:  ?
+
+Clyde:  ?
+  
+### Standdown  
+
+Boi:  Progressbar af, sprint 1 ingeleverd, pull request nagekeken en gemerged 
+
+Teo:  ziek
+
+Sil:  Trello klaar, pull request nagekeken, sprint 1 ingeleverd en gemerged 
 
 Sienne:  
 
-Noa:  
+Noa:  ziek
 
-Elissa:  
+Elissa:  Gewerkt aan persoonlijke documentatie. Asset lijst voor art gemaakt 
 
 Zhahir:  
 
 Clyde:  
-  
+
+---
 
 ### Standup datum: 00/04/2025 
 
@@ -473,7 +628,7 @@ Zhahir:
 
 Clyde:  
   
-### Standdown datum: 00/04/2025 
+### Standdown  
 
 Boi:  
 
@@ -490,23 +645,3 @@ Elissa:
 Zhahir:  
 
 Clyde:  
-  
-  
-  
-  
-  
-
-  
-  
-  
-  
-  
-  
-
-  
-  
-  
-  
-  
-  
-
