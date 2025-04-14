@@ -21,4 +21,14 @@ void DisableBall()
         canSpawn = true;
     }
 ```
-The Disable event calls DisableBall which gets added in the Awake()
+The Disable event calls DisableBall which gets added in the Awake(), 
+```cs
+void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (impactVelocity.magnitude > damagableVelocity)
+        {
+            Durability -= impactVelocity.magnitude;
+        }
+    }
+```
+The ball gets damage when colliding with any obstacle or paddle and moving fast enough.
