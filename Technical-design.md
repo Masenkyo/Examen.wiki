@@ -180,4 +180,21 @@ float ConvertRange(float oldValue, float oldMin, float oldMax, float newMin, flo
         return (((oldValue - oldMin) * newRange) / oldRange) + newMin;
     }
 ```
-This is how to range gets converted to another range.
+This is how a range gets converted to another range.
+
+## Moving Obstacle
+```cs
+void Update()
+    {
+        var targetDirection = (path[pathIndex].position - transform.position).normalized;
+        float distance = (path[pathIndex].position - transform.position).magnitude;
+        transform.position += targetDirection * (speed * Time.deltaTime);
+
+        if(distance < 0.1f)
+        {
+            pathIndex++;
+            if (pathIndex > path.Count-1) pathIndex = 0;
+        }
+    }
+```
+The game object moves to the point at pathIndex until it gets close enough and goes up, when it reaches the end of the array it goes back to the beginning, looping endlessly.
