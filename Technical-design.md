@@ -146,3 +146,38 @@ fixed4 frag (v2f i) : SV_Target
             }
 ```
 In the fragment shader the textures get mapped to the uv and are interpolated using the lerp function.
+
+## Progress Bar
+```cs
+ void Awake()
+    {
+        progressBar = GetComponent<Image>();
+        indicatorSize = progressBar.rectTransform.localScale.x * indicatorScale;
+        begin = progressBar.rectTransform.position.y + (progressBar.rectTransform.rect.height / 2);
+        end = progressBar.rectTransform.position.y - (progressBar.rectTransform.rect.height / 2);
+        indicator.transform.localScale = new Vector2(indicatorSize, indicatorSize);
+        indicator.rectTransform.position = new Vector2(indicator.rectTransform.position.x - progressBar.rectTransform.rect.width / 2, end);
+    }
+```
+In the Awake of the progress bar the right scale and size is set to the inidicator and the bar itself.
+
+```cs
+void Update()
+    {
+        float convertedRange = ConvertRange(ball.position.y, levelBegin.position.y, levelEnd.y, begin, end);
+        position = Clamp(convertedRange, begin + 0.1f, end - 0.1f);
+        indicator.rectTransform.position = new Vector2(indicator.rectTransform.position.x, position);
+    }
+```
+
+In the Update the position of the ball is converted to a position on the progressBar. The position on the progress bar is clamped so the indicator won't go off the bar.
+
+```cs
+float ConvertRange(float oldValue, float oldMin, float oldMax, float newMin, float newMax)
+    {
+        float oldRange = (oldMax - oldMin);
+        float newRange = (newMax - newMin);
+        return (((oldValue - oldMin) * newRange) / oldRange) + newMin;
+    }
+```
+This is how to range gets converted to another range.
