@@ -586,9 +586,9 @@ Noa:  ziek
 
 Elissa:  Werken aan persoonlijke documentatie 
 
-Zhahir:  ?
+Zhahir:  Thuis door persoonlijke redenen 
 
-Clyde:  ?
+Clyde:  Trello; feedback verwerken in kaartjes voor sprint 2 
   
 ### Standdown  
 
@@ -603,6 +603,312 @@ Sienne:
 Noa:  ziek
 
 Elissa:  Gewerkt aan persoonlijke documentatie. Asset lijst voor art gemaakt 
+
+Zhahir:  Thuis door persoonlijke redenen 
+
+Clyde:  Trello; feedback verwerken in kaartjes voor sprint 2 
+
+---
+
+### Standup datum: 10/04/2025 
+
+Boi:  Beginnen aan nieuwe features 
+
+Teo:  ziek
+
+Sil:  Eventjes de trello extra kopjes in sprints verdelen met clyde en daarna weer aan features werken. 
+
+Sienne:  Gaat kijken of die thuis wat werk kan maken voor de flippers 
+
+Noa:  Assets maken van de bal (bonbon) Optioneel (donut) 
+
+Elissa:  ziek
+
+Zhahir:  Thuis door persoonlijke redenen 
+
+Clyde:  -Sprint 2 agenda gemaakt -Besproken wanneer de playtest build is van sprint2 -Sprint 2 bespreken; plannen maken, probleem oplossingen -Artist en dev meeting - Artist meeting 
+  
+### Standdown  
+
+Boi:  Bewegend obstakel, ball shader gefixt, progress bar geimplementeerd, pull requests  
+
+Teo:  ziek
+
+Sil:  Ball rotion bug gefixed, Ball tp feature gemaakt aan de zijkanten van de camera en bezig geweest met flippers activated uit camera radius en kapotte flipper feature. 
+
+Sienne:   Ziek maar thuis aan concepten gewerkt 
+
+Noa:  Planning met team doorgenomen. Met artist flippers stijl en vorm gekozen. En alle states van de bonbon zijn af en ready to push 
+
+Elissa:  heel veel overleggen. tijdlijn gemaakt voor sprint 2 en 3. 
+
+Zhahir:  Thuis door persoonlijke redenen 
+
+Clyde:  -Sprint 2 agenda gemaakt -Besproken wanneer de playtest build is van sprint2 -Sprint 2 bespreken; plannen maken, probleem oplossingen -Artist en dev meeting - Artist meeting 
+
+---
+
+### Standup datum: 14/04/2025 
+
+Boi:  Techincal design schrijven 
+
+Teo:  ziek
+
+Sil:  Aan nederlands examen werken en pull requests etc. 
+
+Sienne:  Notulairen, concepten maken voor flippers en uitwerken 
+
+Noa:  ziek
+
+Elissa:  ziek
+
+Zhahir:  ziek
+
+Clyde:  -Art maken flippers -Obstakels art maken 
+  
+### Standdown  
+
+Boi:  Techincal designs geschreven 
+
+Teo:  ziek
+
+Sil:  Examen nederlands en pull requests ge merged. 
+
+Sienne:  -Flippers gemaakt -Notules -Reference bord voor win/lose screen en begonnen met schetsen 
+
+Noa:  ziek
+
+Elissa:  ziek
+
+Zhahir:  ziek
+
+Clyde:  -Flippers gemaakt 
+
+---
+
+### Standup datum: 15/04/2025 
+
+Boi:  Techincal en functional design 
+
+Teo:  ziek
+
+Sil:  Werken aan flippers activate en zorgen dat bal niet gelijk valt in het begin, daarna aan de feature kapotte flippers werken. 
+
+Sienne:  Feedback krijgen van me afgemaakt flippers Verder met win and loose screen reference board en schetsen. En eventuele utiwerkingen 
+
+Noa:  Moest nog aan 1 state werken voor de donut. En begonnen aan het maken van een achtergrond. 
+
+Elissa:  2de en 3de fases van zo veel mogelijk balletjes maken. Feedback Sienne flippers. 
+
+Zhahir:  ziek
+
+Clyde:  -Bewegende objecten maken 
+  
+### Standdown  
+
+Boi:  Gewerkt aan technical en functional design art geimplementeerd, begonnen aan settings menu 
+
+Teo:  ziek
+
+Sil:  Kapotte flipper feature gemaakt en wat bugs fixen van flippers uit de camera etc. 
+
+Sienne:  Ik heb feedback gekregen en verwerkt. Nu betere versiesvan de flippers gemaakt. En heb schetsen gemaakt voor de win and loose gemaakt en ook final uitwerkingen. 
+
+Noa:  State 1 van donut gemaakt 
+
+Concept van achtergrond af alleen nog in illustrator scherp maken. 
+
+Elissa:  2de en 3de fases van de kiwi, perzik, melk, pepermunt, en de kaas gemaakt. Alles in Unity gezet en gestuurd naar de devs via GitHub. Feedback Sienne flippers en win lose screen. Flippers en win lose screen uit Illustrator en in Unirt gezet en gestuurd naar devs. 
+
+Zhahir:  ziek
+
+Clyde:  Mes gemaaktt en loop band 
+
+---
+
+### Standup datum: 16/04/2025 
+
+Boi:  Verder aan settings menu 
+
+Teo:  ziek
+
+Sil:  Broken flipper slider maken en boven de juiste flipper laten hoveren. 
+
+Sienne:  Documentatie op orde brengen. Sheet clean maken. En daarna kijk op trello kijken wat er nog gedaan moet worden als extra 
+
+Noa:  Ik ga vandaag veder werken aan de background (alle icoontjes in het wit maken) 
+
+Elissa:  Clyde helpen met illustrator. Kijken wat er gedaan moet worden. 
+
+Zhahir:  ziek
+
+Clyde:  - Bewegende obstakels (de knifes) - Bewegende obstakel(s) pushen naar git -> developer pingen - Spawn point & Save point (de band) - Spawn & Save points (de band) pushen naar git -> developer pingen 
+  
+### Standdown  
+
+Boi:  eerder weg
+
+Teo:  ziek
+
+Sil:  Slider voor flipper break gemaakt en ervoor gezorgt dat iedereen kan klikken om te repareren. 
+
+Sienne:  Flag asset gemaakt feedback gekregen er op en verwerkt voor checkpoint. Documentatie gemaakt genotuleerd en wat sheet netjes gemaakt. 
+
+Noa:  Achtergrond afgemaakt in illustrator. 
+
+Elissa:  Spawnpoint asset overgenomen van Clyde. Feedback gegeven aan Sienne en Clyde. Achtergrond gezet in Unity. Checkpoint en spawn gezet in Unithy. Alles is ge pushed naar de devs 
+
+Zhahir:  ziek
+
+Clyde:  -Schetsen bewegende objecten -3 Bewegende object sprites reviewed + gepushed -Electricity particle start gemaakt 
+
+---
+
+### Standup datum: 22/04/2025 
+
+Boi:  Settings menu 
+
+Teo:  Werken aan flipper indicator v2 
+
+Sil:  Flippers implementeren en lagg fixen die we al een tijdje hadden. 
+
+Sienne:  ziek
+
+Noa:  Werken aan de presentatie voor vrijdag (eigen documentatie) Background gedeeld met GD Werken aan de progress bar  
+
+Elissa:  Persoonlijke documentatie 
+
+Zhahir:  ziek
+
+Clyde:  -knives af maken -playtest regelen? 
+  
+### Standdown  
+
+Boi:  Settings menu af en camera bug gefixt 
+
+Teo:  Gewerkt aan flipper indicator v2 
+
+Sil:  Flippers zijn geimplementeerd en heb de bug gevonden en gefixee dat lagg veroorzaakte 
+
+Sienne:  ziek
+
+Noa:  Concept van de progress bar gemaakt en gewerkt aan de presentatie en eigen documentatie  
+
+Elissa:  Flippers her importeren naar Unity. Persoonlijke documentatie. 
+
+Zhahir:  ziek
+
+Clyde:  -) Schetsen messen/moving objects eerder weg 12:00 afspraak
+
+---
+
+### Standup datum: 23/04/2025 
+
+Boi:  checkpoint 
+
+Teo:  Werken aan flipper indicator v2 
+
+Sil:  Kijken wat ik kon doen (ziek)
+
+Sienne:  Titel voor game verzinnen, sheets netjes maken. En uitzoeken met elissa. Wat voor art nog gemaakt kan worden.Vragen docenten over 5 weken tussen examen deathline en diploma uitreiking 
+
+Noa:  ziek
+
+Elissa:  Bespreken wat er nog gedaan moet worden kwa art. Playtesters vinden. 
+
+Zhahir:  ziek
+
+Clyde:  -) Logo schetsen voor de game -) Moving obstacles schetsen (om in te leveren voor persoonlijk examenwerk) 
+  
+### Standdown  
+
+Boi:  Checkpoint gemaakt en ball sprite bug opgelost 
+
+Teo:  ziek
+
+Sil:  Beetje aan trello gewerkt en dat is het (ziek)
+
+Sienne:  ziek
+
+Noa:  ziek
+
+Elissa:  Samen met Sienne playtesters gevonden voor morgen. Opdrachten geven aan Zhahir en Clyde. Playtest voorberijden. Gesprek gehad met Clyde via Teams 
+
+Zhahir:  ziek
+
+Clyde:  -) Logo schetsen geprobeert te starten -) Concepts win/lose screen -) Teams berichten -) Gesprek met Elissa -) Gesprek met Zhahir -) Eventuele game features/focus punten besproken en genoteerd  voor sprint3 
+
+---
+
+### Standup datum: 24/04/2025 
+
+Boi:  ?
+
+Teo:  ziek
+
+Sil:  Voorbereiden voor testfootage en werken aan checkpoint met boi. 
+
+Sienne:  afspraak
+
+Noa:  ?
+
+Elissa:  Werken aan persoonlijke documentatie. Notieties Playtest. 
+
+Zhahir:  ?
+
+Clyde:  -) playtest om 13:00 
+  
+### Standdown  
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+
+---
+
+### Standup datum: 00/04/2025 
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
+
+Zhahir:  
+
+Clyde:  
+  
+### Standdown  
+
+Boi:  
+
+Teo:  
+
+Sil:  
+
+Sienne:  
+
+Noa:  
+
+Elissa:  
 
 Zhahir:  
 
