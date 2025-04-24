@@ -842,7 +842,7 @@ Clyde:  -) Logo schetsen geprobeert te starten -) Concepts win/lose screen -) Te
 
 ### Standup datum: 24/04/2025 
 
-Boi:  ?
+Boi:  Build maken, bugs fixen
 
 Teo:  ziek
 
