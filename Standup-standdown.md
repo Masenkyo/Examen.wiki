@@ -856,25 +856,25 @@ Elissa:  Werken aan persoonlijke documentatie. Notieties Playtest.
 
 Zhahir:  ?
 
-Clyde:  -) playtest om 13:00 
+Clyde:  -) playtest om 13:00 -) Notities sprint 3 -) Trello updaten  
   
 ### Standdown  
 
-Boi:  
+Boi:  Build gemaakt en bugs gefixt 
 
-Teo:  
+Teo:  ?
 
-Sil:  
+Sil:  Afgerond voordat we sprint review doen 
 
-Sienne:  
+Sienne:  afspraak
 
-Noa:  
+Noa:  ?
 
-Elissa:  
+Elissa:  ?
 
-Zhahir:  
+Zhahir:  ?
 
-Clyde:  
+Clyde:  ?
 
 ---
 
