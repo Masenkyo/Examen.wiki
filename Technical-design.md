@@ -193,6 +193,8 @@ void MoveFlipper()
 }
 ```
 
+---
+
 ```mermaid
 ---
 config:
@@ -217,6 +219,7 @@ flowchart TD
     n15@{ shape: rect}
 
 ```
+
 ---
 
 ## LevelSystem
