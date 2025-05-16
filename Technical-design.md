@@ -293,6 +293,28 @@ Durability = maxDurability;
 StartCoroutine(WaitForDrop());
 ```
 
+Waits with dropping the ball after respawning.  
+There is also a part for the first time so it doesn't fall too early with the cutscene.
+
+```
+IEnumerator WaitForDrop(float waitTime = 3f)
+{
+    ready = true;
+    moveTime = waitTime / 1.2f;
+
+    if (firstTime)
+    {
+        yield return new WaitForSeconds(beginTime);
+        firstTime = false;
+    }
+        
+    yield return new WaitForSeconds(waitTime);
+        
+    rigidBody.simulated = true;
+    ready = false;
+}
+```
+
 Same with the DisableBall function.
 
 ```
