@@ -844,7 +844,7 @@ Clyde:  -) Logo schetsen geprobeert te starten -) Concepts win/lose screen -) Te
 
 Boi:  Build maken, bugs fixen
 
-Teo:  ziek
+Teo:  bugs fixen
 
 Sil:  Voorbereiden voor testfootage en werken aan checkpoint met boi. 
 
@@ -854,7 +854,7 @@ Noa:  ?
 
 Elissa:  Werken aan persoonlijke documentatie. Notieties Playtest. 
 
-Zhahir:  ?
+Zhahir:  Werken aan de SFX, en thuis verder werken aan UI uitleg scherm.
 
 Clyde:  -) playtest om 13:00 -) Notities sprint 3 -) Trello updaten  
   
@@ -862,7 +862,7 @@ Clyde:  -) playtest om 13:00 -) Notities sprint 3 -) Trello updaten
 
 Boi:  Build gemaakt en bugs gefixt 
 
-Teo:  ?
+Teo:  bugs gefixt
 
 Sil:  Afgerond voordat we sprint review doen 
 
@@ -872,13 +872,243 @@ Noa:  ?
 
 Elissa:  ?
 
-Zhahir:  ?
+Zhahir:  Gewerkt aan de SFX
 
-Clyde:  ?
+Clyde:  -) Playtest -) Notities en planning gemaakt 
 
 ---
 
-### Standup datum: 00/04/2025 
+### Standup datum: 06/05/2025 
+
+Boi:  Studiedag
+
+Teo:  Studiedag
+
+Sil:  Studiedag
+
+Sienne:  Studiedag
+
+Noa:  Studiedag
+
+Elissa:  Sprint review bespreken. Persoonlijke documentatie 
+
+Zhahir:  Studiedag
+
+Clyde:  Studiedag
+  
+### Standdown  
+
+Boi:  Studiedag
+
+Teo:  Studiedag
+
+Sil:  Studiedag
+
+Sienne:  Studiedag
+
+Noa:  Studiedag
+
+Elissa:  Persoonlijke documentatie 
+
+Zhahir:  Studiedag
+
+Clyde:  Studiedag
+
+---
+
+### Standup datum: 07/05/2025 
+
+Boi:  Werken aan particle effect 
+
+Teo:  beginnen aan bewegen van flippers. 
+
+Sil:  Sprint retrospective en werken aan de game. 
+
+Sienne:  Notulairen,de retrospective bespreken, Word documentatie verzamelen. sheets op orde brengen.  
+
+Noa:  Vandaag heb ik aan de slider bar gewertk en deze naar ellisa gestuurd ik werkde vandaag vanuit thuis omdat ik dood ging aan de stress voor mn nl examen 
+
+Elissa:  Sprint reterospective. Art assignen 
+
+Zhahir:  ?
+
+Clyde:  -) Sprint 2 retrospective -) Schetsen moving obstacles -) Schetsen title screen/logo 
+  
+### Standdown  
+
+Boi:  Particle effect gemaakt 
+
+Teo:  Bewegende flippers gemaakt samen met teo. 
+
+Sil:  Begonenn aan bewegen van flippers 
+
+Sienne:  Overleg gehad met het team over de rterospective en wat er nog in de aankomende 10 dagen af moet kwa art en taak verdeling. En groot gedeelte afgekregen van de environment asset. En alle gesprekken genotulaird 
+
+Noa:  ?
+
+Elissa:  Sprint 2 retrospective. UI overgenomen van Zhahir. Hoe veel spelers UI alle 5 fases. Play en Quit knoppen alle 3 fases. Achtergrond aan ge past. 
+
+Zhahir:  ?
+
+Clyde:  -) Sprint 2 retrospective -) Schetsen moving obstacles (WIP) -) Schetsen title screen/logo (WIP) 
+
+---
+
+### Standup datum: 08/05/2025 
+
+Boi:  ?
+
+Teo:  Bewegen en Distributen afronden met sil en aan level design werken met sil. 
+
+Sil:  Bewegen en Distributen afronden met teo en aan level design werken met teo. 
+
+Sienne:   Ik ga een van de environment assets afmaken in adobe illustratro. Daarna de artbible afmaken. En controleren op spelling. En Word documentatie verzamelen voor het inleveren.. sheets op orde brengen. 
+
+Noa:  Schetsen gemaakt voor de tas en gewerkt aan een begin van de uitwerking. En de hele ochtend was ik bezet door Rudi door het nederlands betoog en onderhand 10 andere studenten. 
+
+Elissa:  UI afmaken 
+
+Zhahir:  Werken aan Sound effects, voor de gameplay. Voorbereiding van de NL examen met Noa 
+
+Clyde:  -) Logo schetsen en concepts 
+  
+### Standdown  
+
+Boi:  ?
+
+Teo:  Bewegen en Distributen afgerond met sil en aan level design gewerkt met sil. 
+
+Sil:  Bewegen en Distributen afgerond met teo en aan level design gewerkt met teo en speed knop verwijderd. 
+
+Sienne:  Environment asset afgemaakt. Flipper aangepast. Word documentainten bij elkaar gezocht en genotuleerd. 
+
+Noa:  Gewerkt aan de tas en eind examen nl gedaan 
+
+Elissa:  Quit game pop-up.  
+
+Zhahir:   Gewerkt aan de sound effects, en een board gemaakt met ideeen voor de uitleg scherm. NL betoog gehad 
+
+Clyde:  -) game logo sketches 
+
+---
+
+### Standup datum: 13/05/2025 
+
+Boi:  Powerups maken 
+
+Teo:  Level design & Geavanceerde flipper beweging 
+
+Sil:  Levels maken + features maken. 
+
+Sienne:  Documentatie op orde brengen. Controleren op spelling en opbouw. Sheets netjes maken. Als tijd is eige Eige documentatie op orde brengen. 
+
+Noa:  Tas final touches  Kijken op trello wat er nog kwa art gemaakt kan worden. Persoonlijke docu op orde brengen. Opzet van presentatie 
+
+Elissa:  Mogelijk de UI overnemen van Zahir, als dat niet nodig is persoonlijke documentatie 
+
+Zhahir:  Werken aan persoonlijke documentatie, en werken aan de UI knoppen. 
+
+Clyde:  -) Game logo schetsen -) Documentatie/sheets maken -) Overleven 
+  
+### Standdown  
+
+Boi:  ?
+
+Teo:  Level design & Geavanceerde flipper beweging 
+
+Sil:  4 levels gemaakt en wat features gemaakt/maken. 
+
+Sienne:  De documentatie deels op orde gebracht en gecontroleerd op spelling. Documenten bij elkaar verzameld. En de genotaliteit bijgewerkt. 
+
+Noa:  Gewerkt aan persoonlijke docu. Tas gedeelt met Elissa. 
+
+Gewerkt aan concept van respawn button. 
+
+Elissa:  Gewerkt aan persoonlijke documentatie, feedback gegeven aan Noa. 
+
+Zhahir:   UI buttons gemaakt, en gestuurd in een zip naar Elissa 
+
+Clyde:  -) Debrief documentatie 
+
+---
+
+### Standup datum: 14/05/2025 
+
+Boi:  ?
+
+Teo:  Verbeteringen in code 
+
+Sil:  Level 5 maken + build maken voor playtest en dan aan documentatie werken of implementeren wat boi en teo hebben gemaakt. 
+
+Sienne:  Logboek controleren op opbouw en spelling. De rest van de gezamenlijke documenten controleren. En playtesten met het bedrijf Kubik. 
+
+Noa:  Reset knoppen delen met Elissa zodat ze in de game kunnen. Werken aan persoonlijke docu. Kijken wat nog gedaan moet worden. Play testen met Kubik Werken aan presentatie. 
+
+Elissa:  Engels mondeling. Assets in Unity zetten. Persoonlijke documentatie. 
+
+Zhahir:  Werken aan persoonlijke docu, en het uitwerken van de uitleg scherm 
+
+Clyde:  -) Debrief verder maken -) Foto’s hernoemen en uploaden op Teams. -) Teams mapjes ordenen -) Schetsen/uitwerking logo -) Playtest Rubik om 12:00 
+  
+### Standdown  
+
+Boi:  ?
+
+Teo:  Verbeteringen in code 
+
+Sil:  Standup dingen gedaan en ook werken aan features. 
+
+Sienne:  ?
+
+Noa:  Play test gedaan met kubik. Gewerkt aan persoonlijke docu (af) Presentatie afgemaakt voor volgende week vrijdag. Assets gedeelt met Elissa 
+
+Elissa:  ?
+
+Zhahir:  Gewerkt aan eigen docus, en de uitleg schermen afgemaakt en doorgestuurd 
+
+Clyde:  -) Fotos over gezet van telefoon naar pc -) Fotos een passende naam gegeven -) Gewerkt aan documentatie voor persoonlijk en team werk. 
+
+---
+
+### Standup datum: 15/05/2025 
+
+Boi:  ?
+
+Teo:  Verbeteringen in code 
+
+Sil:  De game goed maken voordat we aan documentatie beginnen en wat art implementeren. 
+
+Sienne:  Persoonlijke documentatie voorbereid en privé afspraak gehad. 
+
+Noa:  Puntjes op de i zetten in de presentatie. En werken aan m’n persoonlijke docu. 
+
+Elissa:  Persoonlijke documentatie 
+
+Zhahir:  Verder aan de document 
+
+Clyde:  -) Logboek visueel aanpassen (netjes maken) -) Afspraak 
+  
+### Standdown  
+
+Boi:  ?
+
+Teo:  Verbeteringen in code 
+
+Sil:  Levels aangepast zodat het beatable is en veel features toegevoegt en bij elkaar gebracht en art toegevoegt. 
+
+Sienne:  ?
+
+Noa:  Eigen docu nagekeken op spel fouten. Loose screen art gemaakt. Aan de presentatie gewerkt. En loose screen uitgewerkt in illustrator. 
+
+Elissa:  naar huis gegaan
+
+Zhahir:  ?
+
+Clyde:  -) Afspraak -) Logboek netjes gemaakt, is bijna klaar voor experten naar PDF. 
+
+---
+
+### Standup datum: 16/05/2025 
 
 Boi:  
 
@@ -894,7 +1124,7 @@ Elissa:
 
 Zhahir:  
 
-Clyde:  
+Clyde:  -) Persoonlijke documentatie bestand. -) Debrief (als ik er aan toe kom vandaag) 
   
 ### Standdown  
 
@@ -916,7 +1146,7 @@ Clyde:
 
 ---
 
-### Standup datum: 00/04/2025 
+### Standup datum: 00/05/2025 
 
 Boi:  
 
