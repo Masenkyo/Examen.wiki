@@ -245,3 +245,376 @@ Update updates startCutscene Action;
 
 void Update() => startCutscene();
 ```
+
+## Ball
+
+The ball has a durability property when it's first accessed the durability is set to the max durability. When the durability gets to 0, the Disable event gets called.
+
+```
+float maxDurability = 35f;
+    public float getMaxDurability
+    {
+        get => maxDurability;
+    }
+
+    public float Durability
+    {
+        get => _durability ??= maxDurability;
+        set
+        {
+            _durability = value;
+            if (value <= 0) Disable.Invoke();
+        }
+    } float? _durability;
+```
+```
+void OnCollisionEnter2D(Collision2D collision)
+{
+    if (impactVelocity.magnitude > damagableVelocity)
+    {
+        Durability -= impactVelocity.magnitude;
+    }
+}
+```
+
+In the Awake the EnableBall and DisableBall functions get added to the Enable and Disable events.
+
+The EnableBall function enables all of the components of the ball object.
+
+```
+canSpawn = false;
+GetComponent<ParticleSystem>().Stop();
+spriteRenderer.color = Color.red;
+spriteRenderer.enabled = true;
+rigidBody.linearVelocity = Vector3.zero;
+rigidBody.angularVelocity = 0;
+phases.ResetPhases();
+Durability = maxDurability;
+StartCoroutine(WaitForDrop());
+```
+
+Same with the DisableBall function.
+
+```
+spriteRenderer.enabled = false;
+rigidBody.simulated = false;
+rigidBody.linearVelocity = new(0, 0);
+rigidBody.angularVelocity = 0;
+GetComponent<ParticleSystem>().Play();
+canSpawn = true;
+```
+
+When the ball falls out of the screen it gets teleported to the other side of the screen.
+```
+// this variable gets set in Awake
+teleportWidth = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, 0)).x  + 1;
+// then it gets passed to the teleport function
+TeleportSideScreen(teleportWidth);
+void TeleportSideScreen(float x)
+{
+    var pos = transform.position;
+    pos.x = transform.position.x > x ? -x : transform.position.x < -x ? x : transform.position.x;
+    transform.position = pos;
+}
+```
+
+## Phases
+
+The ball shows different sprites depending on how much damage it has taken. This is managed in the Phases script with the use of a custom shader.
+
+In the Update the durability gets normalized to 1, if the durability is below half of the damage it switches over to another instance of the shader.
+
+```
+void Update()
+{
+    durability = ball.Durability / ball.getMaxDurability;
+    if(durability > 0.5f)
+    {
+        float difference = 1 - durability;
+        float relativeDifference = difference / 0.5f;
+        spriteRenderer.material.SetFloat("_DamageAmount", relativeDifference);
+    }
+    else
+    {
+        float difference = 0.5f - durability;
+        float relativeDifference = difference / 0.5f;
+        spriteRenderer.material = materials[1];
+        spriteRenderer.material.SetFloat("_DamageAmount", 2 * durability);
+    }
+}
+
+```
+
+The phases shader has 2 textures phase1 and phase2. These get mapped to the uv of the ball in the vertex shader.
+```
+v2f vert (appdata v)
+{
+    v2f o;
+    o.vertex = UnityObjectToClipPos(v.vertex);
+    o.uv = v.uv;
+    return o;
+}
+```
+
+In the fragment shader the 2 textures are interpolated between.
+
+```
+fixed4 frag (v2f i) : SV_Target
+{
+    fixed4 phase1 = tex2D(_Phase1, i.uv);
+    fixed4 phase2 = tex2D(_Phase2, i.uv);
+    return lerp(phase2, phase1, _DamageAmount) * _Color;
+}
+```
+
+## Random Sprites
+
+The ball sprite is randomized every time it spawns. Item is an array of textures.
+
+```
+void RandomItem()
+{
+    Item chosenItem = itemSprites[Random.Range(0, itemSprites.Length)];
+    phasesManager.materials[0].SetTexture("_Phase2", chosenItem.phases[0]);
+    phasesManager.materials[0].SetTexture("_Phase1", chosenItem.phases[1]);
+    phasesManager.materials[1].SetTexture("_Phase1", chosenItem.phases[1]);
+    phasesManager.materials[1].SetTexture("_Phase2", chosenItem.phases[2]);
+    phasesManager.shard.SetTexture("_MainTex", chosenItem.phases[3]);
+    Ball.reference.GetComponent<ParticleSystemRenderer>().material = phasesManager.shard;
+}
+```
+
+This is added to the enable event in Start
+
+```
+void Start()
+{
+    Ball.reference.Enable.AddListener(RandomItem);
+    phasesManager = GetComponent<Phases>();
+    RandomItem();
+}
+```
+
+## Camera
+
+The camera follows the ball through the level. When the distance between the camera and the ball is bigger than .5 it moves towards the ball. Depending on the distance the camera moves faster. If the trackingObject isn't the ball it locks in place until the trackingObject is the ball again.
+
+```
+void Update()
+{
+    trackingBall = trackingObject.TryGetComponent<Ball>(out var b);
+    var trackDirection = new Vector3(0, Camera.main.transform.position.y) - new Vector3(0,trackingObject.transform.position.y);
+    trackDirection.z = 0;
+    distanceY = (new Vector3(0, ballObject.transform.position.y) - new Vector3(0, Camera.main.transform.position.y)).magnitude;
+    float distanceCamLockY = (new Vector3(0, trackingObject.transform.position.y) - new Vector3(0,Camera.main.transform.position.y)).magnitude;
+    speed = (speed > 0.3f && distanceY < 2f) ? ballObject.GetComponent<Ball>().rigidBody.linearVelocity.magnitude * 0.9f : 40;
+    if (distanceY > 0.5f && !stay)
+    {
+        if(b == null || !b.canSpawn) Camera.main.transform.position -= trackDirection.normalized *(speed * Time.deltaTime);
+        if (distanceCamLockY < 0.25f && trackingObject.TryGetComponent<LockPoint>(out _)) stay = true;
+    }
+    if (!trackingObject.TryGetComponent<LockPoint>(out _)) stay = false;
+    if (trackingBall && b.canSpawn)
+    {
+        b.canSpawn = false;
+        StartCoroutine(MoveUpWithDelay(b, 1f));
+    }
+}
+```
+
+## Moving Obstacle
+
+The moving obstacle has a list of points it moves to, when the list is empty it stays in place.
+
+```
+void Update()
+{
+    var targetDirection = (path[pathIndex].position - transform.position).normalized;
+    transform.up = -targetDirection;
+    float distance = (path[pathIndex].position - transform.position).magnitude;
+    if(distance > 0.1f)
+        transform.position += targetDirection * (speed * Time.deltaTime);
+    else
+    {
+        pathIndex++;
+        if (pathIndex > path.Count - 1) pathIndex = 0;
+    }
+}
+```
+
+When the ball hits the obstacle its durability is set to 0
+```
+void OnTriggerEnter2D(Collider2D collision)
+{
+    if(collision.gameObject.TryGetComponent<Ball>(out var ball))
+    {
+        ball.Durability = 0;
+    }
+}
+```
+
+## Progress Bar
+
+The progress bar shows how far you are in the level. In the Awake the indicator gets placed on the bar. And a begin and end point are defined.
+
+```
+progressBar = GetComponent<Image>();
+indicatorSize = progressBar.rectTransform.localScale.x * indicatorScale;
+begin = progressBar.rectTransform.position.y + (progressBar.rectTransform.rect.height / 2);
+end = progressBar.rectTransform.position.y - (progressBar.rectTransform.rect.height / 2);
+indicator.transform.localScale = new Vector2(indicatorSize, indicatorSize);
+indicator.rectTransform.position = new Vector2(indicator.rectTransform.position.x - progressBarectTransform.rect.width / 2, end);
+```
+
+There is also a begin and an end in the level itself which gets converted to the begin and end on the progressbar.
+
+```
+float ConvertRange(float oldValue, float oldMin, float oldMax, float newMin, float newMax)
+{
+    float oldRange = (oldMax - oldMin);
+    float newRange = (newMax - newMin);
+    return (((oldValue - oldMin) * newRange) / oldRange) + newMin;
+}
+```
+
+## Checkpoint
+
+If the ball lands on a checkpoint and it isn't hit yet this checkpoint becomes the new spawn point.
+
+```
+void Update()
+{
+    if (!checkPoint) return;
+}
+private void OnCollisionEnter2D(Collision2D collision)
+{
+    if(collision.gameObject.TryGetComponent<Ball>(out var ball))
+    {
+        checkPoint = true;
+        flagTransform.transform.eulerAngles = Vector3.zero;
+        ball.startPosition = transform.position + new Vector3(transform.position.x < 0 ? 3.2f : -3.2f,1);
+    }
+}
+```
+
+## Settings
+
+Anyone can pause or unpause the game, when they do this a pause menu opens where they can access settings. 
+```
+void Update()
+{
+    gameplayAudio.volume = volumeSlider.value;
+    foreach (var g in Gamepad.all)
+    {
+        if (g.startButton.isPressed)
+        {
+            enabledSettings = g;
+        }
+    }
+    if (enabledSettings == null) return;
+    if (enabledSettings.startButton.isPressed != pressed)
+    {
+        pressed = enabledSettings.startButton.isPressed;
+        if(enabledSettings.startButton.isPressed)
+        {
+            Pause();
+        }
+    }
+}
+```
+
+The Pause function disables or enables the pause screen depending on if the bool is active or inactive.
+
+```
+public void Pause()
+{
+    paused = !paused;
+    Time.timeScale = paused ? 0 : 1;
+    continuteButton.gameObject.SetActive(paused);
+    settingsButton.gameObject.SetActive(paused);
+    quitButton.gameObject.SetActive(paused);
+    if(paused)
+    {
+        returnFromSettings.gameObject.SetActive(false);
+    }
+    else
+    {
+        volumeSlider.gameObject.SetActive(false);
+    }
+}
+```
+
+## Powerups
+
+The power ups give you a good or a bad effect, when placing a power up in the level you can choose between some options, for example you only want good effects but still random.
+
+When the game starts every power up has a set up. This is where the color of the power up is defined and the effect it gives.
+
+```
+public void SetPowerup()
+{
+    Enable();
+    Color usedColor = Color.black;
+    if (currentEffect == Effects.Random)
+    {
+        int random = Random.Range(0, 2);
+        if (random < 1)
+        {
+            usedColor = Color.green;
+            used = buff;
+        }
+        else
+        {
+            usedColor = Color.red;
+            used = debuff;
+        }
+    }
+    else if (currentEffect != Effects.Debuff && (currentEffect == Effects.Buff || buffGetInvocationList().ToList().Contains(powerupsDict[currentEffect])))
+    {
+        usedColor = Color.green;
+    }
+    else if (currentEffect == Effects.Debuff || debuff.GetInvocationList().ToList().Contain(powerupsDict[currentEffect]))
+    {
+        usedColor = Color.red;
+    }
+    GetComponent<SpriteRenderer>().color = usedColor;
+}
+```
+
+Some effects like the color blind effect use a timer. What happens after the timer gets added to an OnCancel event so when you die the effect gets reverted.
+
+```
+void ColorBlind()
+{
+    IEnumerator colorblind()
+    {
+        void Once()
+        {
+            grayscale.gameObject.SetActive(false);
+            OnCancel -= Once;
+        }
+        OnCancel += Once;
+        grayscale.gameObject.SetActive(true);
+        yield return new WaitForSeconds(10);
+        Once();
+    }
+    StartCoroutine(colorblind());
+}
+```
+
+The color blind effect is achieved by a custom shader which turns all the colors on screen into a gray scale variant.
+
+Unity has something called a GrabTexture which is a capture of the screen. The colors of the screen are multiplied with a gray color using the dot product.
+
+```
+fixed4 frag (v2f i) : SV_Target
+{
+    float4 color = tex2D(_GrabTexture, i.uv);
+    float gray = dot(color.rgb, float3(0.299, 0.587, 0.114));
+    float4 graycolor = float4(gray, gray, gray, color.a);
+    
+    return graycolor;
+}
+```
+
+This shader is applied to a UI image which gets turned on or off depending on if the color blind effect is active.
