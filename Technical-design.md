@@ -193,6 +193,32 @@ void MoveFlipper()
 }
 ```
 
+```mermaid
+---
+config:
+  theme: redux
+  layout: dagre
+---
+flowchart TD
+    A(["Input Joystick"]) --> B["Rotating Flipper"] & n1["Moving Flipper"]
+    B --> C["Horizontal Input"]
+    C --> n2["Rotating Left"] & n3["Rotating Right"]
+    n1 --> n6["Input direction"]
+    n6 --> n5@{ label: "<ol class=\"scrollerInner__36d07\" aria-label=\"Messages\" in=\"\" role=\"list\" data-list-id=\"chat-messages\" tabindex=\"0\" style=\"border-style:\"><li id=\"chat-messages-1331276189725102173-1372905998146343072\" class=\"messageListItem__5126c\" aria-setsize=\"-1\" style=\"border-style:\"><div class=\"message__5126c\" role=\"article\" data-list-item-id=\"chat-messages___chat-messages-1331276189725102173-1372905998146343072\" tabindex=\"-1\" aria-setsize=\"-1\" aria-roledescription=\"Message\" aria-labelledby=\"message-username-1372905196090556456\" style=\"border-style:\"><div class=\"contents_c19a55\" style=\"border-style:\"><div id=\"message-content-1372905998146343072\" class=\"markup__75297\" style=\"border-style:\"><span style=\"border-style:\">The speed at which the flipper moves towards the desired destination point depends on how closely aligned your joystick input direction is with the direction towards said destination point</span></div></div></div></li></ol>" }
+    n7["Flipper breaks"] --> n8@{ label: "Can't move or rotate" }
+    n8 --> n9["Pressing X button to repair"]
+    n9 --> n10["ClickingGoal reached = repaired Flipper"]
+    n11["Active Flippers"] --> A & n7
+    n10 --> A
+    n12(["In Active Range?"]) --> n11 & n13["Not Active Flippers"]
+    n13 --> n14["Broken Flipper Repaired"] & n15@{ label: "Can't move or rotate Flippers" }
+    n5@{ shape: rect}
+    n11@{ shape: rounded}
+    n15@{ shape: rect}
+
+```
+---
+
 ## LevelSystem
 
 The LevelSystem script creates the whole layout of the game, this is done by creating multiple level prefabs and putting them under eachother in random orders.
