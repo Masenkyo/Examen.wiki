@@ -1,29 +1,26 @@
-# WIP
+# WORK IN PROGRESS
 
-spelers:
-er zijn een aantal pedals in de game en ze zijn verdeeld over de aantal spelers. als de speler een pedal rotate dan draaien ze allemaal tergelijkertijd. Als een derde speler erbij komt dan word een deel van de pedals gegeven aan de derde speler. 
+## Spel Omschrijving
+Dit is een couch co-op spel dat makkelijk te begrijpen is en gespeeld kan worden door een breed scala aan mensen.
+Het doel is om samen te coordineren om een bal voorzichtig naar beneden te brengen door een soort flipper kast. De spelers besturen de flippers.
 
-camera:
-afhankelijk van het level volgt de camera y level van de bal.
+## Bal
+- Het uiterlijk van de bal wordt gekozen uit een selectie van verschillende thematische sprites (e.g. melk, kaas, ei..)  
+- Als de bal iets te hard raakt, wordt hij beschadigt. Dit wordt gereflecteerd in het uiterlijk van de bal.  
+- Als de bal eventueel kapot gaat, respawned hij bij de laatste checkpoint of beginpunt en krijgen de spelers een nieuwe poging. 
 
-levels:
-ze gaat van boven naar beneden
+## Flippers
+Er zijn 2 vormen van flippers, een kromme en een rechte. Ze draaien rond om hun as, en sommige kunnen ook rond bewegen. In het geval van een flipper dat capabel is om rond te bewegen, bestuurd er een speler de beweging en een ander het draaien.
+Alle flippers op het scherm zijn onderverdeelt tussen de spelers, en elke speler beweeg al zijn flippers tegelijkertijd. Bij het verlaten of bij het betreden van een nieuwe speler, worden de flippers ge-her-onderverdeelt.
 
-sprint 1 level:
-static scherm geen scrollen/bal volgen
+## Camera
+De camera volgt de bal
 
-bal:
-nog kijken naar de bal physics
+## Level Generatie
+De 'course' bestaat uit samen gestikte 'levels' die wille keurig geselecteerd worden uit een lijst van prefabs. De levels zelf zijn hand gemaakt.
 
-pedals:
-er zijn 3 vormen, ze draaien rond hun as (later verschillende soorten zoals bijvoorbeeld conveyor)
+## Power-ups
+De spelers kunnen power-ups tegenkomen die verschillende positieve en negatieve effecten kunnen hebben.
 
-level generation:
-het level bestaat uit verschillende onderdelen die met de hand zijn gemaakt en dan random  gekozen worden bij het generaten van het level (prefab)
-
-het level bestaat uit pedals en environment obstakels
-
-einde:
-sorteer de bal in de bak waar hij hoort
-
-het scherm is liggend
+## Einddoel
+Het einddoel van het spel is om de bal in de mand te krijgen, die onderaan alle levels staat.
