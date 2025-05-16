@@ -1,200 +1,247 @@
-## Ball
-```cs
-public float Durability
-    {
-        get => _durability ??= maxDurability;
-        set
-        {
-            _durability = value;
-            if (value <= 0) Disable.Invoke();
-        }
-    } float? _durability;
+# Technical Design
+
+## Flippers
+
+The Flipper script rotates the flippers.
+
+The Update and FixedUpdate update the functions every frame, i used FixedUpdate for the inputs so that people with more frames don't have an advantage over other players.  
+In the update it checks for specific scenarios to activate certain functions.
+
 ```
-Every time the `Durability` property is called the value gets checked, when it is <= 0 the `Disable` event is invoked. 
-```cs
-void DisableBall()
+protected virtual void FixedUpdate() => InputRotations();
+
+protected virtual void Update()
+{
+    ActiveFlippers();
+    
+    if (rigidbody.simulated && Follow.reference.enabled && !doOnce)
+        BrokenFlipper(max: chanceOfBreaking); 
+        
+    if (brokenFlipper)
+        FixBrokenFlipper(clickGoal);
+} 
+```
+
+InputRotations is the function that looks at the horizontal inputs of the controller and moves the flippers accordingly.
+
+```
+void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement < 0 && !brokenFlipper
+    ? rotateSpeed * -DesiredHorizontalMovement
+    : DesiredHorizontalMovement > 0 && !brokenFlipper
+        ? -rotateSpeed * DesiredHorizontalMovement
+        : 0;
+```
+
+The BrokenFlipper function makes a random chance to break a flipper, this creates more interaction with everyone and need to have more teamwork.
+
+```
+void BrokenFlipper(int min = 0, int max = 20)
+{
+    if (UnityEngine.Random.Range(min, max) != 0)
     {
-        spriteRenderer.enabled = false;
-        rigidBody.simulated = false;
-        rigidBody.linearVelocity = new(0, 0);
-        GetComponent<ParticleSystem>().Play();
-        canSpawn = true;
+        doOnce = true;
+        return;
+    }
+
+    brokenFlipper = true;
+    doOnce = true;
+    
+    currentSliderbar = Instantiate(sliderBar, transform.position + new Vector3(0,1,0), new Quaternion(0,0,0,0), transform.parent);
+}
+```
+
+The ActiveFlippers function activates flippers that come in it's area to reduce lag.
+
+```
+void ActiveFlippers()
+{
+    float lowLimit = Camera.main.ScreenToWorldPoint(new Vector2(0, -Screen.height)).y;
+    float highLimit = Camera.main.ScreenToWorldPoint(new Vector2(0, Screen.height)).y + 1;
+    
+    rigidbody.simulated = transform.position.y >= lowLimit && transform.position.y <= highLimit;
+    
+    if (brokenFlipper && transform.position.y > highLimit || transform.position.y < lowLimit)
+    {
+        brokenFlipper = false;
+        doOnce = false;
+        Destroy(currentSliderbar);
+        currentSliderbar = null;
+    }
+    
+    if (!rigidbody.simulated || brokenFlipper)
+        transform.rotation = Quaternion.Euler(0, 0, 0);
+}
+```
+
+The FixBrokenFlipper makes it possible to repair the broken flippers by mashing buttons with everyone, if the clickingGoal has been reached, the flipper will be repaired.  
+The difficulty to repair the flipper scales with how many players you're playing with.
+
+```
+void FixBrokenFlipper(float clickingGoal)
+{
+    if (time > 0)
+        time -= Time.deltaTime * repairDifficulty * PlayerManager.Players.Count;
+    
+    if (Gamepad.all.Any(_ => _.buttonSouth.wasPressedThisFrame))
+        time += 1;
+    
+    if (currentSliderbar.GetComponentsInChildren<Image>().First(_ => _.sprite) is var image)
+        image.fillAmount = time / clickingGoal;
+    
+    if (time > clickingGoal)
+    {
+        brokenFlipper = false;
+        time = 0;
+        doOnce = false;
+        Destroy(currentSliderbar);
+        currentSliderbar = null;
+    }
+}
+```
+
+## Moving Flipper
+
+The Moving Flipper is a script that inherits the Flipper script, the moving flipper doesn't rotate, but moves horizontally, vertically and diagonally instead.
+
+The awake checks if it needs the point 3 and 4 for if you only want to be able to move the flipper in 1 direction.  
+If you do want to move it in multiple different directions then point 3 and 4 get activated.
+
+```
+protected override void Awake()
+{
+    base.Awake();
+    
+    var a = GetComponent<LineRenderer>();
+    a.SetPosition(0, point1.position);
+    a.SetPosition(1, point2.position);
+    a.SetPosition(2, point3 != null ? point3.position : point1.position);
+    a.SetPosition(3, point4 != null ? point4.position : point2.position);
+    lr = a;
+    // rigidbody.position = point1.position;
+
+    if (a.GetPosition(1) == a.GetPosition(2))
+    {
+        Vector3[] posses = new Vector3[a.positionCount];
+        a.GetPositions(posses);
+        var aslist = posses.ToList();
+        aslist.RemoveAt(1);
+        a.SetPositions(aslist.ToArray());
+    }
+}
+```
+
+Updates MoveFlipper and gets the Update from the Flipper script
+
+```
+protected override void FixedUpdate()
+    {
+        base.FixedUpdate();
+        MoveFlipper();
     }
 ```
-The Disable event calls DisableBall which gets added in the Awake(), the ball also gets disabled and a particle effect gets played.
-```cs
-void EnableBall()
+
+The MoveFlipper function controls ALL the movement except for rotations.  
+You can move from point to point under certain conditions and if you want to move diagonally right upwards, you'd have to aim your joystick right upwards, it checks which way the joystick is moved to and goes the way it's pointing at.
+
+```
+void MoveFlipper()
+{
+    if (brokenFlipper)
+        return;
+    if (InputJoystickMovement == Vector3.zero)
+        return;
+    
+    var DirTo1 = (point1.position - (Vector3)rigidbody.position).normalized; 
+    var DirTo2 = (point2.position - (Vector3)rigidbody.position).normalized;
+
+    var left = point1.position;
+    var right = point2.position;
+    Vector3? bottom = point3 != null ? point3.position : null;
+    Vector3? mid = point4 != null ? point4.position : null;//
+    
+    bool leftright = Vector3.Distance((left - (Vector3)rigidbody.position).normalized, (left - right).normalized) < 0.1f;
+
+    bool middown = false;
+    if (bottom != null && mid != null)
+        middown = Vector3.Distance(((Vector3)bottom - (Vector3)rigidbody.position).normalized, ((Vector3)bottom - (Vector3)mid).normalized) < 0.05f;
+    
+    if (mid != null && bottom != null && (Vector3.Distance(rigidbody.position, (Vector3)mid) < 0.1f || Vector3.Distance(rigidbody.position, (Vector3)bottom) < 0.1f))
+        middown = true;
+    if (Vector3.Distance(rigidbody.position, left) < 0.1f || Vector3.Distance(rigidbody.position, right) < 0.05f)
+        leftright = true;
+    
+    List<Vector3> options = new();
+    if (leftright)
+        options.AddRange(new[] { left, right });
+    if (middown)
+        options.AddRange(new[] { (Vector3)mid, (Vector3)bottom });
+
+    if (options.Count == 0)
+        return;
+    
+    var closest = options.OrderBy(_ => Vector3.Distance(InputJoystickMovement, (_ - (Vector3)rigidbody.position).normalized )).First();
+
+
+    if (Time.deltaTime * movementSpeed * InputJoystickMovement.magnitude is { } step
+        && Vector3.Distance(rigidbody.position, closest) > step)
     {
-        canSpawn = false;
-        GetComponent<ParticleSystem>().Stop();
-        spriteRenderer.color = Color.red;
-        rigidBody.simulated = true;
-        spriteRenderer.enabled = true;
-        rigidBody.linearVelocity = Vector3.zero;
-        transform.position = startPosition;
-        phases.ResetPhases();
-        Durability = maxDurability;
+        rigidbody.position += (Vector2)(closest - (Vector3)rigidbody.position).normalized * step;
     }
+    else
+        rigidbody.position = closest;
+    
+}
+```
+
+## LevelSystem
+
+The LevelSystem script creates the whole layout of the game, this is done by creating multiple level prefabs and putting them under eachother in random orders.
+
+The InstantiateLevels function calculates where every level prefab will get placed in order, the amount of levels and the gaps between the levels can be changed with variables in the inspector.  
+The levels that are getting placed are randomized.
 
 ```
-When you want the ball to respawn you can call `Enable`, the `EnableBall` function gets added to `Enable` in the Awake()
-```cs
-void OnCollisionEnter2D(Collision2D collision)
+void Start() => InstantiateLevels();
+    
+
+// Instantiate random levels on specified places
+void InstantiateLevels()
+{
+    for (float i = 0; i > amountOfLevels * gapBetweenLevels; i += gapBetweenLevels) 
+        Instantiate(Levels[UnityEngine.Random.Range(0, Levels.Count)], new Vector3(0, i, 0), Quaternion.identity);
+    Instantiate(EndLevels[UnityEngine.Random.Range(0, EndLevels.Count)], new Vector3(0, amountOfLevels * gapBetweenLevels, 0), Quaternion.identity);
+    
+    Ready(this); 
+}
+```
+
+## Cutscene
+
+The Cutscene script shows the entire level before you can play, so you can prepare on what is coming.
+
+The startCutscene Action moves the camera upwards to give a preview of the level until it has reached it's destination.  
+Once it reaches it's destination it will call an event and enables the Camera Follow script and disable itself, since the Cutscene script isn't needed after the start of the game.
+
+```
+public Action startCutscene => transform.position.y < 0
+    ? () => transform.position += new Vector3(0, height * Time.deltaTime * speedMultiplier, 0)
+    : () =>
     {
-        if (impactVelocity.magnitude > damagableVelocity)
-        {
-            Durability -= impactVelocity.magnitude;
-        }
-    }
+        spawnBall.Invoke();
+        Follow.reference.enabled = true;
+        enabled = false;
+    };
 ```
-The ball gets damage when colliding with any obstacle or paddle and moving fast enough.
 
-## Camera Follow
-```cs
- void Update()
-    {
-        trackingBall = trackingObject.TryGetComponent<Ball>(out var b);
+The Awake function searches the LevelSystem script and then puts itself at the bottom of the level depending on the information the LevelSystem script gives.  
+Update updates startCutscene Action;
 
-        Vector3 trackDirection = new Vector3(0, Camera.main.transform.position.y) - new Vector3(0, trackingObject.transform.position.y);
-        trackDirection.z = 0;
-        distanceY = (new Vector3(0, ballObject.transform.position.y) - new Vector3(0, Camera.main.transform.position.y)).magnitude;
-        float distanceCamLockY = (new Vector3(0, trackingObject.transform.position.y) - new Vector3(0, Camera.main.transform.position.y)).magnitude;    
 ```
-at the start of each frame the direction to the ball and the distance between the ball and camera are calcualted.
-```cs
-        speed = (speed > 0.1f && distanceY < 2f) ? ballObject.GetComponent<Ball>().rigidBody.linearVelocity.magnitude * 0.9f : 
-            catchupSpeed = distanceY > (LevelSystem.instance.gapBetweenLevels * LevelSystem.instance.amountOfLevels) ? 200 : 40;
-```
-The speed gets calculated depending on the magnitude between the ball and the camera, if the ball is close the camera speed is just a little bit slower than the ball speed. else (depending on if the distance is bigger than the whole level) is very fast or just regular fast if the camera is still inside of the level bounds.
-```cs
-        if (distanceY > 0.5f && !stay)
-        {
-            if(b == null || !b.canSpawn) Camera.main.transform.position -= trackDirection.normalized * (speed * Time.deltaTime);
-            if (distanceCamLockY < 0.1 && trackingObject.TryGetComponent<LockPoint>(out _)) stay = true;
-        }
-        if (!trackingObject.TryGetComponent<LockPoint>(out _)) stay = false;
-
-        if (trackingBall && b.canSpawn) StartCoroutine(MoveUpWithDelay(b, 1f));
-    }
-```
-When the ball is close enough to the camera the camera doesn't move, this way the screen doesn't jitter when the ball stays still or moves very slightly.
-```cs
-IEnumerator MoveUpWithDelay(Ball b, float delay)
-    {
-        Vector3 originDirection = new Vector3(0, Camera.main.transform.position.y) - new Vector3(0, b.startPosition.y);
-        if (originDirection.magnitude < 2) b.Enable.Invoke();
-        yield return new WaitForSeconds(delay);
-        Camera.main.transform.position -= originDirection.normalized * (speed * Time.deltaTime);
-    }
-```
-This moves the camera back to the ball after it "breaks" with a delay.
-
-## Damage Phases
-The Damage Phases are handled by the script of the same name.
-```cs
-void Update()
-    {
-        durability = ball.Durability / ball.getMaxDurability;
-        Debug.Log(durability);
-        if(durability > 0.5f)
-        {
-
-            float difference = 1 - durability;
-            float relativeDifference = difference / 0.5f;
-
-            spriteRenderer.material.SetFloat("_DamageAmount", relativeDifference);
-        }
-        else
-        {
-            float difference = 0.5f - durability;
-            float relativeDifference = difference / 0.5f;
-
-            spriteRenderer.material = materials[1];
-            spriteRenderer.material.SetFloat("_DamageAmount", 2 * durability);
-        }
-        Debug.Log(durability);
-    }
-```
-First the `ball.Durability` value gets normalized between 1 and 0, when the value is between 1 and 0.5 the first shader (or phase) gets affected. If below 0.5 it goes to the next phase. 1 - 0.5 and 0.5 - 0 are converted to 1 - 0 for both phases so they can be used in the shader which uses a range of 1 - 0.
-
-## Damage Shader
-This is the shader the Damage Phases uses.
-```hlsl
-_Phase1 ("Phase1Texture", 2D) = "white" {}
-_Phase2 ("Phase2Texture", 2D) = "white" {}
-_DamageAmount("DamageAmount", Range(0.0, 1.0)) = 1.0
-```
-The shader takes 3 variables (well also a color value but it isn't really used). The 2 textures which are interpolated between using the `_DamageAmount`.
-```hlsl
-v2f vert (appdata v)
-            {
-                //these names are generated by unity
-                v2f o;
-                o.vertex = UnityObjectToClipPos(v.vertex);
-                o.uv = v.uv;
-                return o;
-            }
-```
-In the vertex shader the uv gets mapped to the vertices so it displays it correctly on the object.
-```hlsl
-fixed4 frag (v2f i) : SV_Target
-            {
-                fixed4 phase1 = tex2D(_Phase1, i.uv);
-                fixed4 phase2 = tex2D(_Phase2, i.uv);
-
-                return lerp(phase2, phase1, _DamageAmount) * _Color;
-            }
-```
-In the fragment shader the textures get mapped to the uv and are interpolated using the lerp function.
-
-## Progress Bar
-```cs
  void Awake()
-    {
-        progressBar = GetComponent<Image>();
-        indicatorSize = progressBar.rectTransform.localScale.x * indicatorScale;
-        begin = progressBar.rectTransform.position.y + (progressBar.rectTransform.rect.height / 2);
-        end = progressBar.rectTransform.position.y - (progressBar.rectTransform.rect.height / 2);
-        indicator.transform.localScale = new Vector2(indicatorSize, indicatorSize);
-        indicator.rectTransform.position = new Vector2(indicator.rectTransform.position.x - progressBar.rectTransform.rect.width / 2, end);
-    }
+{
+    LevelSystem levelSystem = FindObjectsByType<LevelSystem>(FindObjectsSortMode.None).FirstOrDefault();
+    transform.position = new Vector3(transform.position.x, levelSystem.amountOfLevels * levelSystem.gapBetweenLevels, transform.position.z);
+}
+
+void Update() => startCutscene();
 ```
-In the Awake of the progress bar the right scale and size is set to the inidicator and the bar itself.
-
-```cs
-void Update()
-    {
-        float convertedRange = ConvertRange(ball.position.y, levelBegin.position.y, levelEnd.y, begin, end);
-        position = Clamp(convertedRange, begin + 0.1f, end - 0.1f);
-        indicator.rectTransform.position = new Vector2(indicator.rectTransform.position.x, position);
-    }
-```
-
-In the Update the position of the ball is converted to a position on the progressBar. The position on the progress bar is clamped so the indicator won't go off the bar.
-
-```cs
-float ConvertRange(float oldValue, float oldMin, float oldMax, float newMin, float newMax)
-    {
-        float oldRange = (oldMax - oldMin);
-        float newRange = (newMax - newMin);
-        return (((oldValue - oldMin) * newRange) / oldRange) + newMin;
-    }
-```
-This is how a range gets converted to another range.
-
-## Moving Obstacle
-```cs
-void Update()
-    {
-        var targetDirection = (path[pathIndex].position - transform.position).normalized;
-        float distance = (path[pathIndex].position - transform.position).magnitude;
-        transform.position += targetDirection * (speed * Time.deltaTime);
-
-        if(distance < 0.1f)
-        {
-            pathIndex++;
-            if (pathIndex > path.Count-1) pathIndex = 0;
-        }
-    }
-```
-The game object moves to the point at pathIndex until it gets close enough and goes up, when it reaches the end of the array it goes back to the beginning, looping endlessly.
