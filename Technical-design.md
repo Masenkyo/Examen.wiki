@@ -211,10 +211,11 @@ flowchart TD
     n11["Active Flippers"] --> A & n7
     n10 --> A
     n12(["In Active Range?"]) --> n11 & n13["Not Active Flippers"]
-    n13 --> n14["Broken Flipper Repaired"] & n15@{ label: "Can't move or rotate Flippers" }
+    n13 --> n14["Broken Flipper Repaired"] & n15@{ label: "Can't move or rotate Flippers" } & n16["Rotation Reset"]
     n5@{ shape: rect}
     n11@{ shape: rounded}
     n15@{ shape: rect}
+
 
 ```
 
