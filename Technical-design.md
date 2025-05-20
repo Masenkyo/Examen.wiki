@@ -367,6 +367,18 @@ void TeleportSideScreen(float x)
     transform.position = pos;
 }
 ```
+```mermaid
+flowchart TD
+    n3["Ball gets enabled"] --> n10["disable particle effect"] & n11["get random sprite"]
+    n1["Ball hits collider"] --> n2["gets damage depending on velocity"]
+    n4["leaves screen on x axis"] --> n5["gets teleported to other side of the screen"]
+    n6["sprite gets assigned"] --> n1 & n4
+    n2 --> n7["damage hits zero"]
+    n7 --> n8["ball gets disabled"]
+    n8 --> n9["enable particle effect"] & n12["reset position to spawn point"]
+    n11 --> n6
+    n12 --> n3
+```
 
 ## Phases
 
