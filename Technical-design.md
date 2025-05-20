@@ -680,3 +680,16 @@ fixed4 frag (v2f i) : SV_Target
 ```
 
 This shader is applied to a UI image which gets turned on or off depending on if the color blind effect is active.
+
+```mermaid
+flowchart TD
+    n2["Setup powerup"] --> n3["check effect"]
+    n3 --> n4["random effect"] & n5["positive effect"] & n6["negative effect"]
+    n5 --> n7["set color according to effect"]
+    n7 --> n10["add effect to collide event"]
+    n8["Collide with powerup"] --> n9["remove from collide event"]
+    n9 --> n11["disable sprite renderer &amp; collider"]
+    n11 --> n12["ball breaks"]
+    n12 --> n13["ball respawn"]
+    n13 --> n14["reset powerup"]
+```
