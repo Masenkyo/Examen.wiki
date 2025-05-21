@@ -50,6 +50,15 @@ Negatieve power-ups:
 - Kleuren blind  
 - Zwaarheid  
 - Langzame controls  
+  
+Elke power-up heeft een bepaalde tijdsduur  
 
-## Einddoel
-Het einddoel van het spel is om de bal in de mand te krijgen, die onderaan alle levels staat.
+
+
+## Einde van het spel
+
+### Nederlaag
+De spelers verliezen het spel als ze geen ballen meer hebben om mee te spelen (alle ballen zijn kapotgegaan). Dit zijn er ~10.  
+
+### Overwinst
+Het einddoel van het spel is om de bal in de mand te krijgen, helemaal onderaan.    
