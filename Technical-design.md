@@ -7,7 +7,7 @@ The Flipper script rotates the flippers.
 The Update and FixedUpdate update the functions every frame, i used FixedUpdate for the inputs so that people with more frames don't have an advantage over other players.  
 In the update it checks for specific scenarios to activate certain functions.
 
-```
+```cs
 protected virtual void FixedUpdate() => InputRotations();
     
 protected virtual void Update()
@@ -24,7 +24,7 @@ protected virtual void Update()
 
 Slider bar gets added for broken flippers and just setting stuff up for the flipper script.
 
-```
+```cs
 protected virtual void Awake()
 {
     rigidbody = GetComponent<Rigidbody2D>();
@@ -60,7 +60,7 @@ protected virtual void Awake()
 
 InputRotations is the function that looks at the horizontal inputs of the controller and moves the flippers accordingly.
 
-```
+```cs
 void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement < 0 && Durability == 1f
         ? rotateSpeed * -DesiredHorizontalMovement
         : DesiredHorizontalMovement > 0 && Durability == 1f
@@ -70,7 +70,7 @@ void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement <
 
 The RngBrokenFlipper function makes a random chance to break a flipper, this creates more interaction with everyone and need to have more teamwork.
 
-```
+```cs
 void RngBreakFlipper(int min = 0, int max = 20)
 {
     if (Random.Range(min, max) != 0)
@@ -86,7 +86,7 @@ void RngBreakFlipper(int min = 0, int max = 20)
 
 The ActiveFlippers function activates flippers that come in it's area to reduce lag.
 
-```
+```cs
 void ActiveFlippers()
 {
     float lowLimit = Camera.main.ScreenToWorldPoint(new Vector2(0, -Screen.height)).y;
@@ -110,7 +110,7 @@ void ActiveFlippers()
 The RepairProgression makes it possible to repair the broken flippers by mashing buttons with everyone, if the clickingGoal has been reached, the flipper will be repaired.
 The difficulty to repair the flipper scales with how many players you're playing with.
 
-```
+```cs
 protected float Durability
 {
     get => _durability;
@@ -143,7 +143,7 @@ The Moving Flipper is a script that inherits the Flipper script, the moving flip
 The awake checks if it needs the point 3 and 4 for if you only want to be able to move the flipper in 1 direction.  
 If you do want to move it in multiple different directions then point 3 and 4 get activated.
 
-```
+```cs
 protected override void Awake()
 {
     base.Awake();
@@ -169,7 +169,7 @@ protected override void Awake()
 
 Updates MoveFlipper and gets the Update from the Flipper script
 
-```
+```cs
 protected override void FixedUpdate()
     {
         base.FixedUpdate();
@@ -180,7 +180,7 @@ protected override void FixedUpdate()
 The MoveFlipper function controls ALL the movement except for rotations.  
 You can move from point to point under certain conditions and if you want to move diagonally right upwards, you'd have to aim your joystick right upwards, it checks which way the joystick is moved to and goes the way it's pointing at.
 
-```
+```cs
 void MoveFlipper()
 {
     if (Durability < 1f)
@@ -218,26 +218,6 @@ void MoveFlipper()
     if (Time.deltaTime * movementSpeed * InputJoystickMovement.magnitude is { } step
         && Vector3.Distance(rigidbody.position, closest) > step)
     {
-        // Move anything on top of us?
-        if (!gameObject.name.ToLower().Contains("curved"))
-        {
-            ContactPoint2D[] contacts = new ContactPoint2D[10];
-            collider.GetContacts(contacts);
-            var list = contacts.Where(_ => _.rigidbody is not null).ToList();
-            foreach (var contact in list)
-                if (rigidbody.OverlapPoint(contact.point + Vector2.down / 5))
-                {
-                    var match = (Vector2)(closest - (Vector3)rigidbody.position).normalized * step / Time.deltaTime;
-
-                    contact.rigidbody.angularVelocity /= 1 + 1f * Time.deltaTime;
-
-                    if (Mathf.Abs(contact.rigidbody.linearVelocityX) < Mathf.Abs(match.x))
-                        contact.rigidbody.linearVelocityX = match.x;
-                    if (Mathf.Abs(contact.rigidbody.linearVelocityY) < Mathf.Abs(match.y))
-                        contact.rigidbody.linearVelocityY = match.y;
-                } 
-        }
-
         // Move self
         rigidbody.position += (Vector2)(closest - (Vector3)rigidbody.position).normalized * step;
     }
@@ -281,7 +261,7 @@ The LevelSystem script creates the whole layout of the game, this is done by cre
 The InstantiateLevels function calculates where every level prefab will get placed in order, the amount of levels and the gaps between the levels can be changed with variables in the inspector.  
 The levels that are getting placed are randomized.
 
-```
+```cs
 void Start() => InstantiateLevels();
     
 
@@ -319,7 +299,7 @@ The Cutscene script shows the entire level before you can play, so you can prepa
 The startCutscene Action moves the camera upwards to give a preview of the level until it has reached it's destination.  
 Once it reaches it's destination it will call an event and enables the Camera Follow script and disable itself, since the Cutscene script isn't needed after the start of the game.
 
-```
+```cs
 public Action startCutscene => transform.position.y < 0
     ? () => transform.position += new Vector3(0, height * Time.deltaTime * speedMultiplier, 0)
     : () =>
@@ -333,7 +313,7 @@ public Action startCutscene => transform.position.y < 0
 The Awake function searches the LevelSystem script and then puts itself at the bottom of the level depending on the information the LevelSystem script gives.  
 Update updates startCutscene Action;
 
-```
+```cs
  void Awake()
 {
     LevelSystem levelSystem = FindObjectsByType<LevelSystem>(FindObjectsSortMode.None).FirstOrDefault();
