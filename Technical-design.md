@@ -296,6 +296,22 @@ void InstantiateLevels()
 }
 ```
 
+```mermaid
+---
+config:
+  theme: redux
+  layout: dagre
+---
+flowchart TD
+    n1["Game Start"] --> n3["Gaps between level gets set"] & n4["Amount of levels get set"]
+    n3 --> n2["Spawn Prefabs of levels in random order"]
+    n4 --> n2
+    n2 --> n5["End level spawns"]
+    n1@{ shape: rounded}
+```
+
+---
+
 ## Cutscene
 
 The Cutscene script shows the entire level before you can play, so you can prepare on what is coming.
@@ -326,6 +342,22 @@ Update updates startCutscene Action;
 
 void Update() => startCutscene();
 ```
+
+```mermaid
+---
+config:
+  theme: redux
+  layout: dagre
+---
+flowchart TD
+    n1["Game Start"] --> n2["Camera spawns at the end level"]
+    n2 --> n3["Camera scrolls upwards until destination reached"]
+    n3 --> n4["Drops ball"]
+    n1@{ shape: rounded}
+
+```
+
+---
 
 ## Ball
 
