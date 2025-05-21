@@ -16,6 +16,18 @@ Alle flippers op het scherm zijn onderverdeelt tussen de spelers, en elke speler
 ## Camera
 De camera volgt de bal
 
+### Camera lock-on zones
+```mermaid
+flowchart TD
+    B("Ball enters camera-zone") --> C["Camera locks-on to the camera-zone"]
+    C --> n1["Ball exits camera-zone"]
+    n1 --> n2["Camera starts following the ball"]
+    n2 --> B
+
+    C@{ shape: rounded}
+    n1@{ shape: rounded}
+```
+
 ## Level Generatie
 De 'course' bestaat uit samen gestikte 'levels' die wille keurig geselecteerd worden uit een lijst van prefabs. De levels zelf zijn hand gemaakt.
 
