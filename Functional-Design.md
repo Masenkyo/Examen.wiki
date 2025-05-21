@@ -6,7 +6,7 @@ Het doel is om samen te coordineren om een bal voorzichtig naar beneden te breng
 
 ## Bal
 - Het uiterlijk van de bal wordt gekozen uit een selectie van verschillende thematische sprites (e.g. melk, kaas, ei..)  
-- Als de bal iets te hard raakt, wordt hij beschadigt. Dit wordt gereflecteerd in het uiterlijk van de bal.  
+- Als de bal ergens te hard tegen aan botst, wordt hij beschadigt. Dit wordt gereflecteerd in het uiterlijk van de bal.  
 - Als de bal eventueel kapot gaat, respawned hij bij de laatste checkpoint of beginpunt en krijgen de spelers een nieuwe poging. 
 
 ## Flippers
