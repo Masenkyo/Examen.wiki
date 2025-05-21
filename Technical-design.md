@@ -692,4 +692,7 @@ flowchart TD
     n11 --> n12["ball breaks"]
     n12 --> n13["ball respawn"]
     n13 --> n14["reset powerup"]
+    n4 --> n15["pick random effect"]
+    n6 --> n7
+    n15 --> n7
 ```
