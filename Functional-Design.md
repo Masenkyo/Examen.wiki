@@ -1,83 +1,80 @@
-# WORK IN PROGRESS
+# Game Description
 
-## Spel Omschrijving
+This is a couch co-op game that is easy to understand and can be played by a wide range of people.
+The goal is to coordinate together to carefully bring a ball down through a kind of pinball machine. The players control the flippers.
 
-Dit is een couch co-op spel dat makkelijk te begrijpen is en gespeeld kan worden door een breed scala aan mensen.
+## Players
 
-Het doel is om samen te coordineren om een bal voorzichtig naar beneden te brengen door een soort flipper kast. De spelers besturen de flippers.
+The game starts in the lobby, where players can join the game. Each player has a different color, and there can be a maximum of 4 players in the game.
 
-## Spelers
-
-Het spel begint in de lobby, hier kunnen spelers het spel joinen. Iedere speler heeft een andere kleur en er kunnen maximaal 4 spelers in het spel zijn.
-
-![vlcsnap-2025-05-21-13h17m51s451](https://github.com/user-attachments/assets/186b76df-e319-4a3d-9b6f-5aec3ed5d862)
+![vlcsnap-2025-05-21-13h17m51s451](https://github.com/user-attachments/assets/579a8929-618a-4fc5-b59c-bc29b5a3e9f3)
 
 ## Lobby
 
-Alle spelers beginnen in de lobby, je kan meedoen door dpad links in te drukken en je kan de lobby verlaten door dpad rechts in te drukken. De eerste speler die joined is de "host" van de lobby en dat wordt aangegeven met een kroon.
+All players start in the lobby; you can join by pressing the left d-pad and leave the lobby by pressing the right d-pad. The first player to join is the "host" of the lobby, indicated by a crown.
 
-## Bal
+## Ball
 
-Het uiterlijk van de bal wordt gekozen uit een selectie van verschillende thematische sprites (e.g. melk, kaas, ei..). Als de bal iets te hard raakt, wordt hij beschadigt. Dit wordt gereflecteerd in het uiterlijk van de bal. Als de bal eventueel kapot gaat, respawned hij bij de laatste checkpoint of beginpunt en krijgen de spelers een nieuwe poging. Als de bal uit het scherm valt komt hij aan de andere kant van het scherm er weer uit.
+The appearance of the ball is chosen from a selection of different thematic sprites (e.g., milk, cheese, egg..). If the ball hits something too hard, it gets damaged. This is reflected in the appearance of the ball. If the ball eventually breaks, it respawns at the last checkpoint or starting point, and the players get a new attempt. If the ball falls off the screen, it reappears on the other side of the screen.
 
 https://github.com/user-attachments/assets/2b80acd7-b7b1-4984-9aa7-2960a7470995
 
-*De bal krijgt schade*
+*The ball takes damage*
 
 https://github.com/user-attachments/assets/cd342708-6d4a-480c-9aea-dd7534084afb
 
-*De bal breekt*
+*The ball breaks*
 
 ## Flippers
 
-Er zijn 2 vormen van flippers, een kromme en een rechte. Ze draaien rond om hun as, en sommige kunnen ook rond bewegen. Als de flipper de mogelijkheid heeft om rond te bewegen is er een speler die heen en weer beweegt en een die de flipper ronddraait. De kleur van de flipper hangt af van de kleur van de speler, ook het pad waar de flipper mogelijk overheen zal bewegen is gekleurd in de kleur van de speler die de flipper beweegt.
+There are 2 types of flippers, a curved one and a straight one. They rotate around their axis, and some can also move around. If the flipper has the ability to move around, one player moves back and forth while another rotates the flipper. The color of the flipper depends on the player's color, and the path over which the flipper may move is also colored in the color of the player controlling the flipper.
 
-Hieronder een voorbeeld:
+Below is an example:
 
 https://github.com/user-attachments/assets/c50b9ee9-5e73-4ac8-9555-008d8e966144
 
-*Hier zie je van links naar rechts: eerst een flipper waar rood roteert en groen beweegt en daarnaast een flipper waar blauw beweegt en geel kan roteren.*
+*Here you see from left to right: first a flipper where red rotates and green moves, and next to it a flipper where blue moves and yellow can rotate.*
 
-Alle flippers op het scherm zijn onderverdeelt tussen de spelers, en elke speler beweeg al zijn flippers tegelijkertijd. Als een speler het spel verlaat of een nieuwe speler het spel betreedt, worden de flippers heronderverdeeld.
+All flippers on the screen are divided among the players, and each player moves all their flippers simultaneously. If a player leaves the game or a new player joins, the flippers are redistributed.
 
 ## Camera
 
-Als de game start beweegt de camera van onder naar boven over het hele level zodat je kan zien hoe het level ongeveer zal zijn.
+When the game starts, the camera moves from bottom to top over the entire level so you can see what the level will roughly look like.
 
 https://github.com/user-attachments/assets/42bc75c5-20d2-46ac-9c36-9cf6f76bb674
 
-De camera volgt de bal, bij bepaalde gebieden blijf de camera stil staan in het level. Als de bal stuk valt  (en na dat hij respawned) of de afstand te ver van de bal is gaat de camera met hoge snelheid terug naar de locatie van de bal.
+The camera follows the ball; in certain areas, the camera remains still in the level. If the ball breaks (and after it respawns) or if it is too far from the ball, the camera quickly returns to the location of the ball.
 
 https://github.com/user-attachments/assets/b85fb452-f093-47fd-a561-15c51b0422f1
 
-## Level Generatie
+## Level Generation
 
-De 'course' bestaat uit samen gestikte 'levels' die willekeurig geselecteerd worden uit een lijst van prefabs. De levels zelf zijn hand gemaakt. Hierdoor heb je meer variatie in de levels.
+The 'course' consists of stitched-together 'levels' that are randomly selected from a list of prefabs. The levels themselves are handcrafted. This provides more variation in the levels.
 
-![afbeelding](https://github.com/user-attachments/assets/0f2398af-213d-476c-b2d6-ee94ec4889cc)
+![446051058-0f2398af-213d-476c-b2d6-ee94ec4889cc](https://github.com/user-attachments/assets/d1103c39-1bc2-49be-9caf-c31b0ba639ed)
 
 ## Power-ups
 
-De spelers kunnen power-ups tegenkomen die verschillende positieve en negatieve effecten kunnen hebben.
+Players can encounter power-ups that can have various positive and negative effects.
 
 https://github.com/user-attachments/assets/f52e66af-d3bd-45f4-96b6-4c932afeaf7e
 
-*Hier zie je dat de ball een power up oppakt waardoor hij langzaam naar beneden zweeft, halverwege verloopt de powerup en valt hij verder naar beneden op normale snelheid.*
+Here you see that the ball picks up a power-up that causes it to slowly float down; halfway through, the power-up expires, and it falls further down at normal speed.
 
 ## Checkpoints
 
-Door de levels kan je checkpoints tegen komen. Zodra de bal op een van de checkpoints land is dat zijn nieuwe spawnpoint en hoef je niet helemaal opnieuw te beginnen.
+Throughout the levels, you can encounter checkpoints. Once the ball lands on one of the checkpoints, that becomes its new spawn point, and you do not have to start all over again.
 
 https://github.com/user-attachments/assets/7ae124ee-fa06-47b1-8832-d5d4404c9330
 
 ## Knives
 
-The knives follow a path which loops, when the ball hits the knife it instantly dies.
+The knives follow a looping path; when the ball hits the knife, it instantly dies.
 
 https://github.com/user-attachments/assets/9dc71798-3f38-446a-914d-e12f099403a7
 
-## Einddoel
+## End Goal
 
-Het einddoel van het spel is om de bal in de mand te krijgen, die onderaan alle levels staat.
+The ultimate goal of the game is to get the ball in the basket at the of the level.
 
 https://github.com/user-attachments/assets/3482e1d9-20e9-4b39-bbb0-bb29ea817c87
