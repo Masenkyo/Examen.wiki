@@ -17,6 +17,9 @@ Alle flippers op het scherm zijn onderverdeelt tussen de spelers, en elke speler
 De camera volgt de bal
 
 ### Camera lock-on zones
+<img src="https://github.com/user-attachments/assets/07e7b961-7dbb-44ea-a324-468530f21fe5" width="50%"></img>  
+  
+Flowchart:  
 ```mermaid
 flowchart TD
     B("Ball enters camera-zone") --> C["Camera locks-on to the camera-zone"]
