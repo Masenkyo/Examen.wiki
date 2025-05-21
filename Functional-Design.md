@@ -35,7 +35,21 @@ flowchart TD
 De 'course' bestaat uit samen gestikte 'levels' die wille keurig geselecteerd worden uit een lijst van prefabs. De levels zelf zijn hand gemaakt.
 
 ## Power-ups
-De spelers kunnen power-ups tegenkomen die verschillende positieve en negatieve effecten kunnen hebben.
+De spelers kunnen power-ups tegenkomen die verschillende positieve en negatieve effecten kunnen hebben.  
+<img src="https://github.com/user-attachments/assets/57158b90-51a7-4f0e-9fff-8e0a33ccb15d" width="25%"></img>  
+Je weet of iets een negatieve of positive power-up is, maar niet welke.  
+  
+Positive power-ups:  
+- Heal  
+- Volle heal  
+- Float  
+
+Negatieve power-ups:  
+- Damage  
+- Random HP  
+- Kleuren blind  
+- Zwaarheid  
+- Langzame controls  
 
 ## Einddoel
 Het einddoel van het spel is om de bal in de mand te krijgen, die onderaan alle levels staat.
