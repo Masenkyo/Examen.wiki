@@ -9,44 +9,78 @@ In the update it checks for specific scenarios to activate certain functions.
 
 ```
 protected virtual void FixedUpdate() => InputRotations();
-
+    
 protected virtual void Update()
 {
     ActiveFlippers();
     
     if (rigidbody.simulated && Follow.reference.enabled && !doOnce)
-        BrokenFlipper(max: chanceOfBreaking); 
+        RngBreakFlipper(max: chanceOfBreaking); 
         
-    if (brokenFlipper)
-        FixBrokenFlipper(clickGoal);
+    if (Durability < 1f)
+        RepairProgression();
 } 
+```
+
+Slider bar gets added for broken flippers and just setting stuff up for the flipper script.
+
+```
+protected virtual void Awake()
+{
+    rigidbody = GetComponent<Rigidbody2D>();
+    collider = GetComponent<Collider2D>();
+    AllFlippers.Add(this);
+    
+    // setup repairing/breaking
+    OnDurabilityChanged += (oldVal, newVal) =>
+    {
+        // got repaired
+        if (oldVal < 1f && newVal == 1f)
+        {
+            progress = 0;
+            doOnce = false;
+            Destroy(currentSliderbar);
+            Destroy(createdRepairPrompt);
+            currentSliderbar = null;
+        }
+
+        // got broken
+        if (newVal < 1f && oldVal == 1f)
+        {
+            currentSliderbar = Instantiate(sliderBar, transform.position + new Vector3(0,1,0), new Quaternion(0,0,0,0), transform.parent);
+            createdRepairPrompt = Instantiate(RepairPrompt, transform.position, Quaternion.identity);
+        }
+        
+        // reflect
+        if (newVal < 1f)
+            currentSliderbar.GetComponentsInChildren<Image>().First(_ => _.sprite != null).fillAmount = newVal / 1f;
+    };
+}
 ```
 
 InputRotations is the function that looks at the horizontal inputs of the controller and moves the flippers accordingly.
 
 ```
-void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement < 0 && !brokenFlipper
-    ? rotateSpeed * -DesiredHorizontalMovement
-    : DesiredHorizontalMovement > 0 && !brokenFlipper
-        ? -rotateSpeed * DesiredHorizontalMovement
-        : 0;
+void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement < 0 && Durability == 1f
+        ? rotateSpeed * -DesiredHorizontalMovement
+        : DesiredHorizontalMovement > 0 && Durability == 1f
+            ? -rotateSpeed * DesiredHorizontalMovement
+            : 0;
 ```
 
-The BrokenFlipper function makes a random chance to break a flipper, this creates more interaction with everyone and need to have more teamwork.
+The RngBrokenFlipper function makes a random chance to break a flipper, this creates more interaction with everyone and need to have more teamwork.
 
 ```
-void BrokenFlipper(int min = 0, int max = 20)
+void RngBreakFlipper(int min = 0, int max = 20)
 {
-    if (UnityEngine.Random.Range(min, max) != 0)
+    if (Random.Range(min, max) != 0)
     {
         doOnce = true;
         return;
     }
 
-    brokenFlipper = true;
+    Durability = 0f;
     doOnce = true;
-    
-    currentSliderbar = Instantiate(sliderBar, transform.position + new Vector3(0,1,0), new Quaternion(0,0,0,0), transform.parent);
 }
 ```
 
@@ -60,42 +94,45 @@ void ActiveFlippers()
     
     rigidbody.simulated = transform.position.y >= lowLimit && transform.position.y <= highLimit;
     
-    if (brokenFlipper && transform.position.y > highLimit || transform.position.y < lowLimit)
+    if (Durability < 1f && transform.position.y > highLimit || transform.position.y < lowLimit)
     {
-        brokenFlipper = false;
+        Durability = 1f;
         doOnce = false;
         Destroy(currentSliderbar);
         currentSliderbar = null;
     }
-    
-    if (!rigidbody.simulated || brokenFlipper)
+
+    if (!rigidbody.simulated || Durability < 1f)
         transform.rotation = Quaternion.Euler(0, 0, 0);
 }
 ```
 
-The FixBrokenFlipper makes it possible to repair the broken flippers by mashing buttons with everyone, if the clickingGoal has been reached, the flipper will be repaired.  
+The RepairProgression makes it possible to repair the broken flippers by mashing buttons with everyone, if the clickingGoal has been reached, the flipper will be repaired.
 The difficulty to repair the flipper scales with how many players you're playing with.
 
 ```
-void FixBrokenFlipper(float clickingGoal)
+protected float Durability
 {
-    if (time > 0)
-        time -= Time.deltaTime * repairDifficulty * PlayerManager.Players.Count;
-    
-    if (Gamepad.all.Any(_ => _.buttonSouth.wasPressedThisFrame))
-        time += 1;
-    
-    if (currentSliderbar.GetComponentsInChildren<Image>().First(_ => _.sprite) is var image)
-        image.fillAmount = time / clickingGoal;
-    
-    if (time > clickingGoal)
+    get => _durability;
+    set
     {
-        brokenFlipper = false;
-        time = 0;
-        doOnce = false;
-        Destroy(currentSliderbar);
-        currentSliderbar = null;
+        value = Mathf.Clamp(value, 0f, 1f);
+        OnDurabilityChanged(_durability, value);
+        _durability = value;
     }
+} float _durability = 1f;
+public Action<float, float> OnDurabilityChanged = (oldVal, newVal) => { };
+
+// Fix the flippers that have been broken
+void RepairProgression()
+{
+    if (progress > 0)
+        progress -= Time.deltaTime * repairDifficulty * PlayerManager.Players.Count;
+    
+    if (Gamepad.all.Any(_ => _.buttonSouth.wasPressedThisFrame) || Input.GetKeyDown(KeyCode.B))
+        progress += 1;
+
+    Durability = progress / clickGoal;
 }
 ```
 
@@ -146,14 +183,11 @@ You can move from point to point under certain conditions and if you want to mov
 ```
 void MoveFlipper()
 {
-    if (brokenFlipper)
+    if (Durability < 1f)
         return;
     if (InputJoystickMovement == Vector3.zero)
         return;
     
-    var DirTo1 = (point1.position - (Vector3)rigidbody.position).normalized; 
-    var DirTo2 = (point2.position - (Vector3)rigidbody.position).normalized;
-
     var left = point1.position;
     var right = point2.position;
     Vector3? bottom = point3 != null ? point3.position : null;
@@ -181,15 +215,34 @@ void MoveFlipper()
     
     var closest = options.OrderBy(_ => Vector3.Distance(InputJoystickMovement, (_ - (Vector3)rigidbody.position).normalized )).First();
 
-
     if (Time.deltaTime * movementSpeed * InputJoystickMovement.magnitude is { } step
         && Vector3.Distance(rigidbody.position, closest) > step)
     {
+        // Move anything on top of us?
+        if (!gameObject.name.ToLower().Contains("curved"))
+        {
+            ContactPoint2D[] contacts = new ContactPoint2D[10];
+            collider.GetContacts(contacts);
+            var list = contacts.Where(_ => _.rigidbody is not null).ToList();
+            foreach (var contact in list)
+                if (rigidbody.OverlapPoint(contact.point + Vector2.down / 5))
+                {
+                    var match = (Vector2)(closest - (Vector3)rigidbody.position).normalized * step / Time.deltaTime;
+
+                    contact.rigidbody.angularVelocity /= 1 + 1f * Time.deltaTime;
+
+                    if (Mathf.Abs(contact.rigidbody.linearVelocityX) < Mathf.Abs(match.x))
+                        contact.rigidbody.linearVelocityX = match.x;
+                    if (Mathf.Abs(contact.rigidbody.linearVelocityY) < Mathf.Abs(match.y))
+                        contact.rigidbody.linearVelocityY = match.y;
+                } 
+        }
+
+        // Move self
         rigidbody.position += (Vector2)(closest - (Vector3)rigidbody.position).normalized * step;
     }
     else
         rigidbody.position = closest;
-    
 }
 ```
 
