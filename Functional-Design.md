@@ -10,7 +10,7 @@
   - [Power-ups](#power-ups)
   - [Checkpoints](#checkpoints)
   - [Knives](#knives)
-  - [End goal](#end-goal)
+- [End goal](#end-goal)
 
 # Game Description
 
