@@ -1,3 +1,2 @@
-- Examen Wiki - 
-
+Examen Wiki
 [Back](https://github.com/Masenkyo/Examen)
