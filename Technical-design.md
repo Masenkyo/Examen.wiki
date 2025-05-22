@@ -343,7 +343,7 @@ flowchart TD
 
 The ball has a durability property when it's first accessed the durability is set to the max durability. When the durability gets to 0, the Disable event gets called.
 
-```
+```cs
 float maxDurability = 35f;
     public float getMaxDurability
     {
@@ -360,7 +360,7 @@ float maxDurability = 35f;
         }
     } float? _durability;
 ```
-```
+```cs
 void OnCollisionEnter2D(Collision2D collision)
 {
     if (impactVelocity.magnitude > damagableVelocity)
