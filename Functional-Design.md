@@ -30,7 +30,9 @@ https://github.com/user-attachments/assets/cd342708-6d4a-480c-9aea-dd7534084afb
 
 ## Flippers
 
-There are 2 types of flippers, a curved one and a straight one. They rotate around their axis, and some can also move around. If the flipper has the ability to move around, one player moves back and forth while another rotates the flipper. The color of the flipper depends on the player's color, and the path over which the flipper may move is also colored in the color of the player controlling the flipper.
+There are 2 types of flippers, a curved one and a straight one. They rotate around their axis, and some can also move around. If the flipper has the ability to move around, one player moves back and forth while another rotates the flipper. The color of the flipper depends on the player's color, and the path over which the flipper may move is also colored in the color of the player controlling the flipper.  
+You move the flippers by using the left joystick, both rotation and movement.  
+The flippers also have a chance of breaking, you can repair it together with your team by pressing X continuously.  
 
 Below is an example:
 
