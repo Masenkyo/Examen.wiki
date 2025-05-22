@@ -1,5 +1,35 @@
 # Technical Design
 
+## Lobby & Gamemanager
+Technically, the lobby is a separate scene that holds all of the relevant UI and the player objects ("avatars"). The script for the lobby is a 'singleton' and runs in 'DontDestroyOnLoad', because it has to persist into the game scene. This is because the 'lobby players' are also displayed in the in-game view.
+
+The main piece of code for the lobby is the LobbyManager class, along side it is a smaller class named PlayerManager. The purpose of the LobbyManager is handling player connection/disconnection and broadcasting relevant events, whereas the purpose of the PlayerManager, more specifically, is to track which player is the current 'king', which is the oldest, whether the players have been added using a controller or keyboard, and what colors have been assigned to them.
+
+```mermaid
+---
+config:
+  layout: dagre
+---
+flowchart TD
+    n1["LobbyManager"] --> n2["Handle Joining/Leaving"]
+    n1 --- n3["GameStateClass"]
+    n3 --> n4@{ label: "Broadcast 'gamestate' events" }
+    n5["GameManager"] --> n6["Distribute flippers among players"] & n8@{ label: "Handle 'incoming flipper' pointers" } & n9["Handle ball reset"] & n10["Handle winning & returning to lobby"] & n11["Handle flipper controls"]
+    n4 -. 'game started' message received .-> n6
+    n2 -.-> n7["Player join/leave events"]
+    n7 -. 'someone joined/left' message received .-> n6
+    n4@{ shape: rect}
+    n8@{ shape: rect}
+    style n2 stroke-width:1px,stroke-dasharray: 1
+    style n4 stroke-width:1px,stroke-dasharray: 1
+    style n6 stroke-width:1px,stroke-dasharray: 1
+    style n8 stroke-width:1px,stroke-dasharray: 1
+    style n9 stroke-width:1px,stroke-dasharray: 1
+    style n10 stroke-width:1px,stroke-dasharray: 1
+    style n11 stroke-width:1px,stroke-dasharray: 1
+    style n7 stroke-width:1px,stroke-dasharray: 1
+```
+
 ## Flippers
 
 The Flipper script rotates the flippers.
