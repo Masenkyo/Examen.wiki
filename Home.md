@@ -10,16 +10,16 @@
 ### Table of contents
 ---
 - Organisation
-  - [Agile Planning]()
-  - [Miro Board]()
-  - [Sprint Notulen]()
-  - [Standup Standdown]()
+  - [Agile Planning](https://github.com/Masenkyo/Examen/wiki/Agile-Planning)
+  - [Miro Board](https://github.com/Masenkyo/Examen/wiki/Miro-Board)
+  - [Sprint Notulen](https://github.com/Masenkyo/Examen/wiki/Sprint-notulen)
+  - [Standup Standdown](https://github.com/Masenkyo/Examen/wiki/Standup-standdown)
   - [Trello](https://trello.com/b/tm3h8Ooa/examengame)  
 - Working Processes
-  - [Code Convention]()
-  - [Git Convention]()
+  - [Code Convention](https://github.com/Masenkyo/Examen/wiki/Code-convention)
+  - [Git Convention](https://github.com/Masenkyo/Examen/wiki/Git-convention)
 - Documentation
-  - [Functional Design]()
-  - [Technical Design]()
+  - [Functional Design](https://github.com/Masenkyo/Examen/wiki/Functional-Design)
+  - [Technical Design](https://github.com/Masenkyo/Examen/wiki/Technical-design)
 - Other
   - [User-Test Footage](https://github.com/Masenkyo/Examen/wiki/Test-footage)
