@@ -11,7 +11,10 @@ The game starts in the lobby, where players can join the game. Each player has a
 
 ## Lobby
 
-All players start in the lobby; you can join by pressing the left d-pad and leave the lobby by pressing the right d-pad. The first player to join is the "host" of the lobby, indicated by a crown.
+All players start in the lobby; you can join by pressing the left d-pad and leave the lobby by pressing the right d-pad. The first player to join is the "host" of the lobby, indicated by a crown.  
+
+The lobby is meant to be a way for the players to get ready before the game starts and a moment for everyone to connect their controllers or what have you. It's also essential for letting the players get familiarized with what color's assigned to them before the game starts, so as to avoid any potential confusion.
+
 
 ## Ball
 
