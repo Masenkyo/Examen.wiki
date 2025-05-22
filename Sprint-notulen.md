@@ -63,7 +63,7 @@ krijgen.
 
 ![Team03_Sprint1_Concepts_Whiteboard](https://github.com/user-attachments/assets/3d5609cc-04a8-4267-8fc6-179b50b5d0ca)
 
-## Sprint 1 Retrospective
+## Sprint 1 Retrospective en refinement
 
 ![Sprint1_Retrospective_Whiteboard](https://github.com/user-attachments/assets/89361ebc-6b40-427f-8354-ddf72363a3df)
 
@@ -119,7 +119,7 @@ krijgen.
 - eerste paar seconden moet het leuk zijn
 - hou niet te veel vast aan iedeeën
 
-## Sprint 2 Retrospective
+## Sprint 2 Retrospective en refinement
 
 Retrospective sprint 2
 Datum: 07/05/2025
