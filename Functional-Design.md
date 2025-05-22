@@ -72,6 +72,10 @@ https://github.com/user-attachments/assets/7ae124ee-fa06-47b1-8832-d5d4404c9330
 
 ## Knives
 
+We wanted to have some kind of moving obstacle that posed a threat to the ball, so we came up with the idea of these knives, in line with the theme of the grocery-store. The introduction of 
+
+Functional description:
+- The knife follows a set path, moving back and forth.
 The knives follow a looping path; when the ball hits the knife, it instantly dies.
 
 https://github.com/user-attachments/assets/9dc71798-3f38-446a-914d-e12f099403a7
