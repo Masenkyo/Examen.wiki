@@ -6,11 +6,11 @@
   - [Lobby](#lobby)
   - [Ball](#ball)
   - [Flippers](#flippers)
-  - [Camera](##camera)
-  - [Power-ups](##power-ups)
-  - [Checkpoints](##checkpoints)
-  - [Knives](##knives)
-  - [End goal](##end-goal)
+  - [Camera](#camera)
+  - [Power-ups](#power-ups)
+  - [Checkpoints](#checkpoints)
+  - [Knives](#knives)
+  - [End goal](#end-goal)
 
 # Game Description
 
