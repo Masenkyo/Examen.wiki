@@ -1,4 +1,7 @@
-ᅠ؜  
+<img src="https://github.com/user-attachments/assets/f40f0796-cd75-481d-b51f-d4e3ea2541db" width="100%">
+  
+
+  
 <h3 align="center">
   Welcome to the Examen wiki!
 </h3>
