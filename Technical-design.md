@@ -280,7 +280,7 @@ void MoveFlipper()
     var left = point1.position;
     var right = point2.position;
     Vector3? bottom = point3 != null ? point3.position : null;
-    Vector3? mid = point4 != null ? point4.position : null;//
+    Vector3? mid = point4 != null ? point4.position : null;
     
     bool leftright = Vector3.Distance((left - (Vector3)rigidbody.position).normalized, (left - right).normalized) < 0.1f;
 
@@ -436,7 +436,8 @@ float maxDurability = 35f;
         }
     } float? _durability;
 ```
-When the ball collides with an object a check is performed to see if the velocity is high enough so the ball can get damaged, if this check isn't performed the ball would get damage after falling for the slightest amount.
+
+When the ball collides with an object a check is performed to see if the velocity is high enough so the ball can get damaged, if this check isn't performed the ball would get damage after falling for the slightest amount. 
 If the ball falls from a big enough distance the `impactVelocity.magnitude` value gets subtracted from `Durability` value. The impactVelocity is a vector which is why you'll need the magnitude to use it as a scalar value.
 
 ```cs
@@ -448,32 +449,44 @@ void OnCollisionEnter2D(Collision2D collision)
     }
 }
 ```
-
-The EnableBall function enables all of the components of the ball object.
-`canSpawn` so there is an indicator to respawn it. `ResetPhases()` to reset the shader on the ball. Read more at the [Phases]() part. The Durability is set back to its maximum durability and the coroutine `WaitForDrop` is started. This waits for the camera to get back to the top.
+The EnableBall function enables all of the components of the ball object. `canSpawn` so there is an indicator to respawn it. `ResetPhases()` to reset the shader on the ball. Read more at the [Phases](#phases) part. The particleSystem which is on the ball gets stopped so it doens't look like the ball breaks when it spawns. The Durability is set back to its maximum durability and the coroutine `WaitForDrop()` is started. This waits for the camera to get back to the top. Also when `EnableBall()` all [powerups](#powerups) are reset to their original state.
 
 ```cs
-canSpawn = false;
-GetComponent<ParticleSystem>().Stop();
-spriteRenderer.color = Color.red;
-spriteRenderer.enabled = true;
-rigidBody.linearVelocity = Vector3.zero;
-rigidBody.angularVelocity = 0;
-phases.ResetPhases();
-Durability = maxDurability;
-StartCoroutine(WaitForDrop());
+void EnableBall()
+{
+    foreach (var p in Powerup.allPowerups)
+        p.SetPowerup();
+    GetComponent<ParticleSystem>().Stop();
+    spriteRenderer.color = Color.red;
+    spriteRenderer.enabled = true;
+    rigidBody.linearVelocity = Vector3.zero;
+    rigidBody.angularVelocity = 0;
+    phases.ResetPhases();
+    Durability = maxDurability;
+    StartCoroutine(WaitForDrop());
+}
 ```
+`DisableBall()` does almost the same things but in reverse. First if a powerup was activated it gets canceled. Read more about this at the [powerup](#powerups) part. The spriteRenderer is disabled and rigidbody.simulated gets turned off. Also all of the velocities are set to 0 so the ball doesn't fly away when it respawns.
 
 ```cs
-spriteRenderer.enabled = false;
-rigidBody.simulated = false;
-rigidBody.linearVelocity = new(0, 0);
-rigidBody.angularVelocity = 0;
-GetComponent<ParticleSystem>().Play();
-canSpawn = true;
+void DisableBall()
+{
+    foreach (var p in Powerup.allPowerups)
+    {
+        p.OnCancel.Invoke();
+    }
+    spriteRenderer.enabled = false;
+    rigidBody.simulated = false;
+    rigidBody.linearVelocity = new(0, 0);
+    rigidBody.angularVelocity = 0;
+    GetComponent<ParticleSystem>().Play();
+}
 ```
 
-When the ball falls out of the screen it gets teleported to the other side of the screen.
+The edge is the width of the screen converted to world space using `ScreenToWorldPoint()`. To get the other side of the screen the value is just reversed and because it is in world space it isn't offscreen. For example if the edge of the screen is at position 6 and because the center is 0, -6 is the other side. When it would be screen position and the edge is at 1920 if you inverted it you get -1920 which would be way too far off screen.
+
+When the ball passes this point + an offset of 1 its position gets set to the other side of the screen.
+
 ```cs
 // this variable gets set in Awake
 teleportWidth = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, 0)).x  + 1;
@@ -491,7 +504,7 @@ void TeleportSideScreen(float x)
 
 The ball shows different sprites depending on how much damage it has taken. This is managed in the Phases script with the use of a custom shader.
 
-In the Update the durability gets normalized to 1, if the durability is below half of the damage it switches over to another instance of the shader.
+In the Update the durability gets normalized to 1, if the durability is below half of the damage it switches over to another instance of the shader. The durability value gets split up into two "parts" this way one value can be used in two instances of the shader.
 
 ```cs
 void Update()
@@ -514,8 +527,9 @@ void Update()
 
 ```
 
-The phases shader has 2 textures phase1 and phase2. These get mapped to the uv of the ball in the vertex shader.
-```cs
+The phases shader has 2 textures phase1 and phase2. These phase textures are used to show the different damage levels on the ball. These get mapped to the uv of the ball in the vertex shader. If they aren't mapped to the uv the textures won't display correctly or not even at all on the mesh of the ball. (or sprite). `UnityObjectToClipPos()` moves the vertex positions into the clip space. Clip space is the space which graphics API's like openGL use to position the vertices of the mesh (or sprite). They range from -1 to 1 so it is easier to calculate for the GPU.
+
+```cpp
 v2f vert (appdata v)
 {
     v2f o;
@@ -525,9 +539,9 @@ v2f vert (appdata v)
 }
 ```
 
-In the fragment shader the 2 textures are interpolated between.
+In the fragment shader the 2 textures are interpolated between using the `lerp()` function after which it gets multiplied by the color value for if you want to color the sprite in another color just like how default unity sprites have a color picker were you can change their colors. The fragment shader is a shader which gets called for every pixel on the mesh (or sprite). So if the sprite is 100 x 100 the fragment shader gets called 10000 times. This is why its preferable to program without branches in (fragment) shaders.
 
-```cs
+```cpp
 fixed4 frag (v2f i) : SV_Target
 {
     fixed4 phase1 = tex2D(_Phase1, i.uv);
@@ -538,8 +552,18 @@ fixed4 frag (v2f i) : SV_Target
 
 ## Random Sprites
 
-The ball sprite is randomized every time it spawns. Item is an array of textures.
+When the ball (re)spawns the `RandomItem()` function is called. It chooses a random item from the itemSprites list. The item struct has a list of textures and an enum called ItemName, this enum contains all of the sprite names of the balls. It also changes the particle in the particle effect to a piece of the current sprite.
 
+![item sprites phases](https://github.com/user-attachments/assets/6e8c01c3-ff2e-4ffe-a8c4-a777e10c2770)
+
+
+```cs
+struct Item
+{
+    public ItemName name;
+    public Texture[] phases;
+}
+```
 ```cs
 void RandomItem()
 {
@@ -552,8 +576,7 @@ void RandomItem()
     Ball.reference.GetComponent<ParticleSystemRenderer>().material = phasesManager.shard;
 }
 ```
-
-This is added to the enable event in Start
+In `Start()` the `RandomItem()` function gets called. It also gets added the Enable event in ball.
 
 ```cs
 void Start()
@@ -571,29 +594,23 @@ The camera follows the ball through the level. When the distance between the cam
 ```cs
 void Update()
 {
-    trackingBall = trackingObject.TryGetComponent<Ball>(out var b);
-    var trackDirection = new Vector3(0, Camera.main.transform.position.y) - new Vector3(0,trackingObject.transform.position.y);
-    trackDirection.z = 0;
-    distanceY = (new Vector3(0, ballObject.transform.position.y) - new Vector3(0, Camera.main.transform.position.y)).magnitude;
-    float distanceCamLockY = (new Vector3(0, trackingObject.transform.position.y) - new Vector3(0,Camera.main.transform.position.y)).magnitude;
-    speed = (speed > 0.3f && distanceY < 2f) ? ballObject.GetComponent<Ball>().rigidBody.linearVelocity.magnitude * 0.9f : 40;
-    if (distanceY > 0.5f && !stay)
-    {
-        if(b == null || !b.canSpawn) Camera.main.transform.position -= trackDirection.normalized *(speed * Time.deltaTime);
-        if (distanceCamLockY < 0.25f && trackingObject.TryGetComponent<LockPoint>(out _)) stay = true;
-    }
-    if (!trackingObject.TryGetComponent<LockPoint>(out _)) stay = false;
-    if (trackingBall && b.canSpawn)
-    {
-        b.canSpawn = false;
-        StartCoroutine(MoveUpWithDelay(b, 1f));
-    }
+    float? some = FindObjectsByType<CameraZone>(FindObjectsSortMode.None).FirstOrDefault(_ => _.GetComponent<Collider2D>().bounds.Contains(ball.transform.position) &&
+            _.transform.position.y < ball.transform.position.y)?.transform.position.y;
+        
+        var target = some ?? ball.transform.position.y;
+        var moveDir = (target - Camera.main.transform.position.y) switch { > 0 => 1, < 0 => -1, _ => 0 };
+        var distance = Mathf.Abs(target - Camera.main.transform.position.y);
+        
+        speed = (speed > 0.3f && distance < 2f) ? ball.rigidBody.linearVelocity.magnitude * 0.9f : 40;
+
+        if (distance > 0.5f)
+            Camera.main.transform.position += new Vector3(0, moveDir * (speed * Time.deltaTime));
 }
 ```
 
 ## Moving Obstacle
 
-The moving obstacle has a list of points it moves to, when the list is empty it stays in place.
+The moving obstacle has a list of points it moves to, when the list is empty it stays in place. When it gets close enough to the `pathIndex` gets increased unless it is the last in the `pathIndex`, when its the last it goes back to 0 so it loops.
 
 ```cs
 void Update()
@@ -611,7 +628,8 @@ void Update()
 }
 ```
 
-When the ball hits the obstacle its durability is set to 0
+When the ball hits the obstacle its durability is set to 0, and in the property of the ball the disable event gets called.
+
 ```cs
 void OnTriggerEnter2D(Collider2D collision)
 {
@@ -624,7 +642,7 @@ void OnTriggerEnter2D(Collider2D collision)
 
 ## Progress Bar
 
-The progress bar shows how far you are in the level. In the Awake the indicator gets placed on the bar. And a begin and end point are defined.
+The progress bar shows how far you are in the level. In the Awake the indicator gets placed on the bar. And a begin and end point are defined. 
 
 ```cs
 progressBar = GetComponent<Image>();
@@ -646,9 +664,11 @@ float ConvertRange(float oldValue, float oldMin, float oldMax, float newMin, flo
 }
 ```
 
+https://github.com/user-attachments/assets/5378ecdf-92f0-4e7a-913c-eb875fe4fa7f
+
 ## Checkpoint
 
-If the ball lands on a checkpoint and it isn't hit yet this checkpoint becomes the new spawn point.
+If the ball lands on a checkpoint and it isn't hit yet this checkpoint becomes the new spawn point. If the checkpoint position is < 0 on  the x axis the ball 'rolls' to the left, and else it 'rolls' to the right.
 
 ```cs
 void Update()
@@ -668,7 +688,8 @@ private void OnCollisionEnter2D(Collision2D collision)
 
 ## Settings
 
-Anyone can pause or unpause the game, when they do this a pause menu opens where they can access settings. 
+Anyone can pause or unpause the game, when they do this a pause menu opens where they can access settings.
+
 ```cs
 void Update()
 {
@@ -692,7 +713,7 @@ void Update()
 }
 ```
 
-The Pause function disables or enables the pause screen depending on if the bool is active or inactive.
+The Pause function disables or enables the pause screen depending on if the bool is active or inactive. It sets the `Time.timeScale` to 0 so everything stops.
 
 ```cs
 public void Pause()
@@ -726,7 +747,7 @@ flowchart TD
     n5 --> n7["set color according to effect"]
     n7 --> n10["add effect to collide event"]
     n8["Collide with powerup"] --> n9["remove from collide event"]
-    n9 --> n11["disable sprite renderer &amp; collider"]
+    n9 --> n11["disable sprite renderer & collider"]
     n11 --> n12["ball breaks"]
     n12 --> n13["ball respawn"]
     n13 --> n14["reset powerup"]
@@ -787,17 +808,17 @@ void ColorBlind()
 }
 ```
 
-The color blind effect is achieved by a custom shader which turns all the colors on screen into a gray scale variant.
+The color blind effect is achieved by a custom shader which turns all the colors on screen into a gray scale variant. If you want more information about how the fragment shader works go look at the [phases]() shader.
 
 Unity has something called a GrabTexture which is a capture of the screen. The colors of the screen are multiplied with a gray color using the dot product.
 
-```cs
+```cpp
 fixed4 frag (v2f i) : SV_Target
 {
     float4 color = tex2D(_GrabTexture, i.uv);
     float gray = dot(color.rgb, float3(0.299, 0.587, 0.114));
     float4 graycolor = float4(gray, gray, gray, color.a);
-    
+  
     return graycolor;
 }
 ```
