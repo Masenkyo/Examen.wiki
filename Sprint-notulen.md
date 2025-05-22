@@ -61,6 +61,82 @@ krijgen.
 - Elke maandag een playtest uitvoeren, bugs noteren, en diezelfde week fixen. 
 - Ideeën stap voor stap uitwerken en testen via iteratieve playtests.
 
+![Team03_Sprint1_Concepts_Whiteboard](https://github.com/user-attachments/assets/3d5609cc-04a8-4267-8fc6-179b50b5d0ca)
+
 ## Sprint 1 Retrospective
 
 ![Sprint1_Retrospective_Whiteboard](https://github.com/user-attachments/assets/89361ebc-6b40-427f-8354-ddf72363a3df)
+
+## Sprint 2 Review
+
+### opmerkingen opdrachtgever playtest sprint review 2
+
+- muziek in controller
+- controls uitleg
+- splat
+- gepraat
+- licht gelag
+- check point rolt omhoog door physics
+- moet ik hem gewoon hier houden
+- vibes zijn chill
+- moet je het vlaggetje aan raken
+- bonbon is een cocosnoot
+- blij weneer gewonnen
+ 
+### feedback sprint 2
+
+- concept nogsteeds nog heel leuk
+- niet veel gedaan met vorige feedback
+- niet genoeg redenen om samen te werken
+- kan de game spelen in verschillende kamers
+- val damage voelt buiten controle
+- win lose conditions
+- klant had geen plezier ervaren
+- wilt gevoel van toevoeging
+- challenging
+- uiteindelijk kom je er weer
+- niet genoeg controlle (hold mechanic?)
+- te veel hopen dat het goed land en niet genoeg skill expressie
+- verandere testen repeat
+- vormen boeit hem niet (klant)
+- vult niet een behoefte
+- uit eindelijk ga je jezelf maar dood laten gaan
+- skills per speler of healing potions
+- je moet het hele level kunnen halen in 1 keer met gevoel van controlle
+- het is niet iemands fout weneer je dood gaat
+- weet nog niet wie wie is
+- lock mechanic is niet duidelijk kan niet in je eentje die fixen
+- fun niet uitleggen geen tutorial nodig
+- je moet je slim kunnen voelen
+- andere opleidingen laten playtesten
+- hele breede doelgroep
+- eerlijke feedback
+- sucess hangt af van iteraties en verbeteringen
+- laat documentatie van tests zien
+- dit is verandering in user tests
+- concept is goed
+- art maakt niet te veel uit
+- eerste paar seconden moet het leuk zijn
+- hou niet te veel vast aan iedeeën
+
+## Sprint 2 Retrospective
+
+Retrospective sprint 2
+Datum: 07/05/2025
+- Clyde wil de flippers aanpassen zodat spelers meer moeten samenwerken. Dit
+wil hij doen door twee spelers te combineren met één flipper. Dit idee is
+ontstaan omdat dit meer spanning en gameplay geeft. Zo hoeven spelers niet te
+wachten op hun beurt, en komt er meer samenwerking tussen de spelers.
+- De klant wil minder focus op art. Dat betekent niet dat we helemaal geen art
+meer maken. Wel moeten de win- en loscondities nog beter uitgewerkt worden,
+net als het logo en de UI van het menu.
+- Eventueel komen er power-ups of buffs (als het aanpassen van de flippers niet
+genoeg effect heeft, gaan we hiermee experimenteren).
+- We gaan nu de code van de flippers aanpassen (Theo neemt die taak op zich).
+- Zhahir (die verantwoordelijk was voor de UI), gaan we de UI versimpelen en
+gebruiken wat er nog beschikbaar is.
+- Het leveldesign wordt aangepast zodat spelers niet alleen naar beneden vallen,
+maar meer een pad volgen waarbij samenwerking centraal staat.
+- We gaan zoveel mogelijk playtesten.
+
+![Retrospective PlaytestFeedback_Notities02](https://github.com/user-attachments/assets/442724c9-f004-42bd-ae4b-7b66b7e6a7ce)
