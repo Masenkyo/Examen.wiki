@@ -464,7 +464,7 @@ Durability = maxDurability;
 StartCoroutine(WaitForDrop());
 ```
 
-```
+```cs
 spriteRenderer.enabled = false;
 rigidBody.simulated = false;
 rigidBody.linearVelocity = new(0, 0);
@@ -474,7 +474,7 @@ canSpawn = true;
 ```
 
 When the ball falls out of the screen it gets teleported to the other side of the screen.
-```
+```cs
 // this variable gets set in Awake
 teleportWidth = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, 0)).x  + 1;
 // then it gets passed to the teleport function
@@ -493,7 +493,7 @@ The ball shows different sprites depending on how much damage it has taken. This
 
 In the Update the durability gets normalized to 1, if the durability is below half of the damage it switches over to another instance of the shader.
 
-```
+```cs
 void Update()
 {
     durability = ball.Durability / ball.getMaxDurability;
@@ -515,7 +515,7 @@ void Update()
 ```
 
 The phases shader has 2 textures phase1 and phase2. These get mapped to the uv of the ball in the vertex shader.
-```
+```cs
 v2f vert (appdata v)
 {
     v2f o;
@@ -527,7 +527,7 @@ v2f vert (appdata v)
 
 In the fragment shader the 2 textures are interpolated between.
 
-```
+```cs
 fixed4 frag (v2f i) : SV_Target
 {
     fixed4 phase1 = tex2D(_Phase1, i.uv);
@@ -540,7 +540,7 @@ fixed4 frag (v2f i) : SV_Target
 
 The ball sprite is randomized every time it spawns. Item is an array of textures.
 
-```
+```cs
 void RandomItem()
 {
     Item chosenItem = itemSprites[Random.Range(0, itemSprites.Length)];
@@ -555,7 +555,7 @@ void RandomItem()
 
 This is added to the enable event in Start
 
-```
+```cs
 void Start()
 {
     Ball.reference.Enable.AddListener(RandomItem);
@@ -568,7 +568,7 @@ void Start()
 
 The camera follows the ball through the level. When the distance between the camera and the ball is bigger than .5 it moves towards the ball. Depending on the distance the camera moves faster. If the trackingObject isn't the ball it locks in place until the trackingObject is the ball again.
 
-```
+```cs
 void Update()
 {
     trackingBall = trackingObject.TryGetComponent<Ball>(out var b);
@@ -595,7 +595,7 @@ void Update()
 
 The moving obstacle has a list of points it moves to, when the list is empty it stays in place.
 
-```
+```cs
 void Update()
 {
     var targetDirection = (path[pathIndex].position - transform.position).normalized;
@@ -612,7 +612,7 @@ void Update()
 ```
 
 When the ball hits the obstacle its durability is set to 0
-```
+```cs
 void OnTriggerEnter2D(Collider2D collision)
 {
     if(collision.gameObject.TryGetComponent<Ball>(out var ball))
@@ -626,7 +626,7 @@ void OnTriggerEnter2D(Collider2D collision)
 
 The progress bar shows how far you are in the level. In the Awake the indicator gets placed on the bar. And a begin and end point are defined.
 
-```
+```cs
 progressBar = GetComponent<Image>();
 indicatorSize = progressBar.rectTransform.localScale.x * indicatorScale;
 begin = progressBar.rectTransform.position.y + (progressBar.rectTransform.rect.height / 2);
@@ -637,7 +637,7 @@ indicator.rectTransform.position = new Vector2(indicator.rectTransform.position.
 
 There is also a begin and an end in the level itself which gets converted to the begin and end on the progressbar.
 
-```
+```cs
 float ConvertRange(float oldValue, float oldMin, float oldMax, float newMin, float newMax)
 {
     float oldRange = (oldMax - oldMin);
@@ -650,7 +650,7 @@ float ConvertRange(float oldValue, float oldMin, float oldMax, float newMin, flo
 
 If the ball lands on a checkpoint and it isn't hit yet this checkpoint becomes the new spawn point.
 
-```
+```cs
 void Update()
 {
     if (!checkPoint) return;
@@ -669,7 +669,7 @@ private void OnCollisionEnter2D(Collision2D collision)
 ## Settings
 
 Anyone can pause or unpause the game, when they do this a pause menu opens where they can access settings. 
-```
+```cs
 void Update()
 {
     gameplayAudio.volume = volumeSlider.value;
@@ -694,7 +694,7 @@ void Update()
 
 The Pause function disables or enables the pause screen depending on if the bool is active or inactive.
 
-```
+```cs
 public void Pause()
 {
     paused = !paused;
@@ -735,7 +735,7 @@ flowchart TD
     n15 --> n7
 ```
 
-```
+```cs
 public void SetPowerup()
 {
     Enable();
@@ -768,7 +768,7 @@ public void SetPowerup()
 
 Some effects like the color blind effect use a timer. What happens after the timer gets added to an OnCancel event so when you die the effect gets reverted.
 
-```
+```cs
 void ColorBlind()
 {
     IEnumerator colorblind()
@@ -791,7 +791,7 @@ The color blind effect is achieved by a custom shader which turns all the colors
 
 Unity has something called a GrabTexture which is a capture of the screen. The colors of the screen are multiplied with a gray color using the dot product.
 
-```
+```cs
 fixed4 frag (v2f i) : SV_Target
 {
     float4 color = tex2D(_GrabTexture, i.uv);
