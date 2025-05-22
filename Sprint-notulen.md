@@ -60,3 +60,7 @@ Samenvatting
 krijgen. 
 - Elke maandag een playtest uitvoeren, bugs noteren, en diezelfde week fixen. 
 - Ideeën stap voor stap uitwerken en testen via iteratieve playtests.
+
+## Sprint 1 Retrospective
+
+![Sprint1_Retrospective_Whiteboard](https://github.com/user-attachments/assets/89361ebc-6b40-427f-8354-ddf72363a3df)
