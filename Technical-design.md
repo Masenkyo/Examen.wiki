@@ -92,6 +92,8 @@ protected virtual void Awake()
 
 InputRotations is the function that looks at the horizontal inputs of the controller and moves the flippers accordingly. This is only for the rotating part of the flipper since the moving flipper works a bit differently.  
 
+I made the code like this because i always try to make code not too big so the script looks more clean, and using ternary always helps since it's basicly an if and else statement.  
+
 ```cs
 void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement < 0 && Durability == 1f
         ? rotateSpeed * -DesiredHorizontalMovement
@@ -101,6 +103,8 @@ void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement <
 ```
 
 The RngBrokenFlipper function makes a random chance to break a flipper, this creates more interaction with everyone and need to have more teamwork. It uses random.range with adjustable min and max numbers, it then checks for when a specific number comes and if it lands on that number, the flipper will break.  
+
+
 
 ```cs
 void RngBreakFlipper(int min = 0, int max = 20)
@@ -117,6 +121,10 @@ void RngBreakFlipper(int min = 0, int max = 20)
 ```
 
 The ActiveFlippers function activates flippers that come in it's area to reduce lag. This also helps for when you reset, everything can just get reset when things go out of range, which gives you the exact same positions of the flippers again.  
+
+I decided to make the amount of activation area under the screen the same as the size of the screen because it made moving flippers downwards alot easier and it wouldn't have any bad impact on the gameplay.  
+
+I turn off the simulated in rigidbody because other methods like disabling the flipper script were too janky and this seemed to be increasing performance by a bit too. This is because we had alot of points in the polygon collider which lagged the game everytime you moved the flipper, which we now have less of by removing some points and disabling simulated.  
 
 ```cs
 void ActiveFlippers()
@@ -198,10 +206,12 @@ flowchart TD
 
 ## Moving Flipper
 
-The Moving Flipper is a script that inherits the Flipper script, the moving flipper doesn't rotate, but moves horizontally, vertically and diagonally instead.
+The Moving Flipper is a script that inherits the Flipper script, the moving flipper doesn't rotate, but moves horizontally, vertically and diagonally instead. We had some problems with making the points and moving the flipper though. 
 
 The awake checks if it needs the point 3 and 4 for if you only want to be able to move the flipper in 1 direction.  
-If you do want to move it in multiple different directions then point 3 and 4 get activated.
+If you do want to move it in multiple different directions then point 3 and 4 get activated.  
+
+We had trouble with making it be able to move multiple ways since some only want to be able to move to 2 points and some to 3 and 4, so we solved it by making it either be able to do 2 or 4. So lets say you want to go from the left to the right, and when you're on the right you want to be able to go straight down, then you'd have to put point 3 as the second point object, so point 2 and 3 would be the same and then move onto 4. We made it like this since you can also make the third point in the middle of point 1 and 2 for example and then put the 4th point underneath the 3th point to be able to move downwards in the middle like an intersection.  
 
 ```cs
 protected override void Awake()
@@ -240,6 +250,8 @@ protected override void FixedUpdate()
 The MoveFlipper function controls ALL the movement for moving flippers.  
 You can move from point to point under certain conditions and if you want to move diagonally right upwards, you'd have to aim your joystick right upwards, it checks which way the joystick is moved to and goes the way it's pointing at.
 With how it's made you can even make a T pathway where you can move horizontally and go down and up in the middle which adds some pretty cool possibilitie ingame.  
+
+We wanted to move the flipper with just horizontal inputs again, but that created a problem for the omni movement since that also goes up and down and diagonally, so we had to struggle with making it be able to input any direction and go in that direction if the points allow it. This also created a nice feel for the game since the more you aim towards where you want to go the faster it will move.  
 
 ```cs
 void MoveFlipper()
@@ -293,6 +305,8 @@ The LevelSystem script creates the whole layout of the game, this is done by cre
 
 The InstantiateLevels function calculates where every level prefab will get placed in order, the amount of levels and the gaps between the levels can be changed with variables in the inspector.  
 The levels that are getting placed are randomized, except for the end level, which gets added ontop of the amount of levels that are getting placed and always gets put at the bottom of the whole level.  
+
+First i wanted to try adding the end level in the same for loop, but quickly realised that i could just use a formula to calculate where to put the end level scaling with amount of levels and gaps between levels.  
 
 ```cs
 void Start() => InstantiateLevels();
