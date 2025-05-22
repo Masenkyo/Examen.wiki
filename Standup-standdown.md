@@ -1110,19 +1110,19 @@ Clyde:  -) Afspraak -) Logboek netjes gemaakt, is bijna klaar voor experten naar
 
 ### Standup datum: 16/05/2025 
 
-Boi:  
+Boi:  ?
 
-Teo:  
+Teo:  Werken aan klevende bal feature 
 
 Sil:  Documentatie schrijven
 
-Sienne:  
+Sienne:  ?
 
-Noa:  
+Noa:  Vandaag ga ik werken aan het afmaken van de loose screen. Ik kan niet echt overleggen over iets sinds der geen dev aanwezig zijn. 
 
-Elissa:  
+Elissa:  ?
 
-Zhahir:  
+Zhahir:  ?
 
 Clyde:  -) Persoonlijke documentatie bestand. -) Debrief (als ik er aan toe kom vandaag) 
   
@@ -1130,23 +1130,137 @@ Clyde:  -) Persoonlijke documentatie bestand. -) Debrief (als ik er aan toe kom 
 
 Boi:  
 
-Teo:  
+Teo:  Gewerkt aan klevende bal feature 
 
-Sil:  
+Sil:  Documentatie schrijven. 
 
-Sienne:  
+Sienne:  ?
 
-Noa:  
+Noa:  Gewerkt aan loose screen  
 
-Elissa:  
+Elissa:  ?
 
-Zhahir:  
+Zhahir:  ?
 
-Clyde:  
+Clyde:  -) Persoonlijke documentatie  
 
 ---
 
-### Standup datum: 00/05/2025 
+### Standup datum: 20/05/2025 
+
+Boi:  Documentatie schrijven 
+
+Teo:  Documentatie schrijven en werken aan wat bugfixes 
+
+Sil:  Documentatie schrijven en wat dingen maken voor de game. 
+
+Sienne:  Persoonlijke documentatie, screenshots nemen, spelling controleren. 
+
+Noa:  Werken aan loose screen final. Aanpassingen persoonlijke docu. 
+
+Elissa:  ?
+
+Zhahir:  ?
+
+Clyde:  -) Persoonlijke documentatie 
+  
+### Standdown  
+
+Boi:  Documentatie geschreven aantal tweaks gedaan aan bestaande code 
+
+Teo:  Documentatie geschreven en gewerkt aan wat bugfixes 
+
+Sil:  Documentatie gemaakt en features gemaakt. Art geimplement. 
+
+Sienne:  Ik heb aan Persoonlijke documentatie , waaronder spellng ctonroler voor standupstadnown. en screenshots genomen van de game assets. 
+
+Noa:  Loose screen gedeeld met Elissa gewertk aan mn eigen documentatie Tyfus lopen zweten Fotos gemaakt 
+
+Elissa:  ?
+
+Zhahir:  ?
+
+Clyde:  -) persoonlijke documentatie -)foto laten maken 
+
+---
+
+### Standup datum: 21/05/2025 
+
+Boi:  Verder aan docmentatie 
+
+Teo:  Werken aan visual sheets per gebouwde mechanic 
+
+Sil:  Documentatie maken. 
+
+Sienne:  Vandaag werk ik aan mijn persoonlijke documentatie. Tussendoor doe ik een playtest voor het team en overleg ik waar nodig. 
+
+Noa:  Vandaag ga ik aan persoonlijke docu werken en zou graag willen playtesten van hoe ver we nu zijn. En achter de game aangegaan wat er nou wel of niet in zat. 
+
+Elissa:  ?
+
+Zhahir:  ?
+
+Clyde:  -) Game logo -) Persoonlijke documentatie 
+  
+### Standdown  
+
+Boi:  Docu mentatie en code geschreven     
+
+Teo:  Gewerkt aan de visual sheets en ook een goede aantal features gemaakt 
+
+Sil:  Documentatie gemaakt en SUPER veel features geadd en art geimplement. 
+
+Sienne:  Vandaag heb ik aan mijn eigen documentatie gewerkt, de sheets op orde gebracht en een playtest gehouden met het team. 
+
+Noa:  Gewerkt aan eigen documenatie. Presenatie aangepast. 2 keer de game getest en controleren wat nog onbrak of wat er vergeten was. 
+
+Elissa:  ?
+
+Zhahir:  ?
+
+Clyde:  -) Game logo gemaakt -) Gewerkt aan persoonlijke documentatie 
+
+---
+
+### Standup datum: 22/05/2025 
+
+Boi:  Docu mentatie en code geschreven   
+
+Teo:  Verder werken aan documentatie 
+
+Sil:  Documentatie maken. 
+
+Sienne:  Persoonlijke documentatie bijwerken, art sheets maken, notuleren en het team helpen waar nodig. 
+
+Noa:  Ik heb de taak van zhahir overgenomen om de ui te maken voor het uitleg scherm om 22:00 die ga ik vandaag delen met het team en kijken of we hier nog tijd voor hebben. Ook werk ik nog de presenatie mooi af voor morgen. 
+
+Elissa:  ?
+
+Zhahir:  ?
+
+Clyde:  -) Persoonlijke documentatie -) Art sheets maken 
+  
+### Standdown  
+
+Boi:  Docu mentatie en code geschreven   
+
+Teo:  Gewerkt aan documentatie. Ook font geimplementeed 
+
+Sil:  Document geschreven en art geimplement en features afmaken in game. 
+
+Sienne:  ?
+
+Noa:  Vandaag heb ik gewerkt aan persoonlijke docu, presentatie, maken van het foto documenten heb uitleg screen gedeeld 
+
+Elissa:  ?
+
+Zhahir:  ?
+
+Clyde:  ?
+
+---
+
+### Standup datum: 22/05/2025 
 
 Boi:  
 
