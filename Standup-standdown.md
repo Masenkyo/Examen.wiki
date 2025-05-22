@@ -956,7 +956,7 @@ Clyde:  -) Sprint 2 retrospective -) Schetsen moving obstacles (WIP) -) Schetsen
 
 ### Standup datum: 08/05/2025 
 
-Boi:  ?
+Boi:  bugs fixen
 
 Teo:  Bewegen en Distributen afronden met sil en aan level design werken met sil. 
 
@@ -974,7 +974,7 @@ Clyde:  -) Logo schetsen en concepts
   
 ### Standdown  
 
-Boi:  ?
+Boi:  bugs fixen
 
 Teo:  Bewegen en Distributen afgerond met sil en aan level design gewerkt met sil. 
 
@@ -1012,7 +1012,7 @@ Clyde:  -) Game logo schetsen -) Documentatie/sheets maken -) Overleven
   
 ### Standdown  
 
-Boi:  ?
+Boi:  Powerups maken 
 
 Teo:  Level design & Geavanceerde flipper beweging 
 
@@ -1034,7 +1034,7 @@ Clyde:  -) Debrief documentatie
 
 ### Standup datum: 14/05/2025 
 
-Boi:  ?
+Boi:  bugs fixen
 
 Teo:  Verbeteringen in code 
 
@@ -1052,7 +1052,7 @@ Clyde:  -) Debrief verder maken -) Foto’s hernoemen en uploaden op Teams. -) T
   
 ### Standdown  
 
-Boi:  ?
+Boi:  bugs fixen
 
 Teo:  Verbeteringen in code 
 
@@ -1072,7 +1072,7 @@ Clyde:  -) Fotos over gezet van telefoon naar pc -) Fotos een passende naam gege
 
 ### Standup datum: 15/05/2025 
 
-Boi:  ?
+Boi:  documentatie schrijven en kleine bewerking aan code
 
 Teo:  Verbeteringen in code 
 
@@ -1090,7 +1090,7 @@ Clyde:  -) Logboek visueel aanpassen (netjes maken) -) Afspraak
   
 ### Standdown  
 
-Boi:  ?
+Boi:  documentatie schrijven en kleine bewerking aan code
 
 Teo:  Verbeteringen in code 
 
@@ -1110,7 +1110,7 @@ Clyde:  -) Afspraak -) Logboek netjes gemaakt, is bijna klaar voor experten naar
 
 ### Standup datum: 16/05/2025 
 
-Boi:  ?
+Boi:  documentatie schrijven
 
 Teo:  Werken aan klevende bal feature 
 
@@ -1128,7 +1128,7 @@ Clyde:  -) Persoonlijke documentatie bestand. -) Debrief (als ik er aan toe kom 
   
 ### Standdown  
 
-Boi:  
+Boi:  documentatie schrijven
 
 Teo:  Gewerkt aan klevende bal feature 
 
