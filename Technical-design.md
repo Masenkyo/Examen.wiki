@@ -32,7 +32,9 @@ flowchart TD
 
 ## Flippers
 
-The Flipper script rotates the flippers.
+The flipper script has multiple features FOR the flipper and only for the flippers. Flippers can rotate and also move, these controls are distributed evenly.  
+Flippers get activated when they are in the range of the camera and a bit below the camera too.  
+Flippers can occasionally break when they go into the activate range and you will have to try and repair it by continuously clicking the X button with everyone. The difficulty for repairing scales with the amount of players.  
 
 The Update and FixedUpdate update the functions every frame, i used FixedUpdate for the inputs so that people with more frames don't have an advantage over other players.  
 In the update it checks for specific scenarios to activate certain functions.
@@ -52,7 +54,7 @@ protected virtual void Update()
 } 
 ```
 
-Slider bar gets added for broken flippers and just setting stuff up for the flipper script.
+Slider bar gets added for broken flippers and just setting stuff up for the flipper script. Also does some things for the durability part for when the flipper gets broken.
 
 ```cs
 protected virtual void Awake()
@@ -88,7 +90,7 @@ protected virtual void Awake()
 }
 ```
 
-InputRotations is the function that looks at the horizontal inputs of the controller and moves the flippers accordingly.
+InputRotations is the function that looks at the horizontal inputs of the controller and moves the flippers accordingly. This is only for the rotating part of the flipper since the moving flipper works a bit differently.  
 
 ```cs
 void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement < 0 && Durability == 1f
@@ -98,7 +100,7 @@ void InputRotations() => rigidbody.angularVelocity = DesiredHorizontalMovement <
             : 0;
 ```
 
-The RngBrokenFlipper function makes a random chance to break a flipper, this creates more interaction with everyone and need to have more teamwork.
+The RngBrokenFlipper function makes a random chance to break a flipper, this creates more interaction with everyone and need to have more teamwork. It uses random.range with adjustable min and max numbers, it then checks for when a specific number comes and if it lands on that number, the flipper will break.  
 
 ```cs
 void RngBreakFlipper(int min = 0, int max = 20)
@@ -114,7 +116,7 @@ void RngBreakFlipper(int min = 0, int max = 20)
 }
 ```
 
-The ActiveFlippers function activates flippers that come in it's area to reduce lag.
+The ActiveFlippers function activates flippers that come in it's area to reduce lag. This also helps for when you reset, everything can just get reset when things go out of range, which gives you the exact same positions of the flippers again.  
 
 ```cs
 void ActiveFlippers()
@@ -137,8 +139,10 @@ void ActiveFlippers()
 }
 ```
 
-The RepairProgression makes it possible to repair the broken flippers by mashing buttons with everyone, if the clickingGoal has been reached, the flipper will be repaired.
-The difficulty to repair the flipper scales with how many players you're playing with.
+The RepairProgression makes it possible to repair the broken flippers by mashing buttons with everyone, if the clickingGoal has been reached, the flipper will be repaired.  
+The difficulty to repair the flipper scales with how many players you're playing with.  
+If you click on the X button it gives you +1 progression, if progress hits 10 you will have repaired the flipper.
+Every second 1 progress gets removed multiplied by the amount of players and repairDifficulty. This makes it so you have to keep clicking really fast together with your friends to try and repair the flipper.  
 
 ```cs
 protected float Durability
@@ -223,7 +227,7 @@ protected override void Awake()
 }
 ```
 
-Updates MoveFlipper and gets the Update from the Flipper script
+Updates MoveFlipper and gets the Update from the Flipper script so it will have the same features like the flipper breaking etc.  
 
 ```cs
 protected override void FixedUpdate()
@@ -233,8 +237,9 @@ protected override void FixedUpdate()
     }
 ```
 
-The MoveFlipper function controls ALL the movement except for rotations.  
+The MoveFlipper function controls ALL the movement for moving flippers.  
 You can move from point to point under certain conditions and if you want to move diagonally right upwards, you'd have to aim your joystick right upwards, it checks which way the joystick is moved to and goes the way it's pointing at.
+With how it's made you can even make a T pathway where you can move horizontally and go down and up in the middle which adds some pretty cool possibilitie ingame.  
 
 ```cs
 void MoveFlipper()
@@ -287,7 +292,7 @@ void MoveFlipper()
 The LevelSystem script creates the whole layout of the game, this is done by creating multiple level prefabs and putting them under eachother in random orders.
 
 The InstantiateLevels function calculates where every level prefab will get placed in order, the amount of levels and the gaps between the levels can be changed with variables in the inspector.  
-The levels that are getting placed are randomized.
+The levels that are getting placed are randomized, except for the end level, which gets added ontop of the amount of levels that are getting placed and always gets put at the bottom of the whole level.  
 
 ```cs
 void Start() => InstantiateLevels();
