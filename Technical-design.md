@@ -341,7 +341,20 @@ flowchart TD
 
 ## Ball
 
-The ball has a durability property when it's first accessed the durability is set to the max durability. When the durability gets to 0, the Disable event gets called.
+```mermaid
+flowchart TD
+    n3["Ball gets enabled"] --> n10["disable particle effect"] & n11["get random sprite"]
+    n1["Ball hits collider"] --> n2["gets damage depending on velocity"]
+    n4["leaves screen on x axis"] --> n5["gets teleported to other side of the screen"]
+    n6["sprite gets assigned"] --> n1 & n4
+    n2 --> n7["damage hits zero"]
+    n7 --> n8["ball gets disabled"]
+    n8 --> n9["enable particle effect"] & n12["reset position to spawn point"]
+    n11 --> n6
+    n12 --> n3
+```
+
+The ball has a durability property when it's getter is accessed the `??=` operator checks if the `_durability` is null (`_durability` is made nullable with the `float?` syntax). If it isn't null it isn't set to maxDurability and the value `_durability` is just returned normally. When the setter is called a check is performed to see if the value is smaller than 0 the `Disable` event gets invoked.
 
 ```cs
 float maxDurability = 35f;
@@ -360,6 +373,9 @@ float maxDurability = 35f;
         }
     } float? _durability;
 ```
+When the ball collides with an object a check is performed to see if the velocity is high enough so the ball can get damaged, if this check isn't performed the ball would get damage after falling for the slightest amount.
+If the ball falls from a big enough distance the `impactVelocity.magnitude` value gets subtracted from `Durability` value. The impactVelocity is a vector which is why you'll need the magnitude to use it as a scalar value.
+
 ```cs
 void OnCollisionEnter2D(Collision2D collision)
 {
@@ -370,11 +386,10 @@ void OnCollisionEnter2D(Collision2D collision)
 }
 ```
 
-In the Awake the EnableBall and DisableBall functions get added to the Enable and Disable events.
-
 The EnableBall function enables all of the components of the ball object.
+`canSpawn` so there is an indicator to respawn it. `ResetPhases()` to reset the shader on the ball. Read more at the [Phases]() part. The Durability is set back to its maximum durability and the coroutine `WaitForDrop` is started. This waits for the camera to get back to the top.
 
-```
+```cs
 canSpawn = false;
 GetComponent<ParticleSystem>().Stop();
 spriteRenderer.color = Color.red;
@@ -385,30 +400,6 @@ phases.ResetPhases();
 Durability = maxDurability;
 StartCoroutine(WaitForDrop());
 ```
-
-Waits with dropping the ball after respawning.  
-There is also a part for the first time so it doesn't fall too early with the cutscene.
-
-```
-IEnumerator WaitForDrop(float waitTime = 3f)
-{
-    ready = true;
-    moveTime = waitTime / 1.2f;
-
-    if (firstTime)
-    {
-        yield return new WaitForSeconds(beginTime);
-        firstTime = false;
-    }
-        
-    yield return new WaitForSeconds(waitTime);
-        
-    rigidBody.simulated = true;
-    ready = false;
-}
-```
-
-Same with the DisableBall function.
 
 ```
 spriteRenderer.enabled = false;
@@ -431,18 +422,6 @@ void TeleportSideScreen(float x)
     pos.x = transform.position.x > x ? -x : transform.position.x < -x ? x : transform.position.x;
     transform.position = pos;
 }
-```
-```mermaid
-flowchart TD
-    n3["Ball gets enabled"] --> n10["disable particle effect"] & n11["get random sprite"]
-    n1["Ball hits collider"] --> n2["gets damage depending on velocity"]
-    n4["leaves screen on x axis"] --> n5["gets teleported to other side of the screen"]
-    n6["sprite gets assigned"] --> n1 & n4
-    n2 --> n7["damage hits zero"]
-    n7 --> n8["ball gets disabled"]
-    n8 --> n9["enable particle effect"] & n12["reset position to spawn point"]
-    n11 --> n6
-    n12 --> n3
 ```
 
 ## Phases
@@ -677,6 +656,22 @@ The power ups give you a good or a bad effect, when placing a power up in the le
 
 When the game starts every power up has a set up. This is where the color of the power up is defined and the effect it gives.
 
+```mermaid
+flowchart TD
+    n2["Setup powerup"] --> n3["check effect"]
+    n3 --> n4["random effect"] & n5["positive effect"] & n6["negative effect"]
+    n5 --> n7["set color according to effect"]
+    n7 --> n10["add effect to collide event"]
+    n8["Collide with powerup"] --> n9["remove from collide event"]
+    n9 --> n11["disable sprite renderer &amp; collider"]
+    n11 --> n12["ball breaks"]
+    n12 --> n13["ball respawn"]
+    n13 --> n14["reset powerup"]
+    n4 --> n15["pick random effect"]
+    n6 --> n7
+    n15 --> n7
+```
+
 ```
 public void SetPowerup()
 {
@@ -745,19 +740,3 @@ fixed4 frag (v2f i) : SV_Target
 ```
 
 This shader is applied to a UI image which gets turned on or off depending on if the color blind effect is active.
-
-```mermaid
-flowchart TD
-    n2["Setup powerup"] --> n3["check effect"]
-    n3 --> n4["random effect"] & n5["positive effect"] & n6["negative effect"]
-    n5 --> n7["set color according to effect"]
-    n7 --> n10["add effect to collide event"]
-    n8["Collide with powerup"] --> n9["remove from collide event"]
-    n9 --> n11["disable sprite renderer &amp; collider"]
-    n11 --> n12["ball breaks"]
-    n12 --> n13["ball respawn"]
-    n13 --> n14["reset powerup"]
-    n4 --> n15["pick random effect"]
-    n6 --> n7
-    n15 --> n7
-```
