@@ -1,4 +1,20 @@
-# Technical Design
+### Table of contents
+---
+- Features
+  - [Lobby & Gamemanager](#lobby-&-gamemanager)
+  - [Flippers](#flippers)
+  - [Moving Flipper](#moving-flipper)
+  - [Level System](#levelsystem)
+  - [Cutscene](#cutscene)
+  - [Ball](#ball)
+  - [Phases](#phases)
+  - [Random Sprites](#random-sprites)
+  - [Camera](#camera)
+  - [Moving Obstacle](#moving-obstacle)
+  - [Progress Bar](#progress-bar)
+  - [Checkpoint](#checkpoint)
+  - [Settings](#settings)
+  - [Power-ups](#powerups)
 
 ## Lobby & Gamemanager
 Technically, the lobby is a separate scene that holds all of the relevant UI and the player objects ("avatars"). The script for the lobby is a 'singleton' and runs in 'DontDestroyOnLoad', because it has to persist into the game scene. This is because the 'lobby players' are also displayed in the in-game view.
