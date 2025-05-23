@@ -184,22 +184,26 @@ te veel controls en knoppen
 level achtig waar het moeilijker met power ups en power downs  
 vind het een proven concept  
 is er enthousiast van  
+
 blonde vrouw:
 - vond het ook heel leuk
 - vind het raar dat je een pijltje moest klikken
 witte hoodie:
 - vond het veel beter dan vorige keer
 - erg verast
+
 marine:
 - frustratie test op team werk
 - ziet dat ook in dit spel
 - ‘’geniaal’’
 - vind de verwaring goed en de kern van het spel
 - kan er verder op werken
+
 klant:
 - art is niet belangerijk
 - stijl is leuk
 - doel is emotie
+
 man baard:
 - een hook mist
 - waarom doen we dit?
