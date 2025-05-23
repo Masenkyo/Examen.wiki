@@ -163,7 +163,7 @@ Marine guy: laat ze er maar ach komen (de spelers)
 Hook - goede logische begrijpbare reden voor wat het doel van het spel is
 !!!
 
-sprint 3 transcript
+sprint 3 review  
 
 play test start
 weten nog niet welke kleur wie is  
