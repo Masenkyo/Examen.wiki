@@ -140,3 +140,68 @@ maar meer een pad volgen waarbij samenwerking centraal staat.
 - We gaan zoveel mogelijk playtesten.
 
 ![Retrospective PlaytestFeedback_Notities02](https://github.com/user-attachments/assets/442724c9-f004-42bd-ae4b-7b66b7e6a7ce)
+
+## Sprint 3
+
+Kleuren nogsteeds onduidelijk,
+per-ongeluk weggeggaan (confirm?),
+lijntjes beetje onduidelijk? (gestipte lijn),
+misschien beetje te makkelijk om perongeluk grote gedeeltes van het level te skippen,
+
++ best grappig
++ leuk en chaotisch
+
+Klant: goede, korte concept. Lobby onduidelijk. Controls onduidelijk. Tutorial onduidelijk. Maar toen het duidelijk was, was het echt leuk. Samenwerking is nu goed, ook goede asymmetry (keuzes maakt).
+GEEN tutorial. TikTok generatie. Veel te veel controls en knoppen. Langzaam de hand mechanics introduceren (een voor een). 
+
+Vrouw: controls onduidelijk (-)
+Man: leuker dan verwacht nu (++). playtests belangrijk
+Marine guy: laat ze er maar ach komen (de spelers)
+
+
+!!!
+Hook - goede logische begrijpbare reden voor wat het doel van het spel is
+!!!
+
+sprint 3 transcript
+play test start
+weten nog niet welke kleur wie is  
+blonde vind het best wel grappig  
+iemand is perongeluk weg ge gaan  
+comunicatie tussen fliper en xy  
+power down kleure blind  
+comunicatie is een stuk beter en leuker  
+verloren  
+tijd voor feedback  
+vond het concept 1 van de beste van dit jaar  
+blij dat we zoveel playtesten hebben  
+verwaring tussen echt spelen en tutorial  
+het was heel leuk toen het kwartje viel  
+leuk om uit tevogelen wie wie is  
+asymetrie in de levels    
+video is onnodig  
+te veel controls en knoppen  
+level achtig waar het moeilijker met power ups en power downs  
+vind het een proven concept  
+is er enthousiast van  
+blonde vrouw:
+- vond het ook heel leuk
+- vind het raar dat je een pijltje moest klikken
+witte hoodie:
+- vond het veel beter dan vorige keer
+- erg verast
+marine:
+- frustratie test op team werk
+- ziet dat ook in dit spel
+- ‘’geniaal’’
+- vind de verwaring goed en de kern van het spel
+- kan er verder op werken
+klant:
+- art is niet belangerijk
+- stijl is leuk
+- doel is emotie
+man baard:
+- een hook mist
+- waarom doen we dit?
+- wat zou je anders doen?
+- meer iteraties
