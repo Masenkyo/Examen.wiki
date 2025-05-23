@@ -1234,7 +1234,7 @@ Sienne:  Persoonlijke documentatie bijwerken, art sheets maken, notuleren en het
 
 Noa:  Ik heb de taak van zhahir overgenomen om de ui te maken voor het uitleg scherm om 22:00 die ga ik vandaag delen met het team en kijken of we hier nog tijd voor hebben. Ook werk ik nog de presenatie mooi af voor morgen. 
 
-Elissa:  ?
+Elissa:  Persoonlijke documentatie 
 
 Zhahir:  ?
 
@@ -1252,27 +1252,27 @@ Sienne:  ?
 
 Noa:  Vandaag heb ik gewerkt aan persoonlijke docu, presentatie, maken van het foto documenten heb uitleg screen gedeeld 
 
-Elissa:  ?
+Elissa:  Persoonlijke documentatie 
 
 Zhahir:  ?
 
-Clyde:  ?
+Clyde:  -) Persoonlijke documentatie -) Art sheets -) Debriefing 
 
 ---
 
-### Standup datum: 22/05/2025 
+### Standup datum: 23/05/2025 
 
 Boi:  
 
-Teo: Documentatie, wat code, en sprint review
+Teo:  Documentatie, tutorial code 
 
-Sil:  
+Sil:  Tutorial maken, documentatie afronden, voorbereiden voor sprint review, inleveren voorbereiden, sprint retrospective. 
 
-Sienne:  
+Sienne:  Ik ga vandaag de eind presentatie houden en al mijn douc’s inleveren. 
 
-Noa:  
+Noa:  Presenteren. Product inleveren. 
 
-Elissa:  
+Elissa:  Notieties sprint 3 review 
 
 Zhahir:  
 
@@ -1282,15 +1282,15 @@ Clyde:
 
 Boi:  
 
-Teo: Documentatie, wat code, en sprint review
+Teo:  
 
-Sil:  
+Sil:  Alles afgerond
 
-Sienne:  
+Sienne:  Ik heb de eind presenatie gehad en gepraat met de kalnt en feedback ontvangen. 
 
-Noa:  
+Noa:  Gepresenteerd 
 
-Elissa:  
+Elissa:  Notieties sprint 3 review 
 
 Zhahir:  
 
