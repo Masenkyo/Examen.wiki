@@ -1282,7 +1282,7 @@ Clyde:
 
 Boi:  
 
-Teo:  
+Teo:  Documentatie, wat code, en sprint review
 
 Sil:  Alles afgerond
 
