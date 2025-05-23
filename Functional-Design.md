@@ -82,6 +82,22 @@ The camera follows the ball; in certain areas, the camera remains still in the l
 
 https://github.com/user-attachments/assets/b85fb452-f093-47fd-a561-15c51b0422f1
 
+https://github.com/user-attachments/assets/b85fb452-f093-47fd-a561-15c51b0422f1
+
+### Camera lock-on zones
+<img src="https://github.com/user-attachments/assets/07e7b961-7dbb-44ea-a324-468530f21fe5" width="50%"></img>  
+
+Flowchart:  
+```mermaid
+flowchart TD
+    B("Ball enters camera-zone") --> C["Camera locks-on to the camera-zone"]
+    C --> n1["Ball exits camera-zone"]
+    n1 --> n2["Camera starts following the ball"]
+    n2 --> B
+    C@{ shape: rounded}
+    n1@{ shape: rounded}
+```
+
 ## Level Generation
 
 The 'course' consists of stitched-together 'levels' that are randomly selected from a list of prefabs. The levels themselves are handcrafted. This provides more variation in the levels.
