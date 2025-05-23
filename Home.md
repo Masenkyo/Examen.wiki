@@ -16,6 +16,7 @@
   - [Standup Standdown](https://github.com/Masenkyo/Examen/wiki/Standup-standdown)
   - [Trello](https://trello.com/b/tm3h8Ooa/examengame)  
 - Working Processes
+  - [Pipeline](https://github.com/Masenkyo/Examen/wiki/Pipeline)
   - [Code Convention](https://github.com/Masenkyo/Examen/wiki/Code-convention)
   - [Git Convention](https://github.com/Masenkyo/Examen/wiki/Git-convention)
 - Documentation
