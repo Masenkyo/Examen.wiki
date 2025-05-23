@@ -9,6 +9,8 @@
 ![Retrospective PlaytestFeedback_Notities02](https://github.com/user-attachments/assets/68905664-dab8-4cbb-a4a5-ad4d73b23387)
 ![Team03_Sprint1_TeamPlaytest](https://github.com/user-attachments/assets/bd5d3666-c697-43b3-9dc0-8e279d8bf871)
 ![Playtest_24 04 25](https://github.com/user-attachments/assets/f1f6d34f-9575-4f2e-abf3-394a24be9d43)
+![playtest_14_05_2025](https://github.com/user-attachments/assets/5e587073-b559-4ae0-8e8c-53b1d4012468)
+
 
 # usertest opmerkingen
  
