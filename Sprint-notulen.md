@@ -164,6 +164,7 @@ Hook - goede logische begrijpbare reden voor wat het doel van het spel is
 !!!
 
 sprint 3 transcript
+
 play test start
 weten nog niet welke kleur wie is  
 blonde vind het best wel grappig  
