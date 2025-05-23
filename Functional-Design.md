@@ -42,6 +42,17 @@ https://github.com/user-attachments/assets/cd342708-6d4a-480c-9aea-dd7534084afb
 
 *The ball breaks*
 
+## Progress Bar
+
+The progress bar shows how far you are in the level, the position of the ball in the level gets translated to a bar at the side of the screen. So if the level is bigger or smaller than the bar it will always display right on it.
+
+https://github.com/user-attachments/assets/a43ee97d-2306-4cc2-bf66-7d16be4171ef
+
+*Example of how it works*
+
+![afbeelding](https://github.com/user-attachments/assets/8bdd425a-eee6-4abc-8bef-f4d4e5e5ee71)  
+*How it looks in game*
+
 ## Flippers
 
 There are 2 types of flippers, a curved one and a straight one. They rotate around their axis, and some can also move around. If the flipper has the ability to move around, one player moves back and forth while another rotates the flipper. The color of the flipper depends on the player's color, and the path over which the flipper may move is also colored in the color of the player controlling the flipper.  
@@ -98,6 +109,6 @@ https://github.com/user-attachments/assets/9dc71798-3f38-446a-914d-e12f099403a7
 
 ## End Goal
 
-The ultimate goal of the game is to get the ball in the basket at the of the level.
+The ultimate goal of the game is to get the ball in the basket at the of the level. You have 8 tries before its game over.
 
 https://github.com/user-attachments/assets/3482e1d9-20e9-4b39-bbb0-bb29ea817c87
