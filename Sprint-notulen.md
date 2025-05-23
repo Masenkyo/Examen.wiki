@@ -210,3 +210,55 @@ man baard:
 - waarom doen we dit?
 - wat zou je anders doen?
 - meer iteraties
+
+sprint 3 retrospective
+
+Klant: Linx 
+Game: Bouncy Bites 
+Groep: 03 
+Notulist: Sienne nijdam. 
+1. Wat ging goed tijdens sprint 3? - 
+Veel vooruit gang in art en code - - - - 
+Geen andere veranderingen 
+Hij was op de playtest voor de klant geen bugs te vinden. 
+Teamwork ging beter de laatste weken. 
+Ging goed dat we de belangrijkste dinge af hebben gekregen. 
+2. Wat kon beter? - 
+Standup and standdowns wel praten. (ook adviseerde Sienne dat op het begin) - - - 
+Iets meer art. zoals meer flippers 
+Meer playtesten op het begin. 
+Documentatie  goed op orde  brengen (voor de devs) 
+3. Wat hebben we geleerd? - 
+Werk process geleerd - - - 
+Documentatie  goed op orde (voor de artist) 
+Leuke art stylen ondekken. 
+Progamma's geleerd (zoals adobe illustrator en after effect) 
+Geen stress 
+4. Concrete verbeterpunten voor volgende keer. - - - 
+Beter plannen 
+Pauze  afspraken beter  communiceren. 
+Feedback van de klant Linx: 
+Positieve punten:   
+- Concept wordt gezien als een van de beste van het jaar. 
+- Veel enthousiasme over het idee en de uitvoering. 
+- “Geniaal” genoemd door een tester. 
+- Het was leuk toen "het kwartje viel". 
+- Verrassingselement werkt goed. 
+- Asymmetrie en verwarring worden als sterke kern van het spel gezien. 
+- De communicatie in de game is verbeterd en wordt als leuker ervaren. 
+- Spel daagt samenwerking uit (teamworktest). 
+- Het is leuk om uit te zoeken wie wie is. 
+- Spel is duidelijk verbeterd ten opzichte van vorige versie. 
+- Artstijl is leuk.   
+- Klant vindt stijl geslaagd, emotie is belangrijker dan visuals.   
+Verbeterpunten / Aandachtspunten:    
+- Onduidelijkheid over wie welke kleur is.   
+- Verkeerd klikken: pijltje in tutorial is verwarrend.   
+- Verwarring tussen tutorial en echt spel.   
+- Sommige spelers raakten per ongeluk het spel kwijt of verlieten het.   
+- Power-down kleuren zijn niet toegankelijk voor kleurenblinden.   
+- Te veel knoppen/controls.   
+- “Video is onnodig”.   
+- Mist een duidelijke “hook” of waarom je het speelt.   
+- Vraag: waarom doen we dit? Wat is het doel?   
+- Meer iteraties gewenst.
