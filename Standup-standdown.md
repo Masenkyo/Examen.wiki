@@ -1262,7 +1262,7 @@ Clyde:  -) Persoonlijke documentatie -) Art sheets -) Debriefing
 
 ### Standup datum: 23/05/2025 
 
-Boi:  
+Boi: build maken, documenteren, laatste bug fixes.
 
 Teo:  Documentatie, tutorial code 
 
@@ -1280,7 +1280,7 @@ Clyde:
   
 ### Standdown  
 
-Boi:  
+Boi:  build gemaakt, gedocumenteerd, laatste bug fixes gedaan.
 
 Teo:  Documentatie, wat code, en sprint review
 
