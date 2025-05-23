@@ -217,26 +217,27 @@ Klant: Linx
 Game: Bouncy Bites 
 Groep: 03 
 Notulist: Sienne nijdam. 
-1. Wat ging goed tijdens sprint 3? - 
-Veel vooruit gang in art en code - - - - 
-Geen andere veranderingen 
-Hij was op de playtest voor de klant geen bugs te vinden. 
-Teamwork ging beter de laatste weken. 
-Ging goed dat we de belangrijkste dinge af hebben gekregen. 
-2. Wat kon beter? - 
-Standup and standdowns wel praten. (ook adviseerde Sienne dat op het begin) - - - 
-Iets meer art. zoals meer flippers 
-Meer playtesten op het begin. 
-Documentatie  goed op orde  brengen (voor de devs) 
-3. Wat hebben we geleerd? - 
-Werk process geleerd - - - 
-Documentatie  goed op orde (voor de artist) 
-Leuke art stylen ondekken. 
-Progamma's geleerd (zoals adobe illustrator en after effect) 
-Geen stress 
-4. Concrete verbeterpunten voor volgende keer. - - - 
-Beter plannen 
-Pauze  afspraken beter  communiceren. 
+1. Wat ging goed tijdens sprint 3?    
+Veel vooruit gang in art en code  
+Geen andere veranderingen   
+Hij was op de playtest voor de klant geen bugs te vinden.   
+Teamwork ging beter de laatste weken.   
+Ging goed dat we de belangrijkste dingen af hebben gekregen.   
+2. Wat kon beter?  
+Standup and standdowns wel praten. (ook adviseerde Sienne dat op het begin)   
+Iets meer art. zoals meer flippers  
+Meer playtesten op het begin.   
+Documentatie  goed op orde  brengen   
+3. Wat hebben we geleerd?  
+Werk process geleerd  
+Documentatie  goed op orde (voor de artist)   
+Leuke art stylen ondekken.   
+Progamma's geleerd (zoals adobe illustrator en after effect)  
+Geen stress   
+4. Concrete verbeterpunten voor volgende keer.  
+Beter plannen   
+Pauze  afspraken beter communiceren.   
+
 Feedback van de klant Linx: 
 Positieve punten:   
 - Concept wordt gezien als een van de beste van het jaar. 
