@@ -42,6 +42,11 @@ https://github.com/user-attachments/assets/cd342708-6d4a-480c-9aea-dd7534084afb
 
 *The ball breaks*
 
+When the ball gets stuck triangle can be hold to reset, all players need to hold it for it to work.  
+This is done in the script that handles the players.
+
+https://github.com/user-attachments/assets/ae8aa1ce-f5ef-444c-8da6-ec13a0c1b3b4
+
 ## Progress Bar
 
 The progress bar shows how far you are in the level, the position of the ball in the level gets translated to a bar at the side of the screen. So if the level is bigger or smaller than the bar it will always display right on it.
