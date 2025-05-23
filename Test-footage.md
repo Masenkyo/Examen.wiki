@@ -11,19 +11,64 @@
 ![Playtest_24 04 25](https://github.com/user-attachments/assets/f1f6d34f-9575-4f2e-abf3-394a24be9d43)
 
 # usertest opmerkingen
+ 
+## Playtest 1 
 
-## Feedback - Non dutch playtest 10/05/2025, 02:40 
-Sahra Eren, 
-19
-Oostenrijk/Austria
- 
-Feedback:
-maybe it will be good to see where ur letting the ball fall, it felt like i was gambling my way to the bottom without know whats  coming next, except the little icon things. i never knew whats coming next
- 
-Idea:
- 
-what if the paddles break after a long time standing on one of the paddles, it will give the players less time and stress but also more options in the gameplay. becasue you were talking the game was lacking communication and teamwork, maybe this idea will give it more opportunity in the communicaton of the game
- 
+Bijgehouden door: Sienne  
+
+Datum:  27/03/2025 
+
+Notes 
+
+ Spelen met gravity (hoeveel de bal bounce). 
+
+ Het idee dat, als de bal verdwijnt aan één kant, deze aan de andere kant terugkomt (net zoals in Portal 2). 
+
+  Eventueel portals plaatsen waar de bal in kan en ergens anders weer uitkomt, om het spel hectischer te maken voor de speler. 
+
+  Optioneel een gekleurde rand (spelerdecoratie) toevoegen, zodat duidelijk is welke flippers bij welke speler horen. De flippers zouden dan uit twee lagen bestaan: een skin-laag en een speleridentificatielaag (bijvoorbeeld een shine of versiering). De versiering kan een unlockable zijn die spelers verdienen door matches te spelen. 
+
+  Iets veroorzaakt lag (mogelijk door een script). 
+
+  Wanneer een speler joint, pauzeert het spel. Er verschijnt een UI-menu met een melding dat er een nieuwe speler is toegetreden. Vervolgens wordt visueel een aftelling van 3 seconden (3,2,1) weergegeven voordat de match weer start. 
+
+  Als een nieuwe speler joined, worden de flippers opnieuw geordend. (Theo heeft dit direct gecodeerd). 
+
+Voorbeeld: Flippers starten in de volgorde 1,2 - 1,2 - 1,2. 
+
+Wanneer een nieuwe speler joint, veranderen de flippers naar 1,2,3 - 1,2,3 - 1,2,3. 
+
+ De bovenste 1 à 2 punten gelden ook voor gameplay als een speler leavet, in plaats van joint. 
+
+ De camera beweegt te langzaam naar de death-zone (code fix nodig). 
+
+playtest 2
+
+## Play sessie duurde van 13:25 tot 13:45
+
+testers: Presious, Taffie, en Esmee (zet leeftijd er nog bij)
+Clyde geeft debriefing
+- glitch van disconect en conect
+- 3 hoek uitleg
+- moeilijk roze shirt
+- heel cool
+- icoon voor volgende padel is onduidelijk
+- skill issue
+- niet veel aandacht (waarschijnlijk door druk van playtest)
+- healing power up
+- gooien het gewoon een beetje aan elkaar
+- bijna bij het einde
+- beginen te praten met elkaar (motivatie na bijna winnen)
+- kleine tutorial
+- roze shirt praat over net zo dicht bij het einen zijn
+- elkaar aan het shit talken (zwart shirt en Precious)
+- waren er weer bijna
+- ze worden bete (skill progression)
+- checkpoints
+- locked in (dood door muur trap)
+- wissel het per dood? -roze shirt (ja)
+- hebben het op gegeven
+
 ## playtest 3 feedback
 play duur 13:15 tot 13:30
 21, 21, 21, en 27 (lars)
@@ -84,77 +129,15 @@ english speaking
 - pauze button with tutorial?
 - want to come back
 
-## Notieties van playtest 1 en 2 3-4-2025
-playtest 1
-begint 10:30
-debriefing van Clyde en Boi naar de testers
-- zit vast bij Eric
-- er word veel gepraat
-- Hugo is nu party leader
-- Eric weet niet wat zijn doel is
-- mensen vergeeten om driehoek in te vullen
-- mischien posietie aangeven in arow
-- Eric vind het leuk
-- veel gelach
-- wie heeft drie hoek in gedrukt UI
-- vriendelijke ruzie
-- Eric brengt motivatie
-- Gerrit save points
-- rotation van tenminste eerste resetten
-- timer voor spawn
-- Eric wilt een ei?
-- Gerrit is een Komkommer
-- leuke communicatie tussen oudjes en jonkies
-- als het plankje te lang de bal vast heeft dat het disapears
-- Eric wilt blijven spelen tijdens vragen
-- de andere spelers blokken Eric in
-- Eric is een emotioneel vrak
-- controls?
-- beetje langzaam - wippen - vierkant en default sneller
-- phisics?
-- stuiter lijkt hun leuker - voelt verdedigend
-- controls?
-- naam bij de pedals -
-- doel?
-- niet duidelijk - damage was niet duidelijk genoeg
-- speelbaar iedereen
-- uiteindelijk wel
-- leuk?
-- heel erg leuk - leer curve was leuk
-- warom zit dit er in?
-- gaten werden te groot tussen aan het einden - zorg dat je van elke kant per - level kan binnen vallen
-- Eric wilt power-ups - Clyde legt uit - vertraaging gedeeltes - kunnen verwarend - worden voor Eric mensen
-- Eric vind het leuk om te interacten met spelers (bijde posietief en negatief)
-- Granny proof modes voor Eric
-- Eric heeft het concept nodig - story om te weten wat het punt is - beloningen - duidelijk
-- Gerrit nieveus - 1 makelijk zonder power up verwarring - 2 normaal - 3 DEATH - MATCH
-- Gerrit vind het goed speel baar en luik
-- Eric vind de muziek leuk -
-- Eric kende het soort spel was en geen wanabe mario
-- Eric wilt nog een keer
-playtest 2
 
-## Play sessie duurde van 13:25 tot 13:45
-
-testers: Presious, Taffie, en Esmee (zet leeftijd er nog bij)
-Clyde geeft debriefing
-- glitch van disconect en conect
-- 3 hoek uitleg
-- moeilijk roze shirt
-- heel cool
-- icoon voor volgende padel is onduidelijk
-- skill issue
-- niet veel aandacht (waarschijnlijk door druk van playtest)
-- healing power up
-- gooien het gewoon een beetje aan elkaar
-- bijna bij het einde
-- beginen te praten met elkaar (motivatie na bijna winnen)
-- kleine tutorial
-- roze shirt praat over net zo dicht bij het einen zijn
-- elkaar aan het shit talken (zwart shirt en Precious)
-- waren er weer bijna
-- ze worden bete (skill progression)
-- checkpoints
-- locked in (dood door muur trap)
-- wissel het per dood? -roze shirt (ja)
-- hebben het op ge geven
+## Feedback - Non dutch playtest 10/05/2025, 02:40 
+Sahra Eren, 
+19
+Oostenrijk/Austria
+ 
+Feedback:
+maybe it will be good to see where ur letting the ball fall, it felt like i was gambling my way to the bottom without know whats  coming next, except the little icon things. i never knew whats coming next
+ 
+Idea:
+ 
+what if the paddles break after a long time standing on one of the paddles, it will give the players less time and stress but also more options in the gameplay. becasue you were talking the game was lacking communication and teamwork, maybe this idea will give it more opportunity in the communicaton of the game
